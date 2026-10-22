@@ -1,0 +1,131 @@
+﻿p_temp_party|临 时 阵 营 
+p_camp_bandits|营 地 强 盗 
+p_temp_party_2|临 时 阵 营 2
+p_temp_casualties|伤 亡 
+p_temp_casualties_2|伤 亡 
+p_temp_casualties_3|伤 亡 
+p_temp_wounded|伤 敌 数 
+p_temp_killed|杀 敌 数 
+p_main_party_backup|
+p_encountered_party_backup|
+p_collective_friends_backup|
+p_player_casualties|
+p_enemy_casualties|
+p_ally_casualties|
+p_collective_enemy|俘 虏 数 
+p_collective_ally|获 救 数 
+p_collective_friends|获 救 数 
+p_main_party_separated|
+p_zendar|禅 达 
+p_town_1|帕 索 
+p_town_2|主 教 城 
+p_town_3|棉 白 杨 
+p_town_4|圣 卡 斯 特 布 罗 
+p_town_5|里 奥 
+p_town_6|布 娜 福 尔 图 纳 
+p_town_7|火 中 煤 
+p_town_8|谷 间 
+p_town_1b|帕 索 旅 馆 
+p_town_2b|主 教 旅 馆 
+p_town_3b|棉 白 杨 酒 吧 
+p_town_4b|圣 卡 斯 特 布 罗 旅 店 
+p_town_5b|溪 流 客 栈 
+p_town_6b|布 娜 福 尔 图 纳 酒 馆 
+p_village_7b|阴 影 谷 地 旅 馆 
+p_village_9b|溪 流 客 栈 
+p_village_17b|救 赎 酒 吧 
+p_castle_1|路 德 营 地 
+p_castle_2|赫 利 拿 堡 垒 
+p_castle_3|战 士 城 塞 
+p_castle_4|弗 雷 德 里 克 要 塞 
+p_castle_5|溪 流 城 堡 
+p_castle_6|山 岩 营 地 
+p_castle_7|洛 斯 里 奥 斯 堡 
+p_castle_8|罗 布 斯 塔 城 塞 
+p_castle_9|大 山 
+p_castle_10|大 谷 
+p_castle_11|岩 溪 营 地 
+p_castle_12|磐 石 堡 
+p_village_1|绝 望 谷 
+p_village_2|龙 舌 兰 聚 居 地 
+p_village_3|仙 人 掌 之 人 
+p_village_4|圣 波 科 
+p_village_5|罗 伯 斯 顿 
+p_village_6|巨 岩 山 脊 
+p_village_7|阴 影 谷 地 
+p_village_8|松 水 镇 
+p_village_9|日 景 镇 
+p_village_10|山 巅 镇 
+p_village_11|旱 地 
+p_village_12|孤 帐 
+p_village_13|风 滚 草 镇 
+p_village_14|高 沙 丘 
+p_village_15|红 原 
+p_village_16|三 石 
+p_village_17|救 赎 镇 
+p_village_18|里 弗 顿 
+p_village_19|班 顿 磨 坊 
+p_village_20|绝 命 之 门 
+p_village_21|坦 纳 斯 维 尔 
+p_village_22|尤 里 卡 
+p_village_23|圆 屋 顶 
+p_village_24|风 聚 
+p_village_25|赤 岩 
+p_village_26|简 森 · 威 廉 姆 森 牧 场 
+p_bank_1|帕 索 银 行 
+p_bank_2|里 奥 银 行 
+p_salt_mine|盐 矿 
+p_four_ways_inn|十 字 路 口 旅 店 
+p_test_scene|测 试 场 景 
+p_battlefields|战 场 
+p_dhorak_keep|多 拉 克 要 塞 
+p_mine_1|矿 场 
+p_graveyard_1|墓 地 
+p_telegraph_1|
+p_old_cabin|破 旧 小 屋 
+p_tull|塔 尔 
+p_target|任 务 目 标 
+p_bl_station|车 站 
+p_bounty_hunters_honorable_ambush|埋 伏 地 点 
+p_bounty_hunters_dishonorable_ambush|埋 伏 地 点 
+p_training_ground|训 练 场 
+p_training_ground_1|训 练 场 
+p_training_ground_2|训 练 场 
+p_training_ground_3|训 练 场 
+p_training_ground_4|训 练 场 
+p_training_ground_5|训 练 场 
+p_forest_bandit_spawn_point_1|森 林 强 盗 刷 新 点 1
+p_forest_bandit_spawn_point_2|森 林 强 盗 刷 新 点 2
+p_mountain_bandit_spawn_point_1|山 地 强 盗 刷 新 点 1
+p_mountain_bandit_spawn_point_2|山 地 强 盗 刷 新 点 2
+p_indian_raider_spawn_point_1|印 第 安 袭 击 者 刷 新 点 1
+p_indian_raider_spawn_point_2|印 第 安 袭 击 者 刷 新 点 2
+p_indian_raider_spawn_point_3|印 第 安 袭 击 者 刷 新 点 3
+p_scalphunter_spawn_point_1|猎 头 者 刷 新 点 1
+p_scalphunter_spawn_point_2|猎 头 者 刷 新 点 2
+p_scalphunter_spawn_point_3|猎 头 者 刷 新 点 3
+p_trapper_spawn_point_1|捕 猎 者 刷 新 点 1
+p_trapper_spawn_point_2|捕 猎 者 刷 新 点 2
+p_trapper_spawn_point_3|捕 猎 者 刷 新 点 3
+p_miner_spawn_point_1|矿 工 刷 新 点 1
+p_miner_spawn_point_2|矿 工 刷 新 点 2
+p_miner_spawn_point_3|矿 工 刷 新 点 3
+p_homesteader_spawn_point_1|拓 荒 者 刷 新 点 1
+p_homesteader_spawn_point_2|拓 荒 者 刷 新 点 1
+p_homesteader_spawn_point_3|拓 荒 者 刷 新 点 1
+p_imperialist_spawn_point_1|墨 西 哥 保 皇 党 刷 新 点 1
+p_imperialist_spawn_point_2|墨 西 哥 保 皇 党 刷 新 点 2
+p_imperialist_spawn_point_3|墨 西 哥 保 皇 党 刷 新 点 3
+p_confederate_renegade_spawn_point_1|邦 联 叛 徒 刷 新 点 1
+p_confederate_renegade_spawn_point_2|邦 联 叛 徒 刷 新 点 2
+p_confederate_renegade_spawn_point_3|邦 联 叛 徒 刷 新 点 
+p_deer_spawn_point_1|鹿 刷 新 点 1
+p_deer_spawn_point_2|鹿 刷 新 点 2
+p_deer_spawn_point_3|鹿 刷 新 点 
+p_deer_spawn_point_4|鹿 刷 新 点 4
+p_deer_spawn_point_5|鹿 刷 新 点 5
+p_deer_spawn_point_6|鹿 刷 新 点 6
+p_buffalo_spawn_point_1|野 牛 刷 新 点 1
+p_buffalo_spawn_point_2|野 牛 刷 新 点 2
+p_buffalo_spawn_point_3|野 牛 刷 新 点 3
+p_spawn_points_end|最 后 一 个 生 成 点 

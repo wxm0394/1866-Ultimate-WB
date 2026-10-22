@@ -457,6 +457,15 @@ game_menus = [
       ]
       ),
 
+      ("view_troop_trees",
+      [],
+      "View_troop_trees.",
+      [
+        (start_presentation, "prsnt_game_troop_tree"),
+      ]
+      ),
+
+
       ("view_character_report_2",
       [
         (eq, "$cheat_mode", 1),

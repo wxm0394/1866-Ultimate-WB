@@ -636,3 +636,6 @@ trp_berdans_shooter = 634
 trp_former_csa_lynchburg = 635
 trp_former_csa_alabama = 636
 trp_former_csa_virginia = 637
+trp_temp_array_a = 638
+trp_temp_array_b = 639
+trp_temp_array_c = 640

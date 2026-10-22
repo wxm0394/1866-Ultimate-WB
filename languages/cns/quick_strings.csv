@@ -1,0 +1,1017 @@
+﻿qstr_Next_Page|下 一 页 
+qstr_Candidate_#1:_{s1}|一 号 侯 选 者 ： {s1}
+qstr_Candidate_#2:_{s1}|二 号 侯 选 者 ： {s1}
+qstr_{s3}_of_{s4}_wishes_|{s4}的 {s3}希 望 能 够 选 出 一 个 新 的 元 帅 ， 并 邀 请 了 他 的 封 臣 们 给 他 一 些 建 议 。 {s1}和 {s2}应 该 是 候 选 人 。 
+qstr_Continue...|继 续 
+qstr_Who_do_you_wish_to_s|你 想 要 支 持 哪 位 ？ 
+qstr_{s1}|{s1}
+qstr_{s1}_gives_his_suppo|{s1}支 持 {s2}
+qstr_Number_of_Supporters|支 持 者 的 数 目 ： {reg0}
+qstr_{s2}_has_heard_his_v|{s2}听 从 了 他 的 封 臣 们 的 建 议 。 他 选 择 了 {s1}来 做 {s3}的 元 帅 
+qstr_Action|行 动 
+qstr_Mount|上 马 
+qstr_Attack_Type|武 器 选 择 
+qstr_Hold_This_Position|坚 守 此 地 
+qstr_Follow_Me|跟 我 来 
+qstr_Charge|冲 锋 
+qstr_Advance|前 进 
+qstr_Fall_Back|撤 退 
+qstr_Stand_Closer|靠 拢 
+qstr_Spread_Out|散 开 
+qstr_Stand_Ground|站 在 原 地 
+qstr_Dismount|下 马 
+qstr_Use_Any_Weapon|使 用 任 意 武 器 
+qstr_Use_Blunt_Weapons|使 用 钝 器 
+qstr_Hold_Your_Fire|停 止 射 击 
+qstr_Fire_At_Will|自 由 射 击 
+qstr_Us|我 方 
+qstr_Enemies|敌 方 
+qstr_Ready|存 活 
+qstr_Wounded|负 伤 
+qstr_Dead|战 死 
+qstr_Allies|友 方 
+qstr_Number_of_men_knocke|我 军 受 伤 ： {reg1}
+qstr_Number_of_men_left:_|剩 余 人 数 :{reg1}
+qstr_Opponents_Beaten:_{r|敌 军 受 伤 :{reg1}
+qstr_Opponents_Remaining:|剩 余 敌 人 :{reg1}
+qstr_Remain_in_retirement|决 定 退 隐 
+qstr_Go_back_to_the_adven|继 续 冒 险 
+qstr_You_have_retired_at_|你 在 经 过 {reg5}天 的 冒 险 到 达 {reg4}级 的 时 候 决 定 退 隐 了 
+qstr_Effect_on_Score|得 分 影 响 
+qstr_Settlements_owned_by|您 的 定 居 点 :{reg0}
+qstr_{reg0?+:}{reg0}|
+qstr_Friendly_Settlements|友 好 定 居 点 :{reg0}
+qstr_Hostile_Settlements:|敌 对 定 居 点 :{reg0}
+qstr_{reg0}|{reg0}
+qstr_Friendly_Commandants|友 方 指 挥 官 : {reg0}
+qstr_Enemy_Commandants:_{|敌 方 指 挥 官 : {reg0}
+qstr_Victories:_{reg0}|胜 利 :{reg0}
+qstr_Defeats:_{reg0}|失 败 :{reg0}
+qstr_Quests_Completed:_{r|任 务 完 成 ： {reg0}
+qstr_Companions_Found:_{r|找 到 的 同 伴 :{reg0}
+qstr_Companions_Lost/Depa|同 伴 失 踪 /离 开 :{reg0}
+qstr_Wealth:_{s31}|财 富 : {s31}
+qstr_Inventory:_{s31}|物 品 栏 财 产 :{s31}
+qstr_Renown:_{reg0}|声 望 :{reg0}
+qstr_Experience:_{reg0}|经 验 值 :{reg0}
+qstr_Days_Passed:_{reg0}|天 数 :{reg0}
+qstr_Difficulty:_{reg0}%|难 度 :{reg0}%
+qstr_{reg3?+:}{reg0}|
+qstr_TOTAL_SCORE:_{reg0}|总 分 数 :{reg0}
+qstr_Chest|胸 
+qstr_Belly|腹 部 
+qstr_Back|背 
+qstr_Arms|臂 
+qstr_Enter|进 
+qstr_Mouse_position:_{reg|鼠 标 位 置 : {reg1}, {reg2}
+qstr_Hit|命 中 
+qstr_Stay|中 止 
+qstr_Double|双 倍 
+qstr_{s31}|{s31}
+qstr_Bet:_{s35}|下 注 ： {s35}美 元 
+qstr_Money:_{s31}|金 钱 ： {s31}美 元 
+qstr_Bet:_{s31}|下 注 ： {s31}美 元 
+qstr_Done|完 成 
+qstr_Draw!_Your_bets_have|平 局 ！ 你 的 赌 注 已 经 退 还 给 你 了 
+qstr_Your_opponent_has_Bl|你 的 对 手 有 二 十 一 点 ！ 你 又 损 失 了 50%！ 
+qstr_You_have_Blackjack!_|你 有 二 十 一 点 ！ 你 获 利 了 50%！ 
+qstr_Bet:_0_cents|下 注 ： 0美 分 
+qstr_Your_opponent_busted|你 的 对 手 失 败 了 。 你 赢 了 ！ 
+qstr_You_busted._You_lose|你 完 蛋 了 。 你 输 掉 了 ！ 
+qstr_Your_opponent_has_a_|对 手 的 手 牌 显 然 更 好 。 你 输 了 ！ 
+qstr_You_have_a_better_ha|你 的 手 牌 比 对 手 强 。 你 赢 了 ！ 
+qstr_You_lose._Try_again?|你 输 了 ！ 再 来 一 次 ？ 
+qstr_You_win!_Try_again?|你 赢 了 ！ 再 来 一 次 ？ 
+qstr_Draw._Try_again?|平 局 。 再 来 一 次 ？ 
+qstr_Yes|是 
+qstr_No|不 
+qstr_Your_opponent_stays.|你 的 对 手 选 择 留 下 来 
+qstr_You_don_t_have_enoug|你 没 有 足 够 的 钱 
+qstr_You_stay.|你 选 择 留 下 来 
+qstr_You_doubled_down!_Yo|你 加 倍 了 ！ 所 以 只 能 再 抽 一 张 牌 
+qstr_Not_right_now.|现 在 不 行 
+qstr_Troop_Tree|兵 种 树 
+qstr_Cottonwood_Gang|棉 白 杨 帮 
+qstr_{s1}_of_{s3}_was_def|{s3}的 {s1}在 战 场 上 被 击 败 了 ， 但 设 法 逃 离 了 
+qstr_DEBUG:_{s1}_no_longe|DEBUG: {s1}不 在 带 领 一 支 队 伍 
+qstr_DEBUG:_{s1}_is_no_lo|DEBUG: {s1}不 在 是 一 名 俘 虏 
+qstr_DEBUG:_{s1}_is_now_a|DEBUG: {s1}现 在 是 玩 家 的 俘 虏 
+qstr_DEBUG:_{s1}_is_now_a_|DEBUG: {s1}现 在 是 {s2}的 俘 虏 
+qstr_1_dollar|1美 元 
+qstr_{reg1}_dollars|{reg1} 美 元 
+qstr_1_cent|1美 分 
+qstr_{reg1}_cents|{reg1} 美 分 
+qstr_{s3}|{s3}
+qstr_{s2}|{s2}
+qstr_{s2}_and_{s3}|{s2} 和 {s3}
+qstr_${reg1}|${reg1}
+qstr_{s1}.00|{s1}.00
+qstr_{s1}.0{reg1}|{s1}.0{reg1}
+qstr_{s1}.{reg1}|{s1}.{reg1}
+qstr_+{reg1}_to_party_mor|部 队 士 气 增 加 {reg1}
+qstr_Requires_{reg1}_inte|需 要 {reg1}点 智 力 才 能 读 
+qstr_Reading_Progress:_{r|阅 读 进 度 ： {reg1}%
+qstr_Wound_Treament|疗 伤 
+qstr_Trainer|教 练 
+qstr_Surgery|手 术 
+qstr_Prisoner_Management|俘 虏 管 理 
+qstr_Spotting|侦 察 
+qstr_Trail_Blazing|向 导 
+qstr_+1_to_{s1}_while_in_|置 于 物 品 栏 时 加 1点 {s1}技 能 
+qstr_You_should_not_see_t|你 不 应 该 看 到 这 个 项 目 
+qstr_Requires_10_STR_to_u|需 要 使 用 10个 STR
+qstr_Requires_{reg1}_stoc|需 要 {reg1}库 存 才 能 使 用 
+qstr_Small_delay_between_|技 能 提 升 后 会 使 能 力 发 动 后 的 的 冷 却 变 短 
+qstr_Rounds:_{reg1}|子 弹 : {reg1}
+qstr_Very_low_penalty_fro|最 低 骑 马 惩 罚 
+qstr_Low_penalty_from_hor|低 等 骑 马 惩 罚 
+qstr_Medium_penalty_from_|中 等 骑 马 惩 罚 
+qstr_High_penalty_from_ho|最 高 骑 马 惩 罚 
+qstr_Warpaint_can_be_cust|可 定 制 战 纹 
+qstr_in_the_camp_menu|在 营 地 菜 单 中 
+qstr_Move_here|移 动 到 这 里 
+qstr_View_notes|查 看 记 录 
+qstr__{s61}|
+qstr_ERROR:_More_than_15_|错 误 ： {s1}拥 有 15条 以 上 的 贸 易 线 路 。 
+qstr_{reg4}_killed_{reg5}|{reg4}死 亡 ， {reg5}受 伤 
+qstr_killed|死 亡 
+qstr_wounded|受 伤 
+qstr_{reg3?{reg3}:}_{s1}_|
+qstr_{s0}_{reg3?{reg3}:}_|
+qstr_{s0}^{reg3?{reg3}:}_|
+qstr_{s0}^TOTAL:_{reg3}__|{s0}^总 计 ： {reg3}({s2})
+qstr_None|无 
+qstr_^None|^ 无 
+qstr_nothing|无 
+qstr_{reg0}_village{reg1?|{reg0}村 庄 {reg1?:}
+qstr_{reg0}_castle{reg1?s|{reg0}城 堡 {reg1?:}
+qstr_{reg0}_castle{reg1?s:|{reg0}城 堡 {reg1?:} 以 及 {s0}
+qstr_{reg0}_town{reg1?s:}|{reg0}主 要 城 市 {reg1?:}
+qstr_{reg0}_town{reg1?s:}_|{reg0}主 要 城 市 {reg1?:} 以 及 {s0}
+qstr_{reg0}_town{reg1?s:}_{|{reg0}主 要 城 市 {reg1?:}， {s0}
+qstr_Your_opponents_are_r|你 的 对 手 已 经 准 备 好 了 
+qstr_Try_to_destroy_as_ma|你 需 要 在 两 分 半 钟 的 时 间 内 尽 可 能 多 的 摧 毁 目 标 
+qstr_Stay_behind_the_line|站 在 线 后 射 击 目 标 ， 尽 量 不 要 浪 费 任 何 一 发 弹 药 
+qstr_Battle_Advantage_=_{|战 场 优 势 为 ={reg0}
+qstr_{s9}_wants_you_to_re|{s9}希 望 你 能 够 在 接 到 进 一 步 的 指 令 以 前 跟 着 他 的 部 队 前 进 
+qstr_The_Duvalle_Gang|杜 瓦 勒 帮 
+qstr__Being_Raided_|（ 被 掠 夺 中 ） 
+qstr__Looted_|（ 已 被 掠 夺 ） 
+qstr__Under_Siege_|（ 被 包 围 ） 
+qstr_The_village_of_{s1}_|{s1}村 遭 受 了 {s2}的 掠 夺 
+qstr_{s3}_is_no_longer_un|{s3}不 再 陷 入 包 围 了 
+qstr_Enemies_spotted_near|在 {s1}附 近 发 现 敌 踪 
+qstr_{s1}_has_been_besieg|{s1}受 到 {s3}的 {s2}包 围 
+qstr_{s1}_is_chosen_as_th|{s1}被 选 为 {s2}的 元 帅 
+qstr_{s1}_is_the_new_mars|{s1}被 选 为 {s2}的 新 元 帅 
+qstr_{s1}_decided_to_do_n|{s1}决 定 什 么 都 不 去 做 
+qstr_{s1}_decided_to_gath|{s1}决 定 去 聚 集 军 队 
+qstr_{s1}_decided_to_besi|{s1}决 定 去 包 围 {s2}
+qstr_{s1}_decided_to_raid|{s1}决 定 去 掠 夺 {s2}
+qstr_{s1}_decided_to_atta|{s1}决 定 去 攻 击 {s2}
+qstr_{s1}_decided_to_attac|{s1}决 定 去 攻 击 在 {s2}附 近 的 敌 军 
+qstr_You_gained_{reg12}_r|你 获 得 了 {reg12}点 声 望 
+qstr_You_lose_{reg12}_ren|你 失 去 了 {reg12}点 声 望 
+qstr_Your_relation_with_{|你 与 {s1}的 关 系 提 升 了 
+qstr_Your_relation_with_{s|你 与 {s1}的 关 系 恶 化 了 
+qstr_You_gain_honour.|你 获 得 荣 誉 
+qstr_You_lose_honour.|你 失 去 荣 誉 
+qstr_{s1}_declared_war_ag|{s1}已 经 向 {s2}宣 战 
+qstr_{s1}_and_{s2}_have_m|{s1}与 {s2}已 经 达 成 了 停 战 协 议 
+qstr_{s2}_{reg3?was:is_cu|{s2}{reg3?曾 :正 }在 {s3}
+qstr_{s2}_{reg3?was:is}_t|{s2}{reg3?已 经 :正 在 }赶 去 {s3}， 而 {reg18?她 :他 }{reg3?之 前 :也 许 }在 {s4}{reg3?:附 近 }。 
+qstr_{s2}_{reg3?was:is}_i|{s2}{reg3?:正 }在 野 外 某 地 ， 而 {reg18?她 :他 }{reg3?之 前 :应 该 }在 {s3}{reg3?:附 近 }。 
+qstr_{s2}_{reg3?was:is}_b|{s2}{reg3?曾 :正 }被 囚 禁 在 {s3}。 
+qstr_{s2}_{reg3?was:has_b|{s2}{reg3?曾 :已 }被 {reg18?她 的 :他 的 }敌 人 俘 虏 。 
+qstr_{reg3?{s2}_s_locatio|{reg3?{s2}的 位 置 不 明 确 :我 不 知 道 {s2}在 哪 里 }。 
+qstr_{s6}_has_joined_your|{s6}加 入 了 你 的 队 伍 
+qstr_default|默 认 
+qstr_small|小 
+qstr_steppe|草 原 
+qstr_plain|平 原 
+qstr_snow___using_desert|雪 -适 用 沙 漠 
+qstr_desert|沙 漠 
+qstr_steppe_forest|草 原 森 林 
+qstr_plain_forest__forest|平 原 森 林 （ 森 林 ） 
+qstr_snow_forest___using_|雪 地 森 林 -适 用 沙 漠 森 林 
+qstr_regular|正 规 军 步 兵 
+qstr_snow___using_desert_|雪 -适 用 沙 漠 森 林 
+qstr_snow_forest___using_d|雪 地 森 林 -适 用 沙 漠 森 林 
+qstr_You_now_owe_{s31}_to|你 欠 {s1}{s31}美 金 
+qstr_Renown_value_for_thi|这 场 战 斗 的 声 望 评 估 为 {reg8}点 
+qstr_You_have_run_into_a_|你 陷 入 了 圈 套 之 中 ！ 
+qstr_Some_angry_farmer_gr|如 果 你 再 如 此 做 下 去 ， 愤 怒 的 农 民 就 会 拿 起 武 器 抵 抗 你 的 掠 夺 
+qstr_Some_civilists_of_th|这 个 城 市 的 绅 士 们 对 你 发 起 了 攻 击 ！ 
+qstr_You_are_ambushed_by_|你 被 平 克 顿 侦 探 埋 伏 了 ！ 
+qstr_You_are_attacked_by_|你 被 一 伙 强 盗 打 劫 了 ！ 
+qstr_Holding|坚 守 
+qstr_Following|跟 随 
+qstr_Charging|冲 锋 
+qstr_Advancing|前 进 
+qstr_Falling_Back|后 退 
+qstr_Standing_closer|靠 拢 
+qstr_Spreading_Out|散 开 
+qstr_Standing|站 立 
+qstr_N/A|无 效 
+qstr_Free|自 由 行 动 
+qstr_mount|上 马 
+qstr_dismount|下 马 
+qstr_Any_Weapon|任 意 武 器 
+qstr_Blunt_Weapons|钝 器 
+qstr_Infantry__{reg1}_|近 战 部 队 ({reg1})
+qstr_Archers__{reg2}_|射 手 （ {reg2}） 
+qstr_Cavalry__{reg3}_|骑 兵 （ {reg3}） 
+qstr_{reg4}|{reg4}
+qstr_{reg5}|{reg5}
+qstr_{reg6}|{reg6}
+qstr_{reg7}|{reg7}
+qstr_{reg8}|{reg8}
+qstr_{reg9}|{reg9}
+qstr_{reg10}|{reg10}
+qstr_{reg11}|{reg11}
+qstr_{reg12}|{reg12}
+qstr_{s1}_Rebels|{s1}叛 军 
+qstr_Given_by:_{s62}|给 予 人 :{s62}
+qstr_Given_on:_{s60}|开 始 于 :{s60}
+qstr_You_have_{reg0}_days|你 还 有 {reg0}天 来 完 成 这 个 任 务 。 
+qstr_This_quest_has_been_|任 务 完 成 。 找 {s59}谈 话 来 结 束 这 个 任 务 。 
+qstr_This_quest_has_been_s|任 务 成 功 。 与 {s59}谈 话 以 索 取 报 酬 。 
+qstr_This_quest_has_faile|任 务 失 败 。 找 {s59}谈 话 来 解 释 情 况 。 
+qstr_At_the_time_quest_wa|接 受 任 务 时 ： ^{s1}
+qstr_{s4}_is_in_{s5}|{s4}正 在 {s5}
+qstr_{s1}_is_infested_by_|{s1}受 到 强 盗 的 侵 扰 
+qstr_nowhere|无 
+qstr_{s7}_and_{s8}|{s7}和 {s8}
+qstr_{s7}_{s8}|{s7}, {s8}
+qstr_noone|无 
+qstr_{s9}_and_{s10}|{s9}和 {s10}
+qstr_{s9}_{s10}|{s9}, {s10}
+qstr_no_one|没 有 人 
+qstr_{s11}_and_{s12}|{s11}和 {s12}
+qstr_{s11}_{s12}|{s11}, {s12}
+qstr_{s13}_and_{s14}|{s13}和 {s14}
+qstr_{s13}_{s14}|{s13}, {s14}
+qstr_{s3}^^{s5}_is_contro|{s3}^^{s5} 由 {s6}控 制 着 。 ^^它 占 据 着 {s8}.^^它 的 指 挥 官 们 分 别 是 {s10}.^^{s5} 正 与 {s12}交 战 。 ^^{s5} 和 {s14}之 间 会 是 一 场 旷 日 持 久 的 战 争 。 
+qstr_{s3}^^{s5}_has_been_|{s3}^^{s5}已 经 被 击 败 
+qstr_{s3}^^{s5}_is_perman|{s3}^^{s5}与 {s14}爆 发 了 旷 日 持 久 的 战 争 。 
+qstr_{s5}_has_a_strength_|{s5}的 军 队 共 有 {reg1}人 。 
+qstr_The_last_time_you_sa|上 次 你 在 {s1}见 过 {{reg18?她 :他 }
+qstr_The_last_time_you_he|上 一 次 你 听 说 到 {{reg18?她 :他 }， {s1}
+qstr_Current_garrison_con|当 前 的 守 城 部 队 有 {reg5}人 。 ^ 共 有 {reg6}天 的 存 粮 。 
+qstr_Dirt_Poor|极 度 贫 困 
+qstr_Poor|贫 困 
+qstr_Average|一 般 
+qstr_Rich|富 有 
+qstr_Filthy_Rich|非 常 富 有 
+qstr_Manor|庄 园 
+qstr_A_manor_lets_you_res|有 了 一 个 庄 园 ， 你 就 可 以 在 村 子 中 休 息 ， 而 且 在 此 期 间 你 只 用 付 相 当 于 平 时 一 半 的 工 资 给 你 的 部 队 。 
+qstr_Hotel|旅 馆 
+qstr_An_oasis_of_comfort_|于 荒 野 中 的 一 片 绿 洲 。 在 这 样 的 小 镇 是 赚 不 了 大 钱 的 ， 但 这 却 是 你 商 业 帝 国 的 一 个 良 好 开 端 。 
+qstr_Livery_Stable|马 厩 
+qstr_Tends_to_the_needs_o|满 足 我 们 四 条 腿 朋 友 的 需 求 。 增 加 收 入 。 
+qstr_Way_Station|中 途 站 
+qstr_Contract_with_the_lo|与 当 地 驿 道 公 司 签 订 合 同 ， 提 供 餐 饮 、 住 宿 和 新 马 匹 。 增 加 酒 店 和 马 厩 的 收 入 。 
+qstr_Saloon|酒 馆 
+qstr_Nothing_like_a_shot_|没 有 什 么 比 一 杯 上 好 的 威 士 忌 更 能 消 除 旅 途 上 的 疲 惫 了 。 
+qstr_Gambling_Tables|赌 桌 
+qstr_You_pride_yourself_o|您 为 自 己 诚 信 经 营 的 赌 场 而 感 到 自 豪 。 当 然 ， 您 有 时 可 能 会 亏 损 ， 但 如 果 这 是 稳 赚 不 赔 的 生 意 ， 那 就 不 是 赌 博 了 。 
+qstr_Bordello|妓 院 
+qstr_Only_the_finest_qual|只 为 有 鉴 赏 力 的 绅 士 提 供 最 优 质 的 娱 乐 。 除 了 女 士 们 的 收 入 ， 她 们 的 出 现 还 会 为 您 的 其 他 企 业 吸 引 更 多 的 顾 客 。 
+qstr_Placer_Mining|砂 矿 开 采 
+qstr_Placer_or__tin_pan__|砂 矿 或 “ 锡 盘 ” 开 采 是 开 采 贵 金 属 的 最 基 本 形 式 。 增 加 城 镇 繁 荣 。 
+qstr_Sluice_Mining|水 闸 采 矿 
+qstr_Replacing_the_tin_pa|用 水 闸 代 替 锡 盘 可 以 更 好 的 发 展 矿 区 的 生 产 力 。 进 一 步 增 加 城 镇 的 繁 荣 。 
+qstr_Industrial_Mining|工 业 采 矿 
+qstr_Open_pit_or_shaft_mi|露 天 或 竖 井 开 采 以 寻 找 母 矿 脉 。 增 加 村 庄 繁 荣 。 
+qstr_Watch_Tower|瞭 望 塔 
+qstr_A_watch_tower_lets_t|有 了 瞭 望 塔 ， 就 可 以 使 村 民 更 早 的 发 出 警 报 ， 并 延 长 敌 人 掠 夺 这 村 子 的 时 间 25%。 
+qstr_School|学 校 
+qstr_A_shool_increases_th|有 了 一 个 学 校 ， 就 可 以 使 村 民 对 你 的 忠 诚 度 每 月 提 升 1点 。 
+qstr_Messenger_Post|驿 站 
+qstr_A_messenger_post_let|有 了 一 个 驿 站 ， 就 可 以 使 村 民 在 村 子 旁 发 现 敌 军 时 向 你 汇 报 ， 不 论 你 离 村 子 有 多 远 。 
+qstr_Jailhouse|监 狱 
+qstr_A_jailhouse_reduces_|有 了 一 个 监 狱 ， 就 可 以 使 被 俘 获 的 领 主 成 功 逃 跑 的 几 率 降 低 。 
+qstr_Prosperity_of_{s2}_h|{s2}的 繁 荣 度 从 {s3}变 到 {s4}。 
+qstr_{s4}_looks_upset.|{s4}看 起 来 很 失 落 。 
+qstr_your_party|你 的 部 队 
+qstr_{reg0?One_of_your_pr|{reg0?你 的 一 个 俘 虏 :俘 虏 }{s3}的 {s1}从 监 狱 脱 跑 了 ！ 
+qstr_You_brought_{reg3}_h|你 带 了 {reg3}头 牛 去 {s1}。 
+qstr_I_heard_that_cholera|我 听 说 这 附 近 霍 乱 疫 情 正 在 增 加 。 给 马 饮 水 时 要 小 心 。 
+qstr_I_heard_that_one_can|我 听 说 {s62}在 {s63}卖 得 很 便 宜 。 
+qstr_I_heard_that_they_pa|我 听 说 {s62}在 {s63}卖 的 很 贵 。 
+qstr_Log_entry_{reg3}:_ty|进 入 日 志 {reg3}： 方 式 {reg4}
+qstr_Center:_{s4}|中 心 ： {s4}
+qstr_Troop:_{s4}|兵 种 ： {s4}
+qstr_Lord:_{s4}|领 主 : {s4}
+qstr_Ally_party_is_presen|友 军 在 场 
+qstr_{s4}_is_present_at_e|{s4}在 这 里 
+qstr_Event_#{reg5}_type_{|事 件 #{reg5}, 类 型 {reg6}, 时 间 {reg8}: 玩 家 的 国 家 关 系 和 部 队 对 象 = {reg7}
+qstr_Event_#{reg5}_type_{r|事 件 #{reg5}， 类 型 {reg6}， 时 间 {reg8}： 玩 家 所 属 势 力 与 目 标 势 力 的 关 系 为 {reg7}
+qstr_Event_#{reg5}_type_{re|事 件 #{reg5}， 类 型 {reg6}， 时 间 {reg8}： 玩 家 所 属 势 力 与 目 标 的 关 系 为 {reg7}
+qstr_Event_#{reg5}_type_{reg|事 件 #{reg5}， 类 型 {reg6}， 时 间 {reg8}。 没 有 与 该 国 家 有 关 的 关 系 资 料 
+qstr_Event_#{reg5}_type_{reg6|事 件 #{reg5}， 类 型 {reg6}， 时 间 {reg8}。 玩 家 自 立 
+qstr_Elapsed_hours:_{reg7|已 过 去 的 小 时 ： {reg7}
+qstr_Reputation_type:_{s1|名 誉 类 型 ： {s15}
+qstr_Entries_up_to_#{reg5|进 入 #{reg5}时 跳 过 
+qstr_Delivered_{reg1}_dam|施 加 了 {reg1}点 伤 害 
+qstr_Received_{reg1}_dama|受 到 {reg1}点 伤 害 
+qstr_{s1}_Banda|{s1}执 法 队 
+qstr_{s1}_Lawmen|{s1}执 法 队 
+qstr_{s1}_Gang|{s1}帮 
+qstr_Delivered_{reg21}_da|施 加 了 {reg21}点 伤 害 
+qstr_Delivered_{reg21}_dam|对 坐 骑 造 成 {reg21}点 伤 害 
+qstr_Received_{reg21}_dam|承 受 {reg21}点 伤 害 
+qstr_Horse_received_{reg2|坐 骑 受 到 {reg21}点 伤 害 
+qstr_{s11}_killed_by_{s10|{s11}被 {s10}杀 死 了 
+qstr__+{reg3}|
+qstr__{reg3}|
+qstr_{s3}_*_honor_=_|{s3} *荣 誉 =
+qstr__{s4}|
+qstr_{s3}no_change_|{s3}不 变 )
+qstr_{s3}+{reg3}_|
+qstr_{s3}{reg3}_|
+qstr__|
+qstr_Persuasion_Attempt_S|尝 试 说 服 成 功 
+qstr_Persuasion_Attempt_F|尝 试 说 服 失 败 
+qstr_Loyal|忠 诚 的 
+qstr_Devoted|忠 实 的 
+qstr_Fond|尊 敬 的 
+qstr_Gracious|亲 切 的 
+qstr_Friendly|友 好 的 
+qstr_Supportive|热 切 地 
+qstr_Favorable|亲 切 地 看 着 你 的 
+qstr_Cooperative|合 作 的 
+qstr_Accepting|信 任 的 
+qstr_Indifferent|面 无 表 情 的 
+qstr_Suspicious|意 味 深 长 看 着 你 的 
+qstr_Grumbling|警 惕 地 看 着 你 的 
+qstr_Hostile|充 满 敌 意 的 
+qstr_Resentful|怨 恨 的 
+qstr_Angry|怒 目 而 视 的 
+qstr_Hateful|充 满 敌 意 的 
+qstr_Revengeful|仇 恨 的 
+qstr_Vengeful|势 同 水 火 的 
+qstr_{s2}_are_the_unorgan|{s2} 是 一 群 前 往 西 部 的 自 发 拓 荒 者 ， 他 们 忠 厚 老 实 又 勤 恳 ， 只 会 追 求 法 律 允 许 范 围 内 的 财 富 。 
+qstr_{s2}_are_the_unorgani|{s2}是 一 群 逃 亡 西 部 的 无 耻 杂 碎 ， 由 于 受 到 文 明 地 区 的 通 缉 捉 拿 ， 他 们 不 得 不 辗 转 依 靠 偷 窃 与 杀 人 为 生 
+qstr_{s2}_are_unorganized|{s2}是 一 群 脱 离 出 军 队 的 逃 兵 ， 既 无 法 回 家 也 不 能 工 作 ， 只 好 抓 起 枪 杆 为 了 谋 生 而 战 斗 
+qstr_{s2}_are_an_industri|{s2}是 一 个 勤 劳 而 又 美 丽 的 国 度 ， 在 血 腥 内 战 中 取 得 胜 利 后 迫 切 希 望 扩 张 自 己 位 于 西 部 的 势 力 范 围 ， 目 前 他 们 已 经 将 注 意 力 转 向 了 冲 突 不 断 的 西 部 边 境 
+qstr_{s2}_are_the_republi|{s2} 是 一 个 为 保 持 独 立 而 奋 斗 的 共 和 抵 抗 力 量 。 他 们 在 南 方 与 暴 君 马 克 西 米 安 一 世 作 战 ， 同 时 也 在 北 方 为 保 卫 边 境 而 战 。 
+qstr_{s2}_are_a_proud_rug|{s2} 是 自 豪 而 坚 韧 的 民 族 ， 拥 有 力 量 和 荣 誉 的 多 样 的 传 统 。 他 们 准 备 与 所 有 入 侵 者 战 斗 ， 以 保 护 他 们 的 土 地 和 生 活 方 式 。 
+qstr_{s2}_are_a_plains_pe|{s2} 是 生 活 在 平 原 的 民 族 ， 他 们 的 生 活 方 式 围 绕 着 马 匹 。 他 们 为 保 卫 狩 猎 地 和 保 护 自 身 文 化 而 战 。 
+qstr_{s2}_are_the_remnant|{s2} 是 拒 绝 放 弃 与 美 国 作 战 的 战 败 的 南 方 邦 联 军 队 的 残 余 。 
+qstr_{s2}_are_the_scatter|{s2} 是 脱 离 南 方 主 力 的 墨 西 哥 帝 国 军 的 散 兵 ， 目 的 是 骚 扰 墨 西 哥 共 和 军 ， 抢 占 先 机 。 
+qstr_{s2}_are_savage_Mexi|{s2} 是 残 忍 的 墨 西 哥 人 ， 他 们 会 在 边 境 城 镇 附 近 杀 害 毫 无 戒 心 的 路 人 。 他 们 会 从 死 者 身 上 取 下 头 皮 ， 然 后 卖 给 复 仇 团 体 ， 赚 取 丰 厚 利 润 。 
+qstr_{s2}_are_nomadic_war|{s2} 是 来 自 不 同 部 落 的 游 牧 战 士 ， 他 们 为 阻 止 边 境 殖 民 者 而 战 。 这 些 战 士 以 凶 猛 著 称 ， 很 少 会 手 下 留 情 。 
+qstr_{s2}_are_an_organize|{s2} 是 一 群 有 组 织 的 墨 西 哥 犯 罪 团 伙 ， 他 们 的 目 标 是 占 领 村 庄 并 以 此 定 居 。 他 们 占 领 的 村 庄 越 多 ， 他 们 就 能 夺 取 越 多 的 酒 、 子 弹 和 老 年 人 福 利 金 。 
+qstr_{s2}_are_an_organized|{s2}是 一 个 有 组 织 的 腐 败 执 法 队 伍 ， 他 们 很 乐 意 铲 除 鱼 肉 村 庄 的 犯 罪 分 子 并 用 自 己 的 “ 方 法 ” 取 而 代 之 。 他 们 有 那 么 几 颗 代 表 正 义 的 徽 章 ， 但 他 们 能 否 代 表 正 义 就 不 好 说 了 
+qstr_{s2}_are_an_organized_|{s2} 是 一 群 有 组 织 的 美 国 犯 罪 团 伙 ， 他 们 的 目 标 是 控 制 整 个 村 庄 并 恐 吓 民 众 。 他 们 希 望 通 过 占 领 更 多 定 居 点 来 满 足 自 己 对 权 力 、 性 和 金 钱 的 欲 望 。 
+qstr_We_like_you_enough_t|我 们 非 常 欣 赏 你 ， 让 我 们 招 募 这 些 部 队 :^^
+qstr_{s4}_{s5}:_|{s4} {s5}:
+qstr_{s4}__{reg0}_at|{s4} ({reg0} 在 
+qstr_{s4}_{s1}_each_^|{s4} {s1} 每 )^
+qstr_Actually_I_don_t_hav|事 实 上 ， 我 目 前 没 有 值 得 你 信 任 的 部 队 。 如 果 你 能 多 帮 帮 我 们 ， 也 许 我 们 会 让 你 指 挥 他 们 。 
+qstr_{s4}^Interested?|{s4}^感 兴 趣 ?
+qstr_DEBUG:_Removed_old_p|DEBUG: 移 除 旧 部 队 : {reg1}.
+qstr_DEBUG:_Populate_Ambu|DEBUG: 填 充 伏 击 小 队 模 板 ： 未 找 到 小 队 模 板 。 
+qstr_You_infringed_the_du|你 违 反 了 决 斗 规 则 ！ 
+qstr_Error:_Unknown_race_|错 误 ： 遇 到 未 知 的 种 族 。 
+qstr_DEBUG:_Generic_Battl|DEBUG: 普 通 战 斗 - 地 形 类 型 ： {reg0} - {s0}
+qstr_{s54}_is_a_claimant_|{s54}声 称 应 由 他 来 领 导 {s56}。 
+qstr_{s57}_and_{s58}|{s57} 和 {s58}
+qstr_{s57}_{s58}|{s57}, {s58}
+qstr_{reg18?She:He}|{reg18?她 :他 }
+qstr_^{s59}|^{s59}
+qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54}是 {s56}的 领 袖 。 ^:{s54} 是 {s56} 的 {s55} 的 下 属 。 ^}}声 望 ： {reg5}。 ^{reg9?{reg18?She:He} 是 {s58} 的 {reg18?女 士 :先 生 }。 :{reg18?她 :他 } 没 有 封 地 。 }{s59}
+qstr_{s0}_^^{reg18?She:He|{s0} ^^{reg18?她 :他 } 隶 属 于 {s30}.
+qstr_{s50}|{s50}
+qstr_The_village_of_{s50}|{s52}附 近 的 {s50}村 
+qstr_{s51}_belongs_to_{s1|{s51}归 {s2}的 {s1}所 有 。 ^
+qstr_{s2}It_has_no_villag|{s2}它 没 有 下 属 的 村 庄 。 ^
+qstr_{s2}{reg0?Its_villag|{s2}它 {reg0?的 下 属 的 村 庄 是 :的 下 属 的 村 庄 是 }{s8}。 ^
+qstr_{s2}Its_prosperity_i|{s2}它 的 繁 荣 度 为 : {s50}
+qstr_{s0}|{s0}
+qstr_{reg31}_dollars|{reg31} 美 元 
+qstr_{reg31}_cents|{reg31} 美 分 
+qstr_{s33}|{s33}
+qstr_{s32}|{s32}
+qstr_{s32}_and_{s33}|{s32} 和 {s33}
+qstr_everyone|所 有 人 
+qstr_infantry|步 兵 
+qstr_Archers|射 手 
+qstr_cavalry|骑 兵 
+qstr_{s1}_move_over_there|{s1}， 移 动 到 这 里 。 
+qstr_ERROR:_player_voice_|错 误 ： 玩 家 声 音 超 出 范 围 ： {reg1}
+qstr_{s1}_fell_unconsciou|{s1} 失 血 过 多 而 昏 迷 。 
+qstr_{s1}_died_of_blood_l|{s1} 失 血 过 多 而 死 亡 
+qstr_{reg1?_{reg1}_count_|{reg1? {reg1} 项 对 治 安 官 犯 有 一 级 谋 杀 罪 ^:}
+qstr_{reg2?_{reg2}_count_|{reg2? {reg2} 项 一 级 谋 杀 罪 名 ^:}
+qstr_{reg3?_{reg3}_count_|{reg3? {reg3} 项 袭 击 治 安 官 罪 名 ^:}
+qstr_{reg4?_{reg4}_count_|{reg4? {reg4} 项 暴 力 行 为 ^:}
+qstr_{reg5?_{reg5}_count_|{reg5? {reg5} 项 抢 劫 ^:}
+qstr_{reg6?_{reg6}_count_|{reg6? {reg6} 项 抢 劫 未 遂 ^:}
+qstr_{reg7?_{reg7}_count_|{reg7? {reg7} 项 扰 乱 治 安 罪 名 ^:}
+qstr_^^{s1}{s2}{s3}{s4}{s|^^{s1}{s2}{s3}{s4}{s5}{s6}{s7}^
+qstr_You_failed_to_comple|任 务 失 败 。 
+qstr_Town_is_hostile_reac|城 镇 上 的 人 敌 视 着 你 ， 到 达 郊 区 即 可 逃 脱 。 
+qstr_Cannot_leave_now.|现 在 不 能 离 开 。 
+qstr_You_failed.|你 失 败 了 。 
+qstr_Return_to_the_undert|回 到 白 杨 镇 的 葬 礼 承 办 人 那 里 
+qstr_You_picked_up_8_doll|你 从 这 个 老 人 的 尸 体 上 搜 到 了 8美 元 
+qstr_You_are_participatin|你 正 在 进 行 一 场 决 斗 ！ 收 起 你 的 枪 并 下 马 走 到 距 你 对 手 8米 远 的 地 方 。 
+qstr_Duel!|决 斗 ！ 
+qstr_Leave_your_gun_in_th|把 你 的 枪 收 起 来 ， 当 听 到 钟 声 时 再 拔 枪 。 
+qstr_duel|决 斗 
+qstr_You_were_defeated.|你 被 击 败 了 。 
+qstr_Rotate_with_the_mous|通 过 旋 转 鼠 标 ， 来 移 动 标 准 键 。 
+qstr_Shift/Control_for_Up|Shift/Ctrl  用 于  上 升 /下 降 ， 空 格 键 加 速 。 
+qstr_Numpad_Plus/Minus_to|数 字 键  加 号 （ + ） /减 号 （ - ） 用 于 改 变 灵 敏 度 ， Home 键 用 于 重 新 设 定 位 置 。 
+qstr_Home_to_reset_positi|返 回 重 置 位 置 。 结 束 翻 转 Y 轴 旋 转 
+qstr_Y_Rotation_Inverted|反 转 滑 鼠 Y轴 
+qstr_Y_Rotation_Normal|取 消 反 转 滑 鼠 Y轴 
+qstr_Sensitivity___25%__{|灵 敏 度 - 25% （ {reg8}， {reg9}） 
+qstr_Sensitivity_+_25%__{|灵 敏 度 + 25% （ {reg8}， {reg9}） 
+qstr_You_have_fallen_in_b|你 在 战 斗 中 倒 下 了 ， 但 你 的 士 兵 仍 将 继 续 战 斗 ！ 
+qstr_Press_TAB_at_any_tim|随 时 按 TAB 键 可 强 制 剩 余 部 队 撤 退 。 
+qstr_Press_TAB_to_end_the|按 “ TAB” 键 来 结 束 这 场 战 争 。 
+qstr_Tutorial|训 练 
+qstr_You_must_stay_behind|你 必 须 站 在 线 后 ！ 此 次 攻 击 无 效 。 
+qstr_You_killed_{reg9}_an|你 杀 了 {reg9}只 动 物 。 
+qstr_{reg8}_animals_have_|{reg8} 只 动 物 逃 跑 了 ！ 
+qstr_{s4}:_M{reg3}_2M{reg|{s4}: M{reg3}, 2M{reg4}, PC{reg5}, 2PC{reg6}, PM{reg7}
+qstr_The_west_had_a_terri|西 部 对 大 多 数 人 拥 有 巨 大 的 力 量 ， 把 诚 实 的 人 变 成 绝 望 的 不 法 之 徒 ， 把 普 通 人 变 为 传 奇 。 
+qstr_The_west_was_too_wil|对 于 大 多 数 女 性 来 说 ， 西 部 太 过 荒 凉 ， 但 生 活 在 那 里 的 女 性 却 坚 持 不 懈 ， 坚 韧 不 拔 。 
+qstr_Years_before_you_wer|在 你 出 生 的 许 多 年 前 ， 你 的 家 族 满 怀 希 望 地 加 入 了 西 部 大 开 拓 的 行 列 。 伴 随 着 数 千 辆 四 轮 马 车 的 吱 呀 声 ， 一 路 向 西 ， 他 们 的 旅 程 漫 长 但 充 满 了 希 望 热 情 。 ^^你 的 父 亲 是 … … 
+qstr_Years_before_you_were|在 你 出 生 的 许 多 年 前 ， 你 的 西 班 牙 祖 先 便 来 到 墨 西 哥 谋 生 ， 跨 越 大 洋 的 旅 程 十 分 艰 苦 ， 船 舱 里 拥 挤 又 黑 暗 ， 让 人 呼 吸 不 畅 。 最 终 ， 伴 随 着 狂 风 暴 雨 ， 他 们 终 于 踏 上 了 新 大 陆 的 土 地 。 ^^你 的 父 亲 是 … … 
+qstr_Years_before_you_were_|在 你 出 生 的 许 多 年 前 ， 最 早 的 移 民 者 便 开 始 向 西 部 进 发 寻 找 财 富 ， 一 些 部 落 与 他 们 交 易 ， 另 一 些 部 落 则 与 他 们 作 战 ， 在 那 时 ， ^^你 的 父 亲 是 … … 
+qstr_You_were_always_a_pa|你 是 一 位 坚 定 的 爱 国 者 ， 对 你 而 言 ， 与 其 活 着 面 对 被 南 方 邦 联 叛 军 撕 成 两 半 的 祖 国 ， 还 不 如 为 国 家 光 荣 的 战 死 。 你 加 入 了 合 众 国 的 军 队 ， 投 身 于 南 北 战 争 的 巨 浪 中 。 仅 仅 在 几 场 战 斗 后 ， 你 出 众 的 才 华 便 得 到 了 众 多 指 挥 官 的 认 可 ， 他 们 认 为 你 在 战 场 上 总 能 提 出 非 常 有 价 值 的 建 议 。 与 此 同 时 ， 经 过 战 争 的 历 练 ， 你 了 解 了 后 勤 补 给 的 重 要 性 和 军 队 工 程 师 与 战 地 医 生 们 在 战 斗 中 的 分 量 ， 你 认 识 到 ， 离 开 他 们 ， 仅 靠 士 兵 英 勇 的 作 战 是 无 法 赢 得 一 场 战 争 的 。 
+qstr_The_way_of_life_of_y|从 祖 先 那 里 继 承 下 来 的 生 活 方 式 彻 底 改 变 了 ， 你 认 识 到 在 尖 锐 的 刀 锋 前 ， 人 们 的 机 会 是 平 等 的 。 为 了 一 份 能 吃 饱 饭 的 工 作 和 一 柄 属 于 你 自 己 的 步 枪 ， 你 加 入 了 军 队 ， 投 身 于 南 北 战 争 的 巨 浪 之 中 。 可 是 ， 你 在 战 场 上 过 度 的 勇 敢 一 次 又 一 次 的 遭 到 侮 辱 ， 你 对 军 队 感 到 厌 恶 和 失 望 。 终 于 ， 战 争 即 将 迎 来 结 束 ， 你 也 将 从 重 压 下 解 放 出 来 ， 可 是 同 时 ， 你 也 意 识 到 ， 那 些 机 遇 也 不 知 在 何 时 悄 悄 从 你 的 指 缝 中 溜 走 了 。 
+qstr_You_never_trusted_th|如 你 的 祖 先 一 般 ， 你 从 未 相 信 过 联 邦 政 府 ， 而 现 在 你 正 准 备 和 你 的 祖 先 一 样 为 自 由 而 战 。 你 加 入 了 南 方 邦 联 的 部 队 ， 很 快 就 因 为 你 的 勇 猛 善 战 ， 对 战 局 准 确 的 把 握 以 及 你 在 战 场 上 令 敌 人 闻 风 丧 胆 的 恐 怖 身 影 而 闻 名 。 和 那 些 在 革 命 中 著 名 的 民 兵 领 袖 一 样 ， 你 很 快 的 认 识 到 到 诡 计 和 隐 秘 行 动 在 战 争 中 的 强 大 力 量 ， 在 面 对 敌 人 时 ， 敌 进 我 退 ， 敌 退 我 追 的 游 击 战 术 是 最 有 效 的 方 式 。 
+qstr_You_knew_you_had_fou|当 法 国 人 将 马 克 西 米 利 安 一 世 捧 上 墨 西 哥 统 帅 的 宝 座 时 ， 你 窃 喜 自 己 选 对 了 可 以 仰 赖 一 世 的 靠 山 。 当 初 ， 你 被 优 厚 的 报 酬 和 战 利 品 所 诱 惑 ， 加 入 了 佣 兵 部 队 ， 在 法 国 人 和 墨 西 哥 傀 儡 皇 帝 的 指 挥 下 作 战 。 在 所 有 人 中 ， 你 最 先 发 现 ， 虽 然 法 国 人 在 连 射 型 火 枪 的 应 用 方 面 远 远 落 后 ， 但 是 靠 着 拿 破 仑 式 的 战 略 ， 法 国 人 仍 然 有 一 战 之 力 。 但 不 幸 的 是 ， 当 拿 破 仑 三 世 宣 布 从 墨 西 哥 撤 军 时 ， 你 终 于 认 识 到 你 其 实 选 错 了 靠 山 。 你 迅 速 带 上 了 你 能 找 到 的 所 有 现 金 ， 趁 着 茫 茫 夜 色 向 北 方 逃 去 。 
+qstr_You_never_had_the_de|你 从 未 有 过 如 此 强 烈 的 在 战 场 上 献 身 的 愿 望 ， 但 是 当 你 听 说 法 国 人 已 经 占 领 了 墨 西 哥 的 城 市 并 将 一 个 法 国 人 捧 上 了 墨 西 哥 皇 帝 的 宝 座 时 ， 你 陷 入 了 无 法 平 静 的 狂 怒 。 你 马 上 加 入 了 墨 西 哥 共 和 派 的 军 队 ， 很 快 就 因 为 你 准 确 的 枪 法 和 毫 不 留 情 的 长 矛 而 闻 名 全 军 。 当 共 和 派 的 军 队 获 得 一 场 有 一 场 的 重 大 胜 利 后 ， 战 争 的 局 势 改 变 了 。 当 知 道 了 拿 破 仑 三 世 的 撤 军 宣 言 后 ， 你 明 白 你 和 墨 西 哥 傀 儡 政 权 的 战 斗 终 于 结 束 了 。 与 此 同 时 ， 你 决 定 给 你 的 军 旅 生 涯 画 上 一 个 句 号 。 目 送 着 出 发 解 放 首 都 的 战 友 们 离 开 后 ， 你 调 转 马 头 ， 伴 着 初 升 的 太 阳 向 北 方 驰 去 。 
+qstr_As_the_fighting_drew|由 于 战 斗 迫 使 许 多 士 兵 撤 离 该 地 区 ， 阿 帕 奇 和 纳 瓦 霍 领 导 人 看 到 了 一 个 绝 佳 的 机 会 ， 并 开 始 发 动 战 争 。 部 落 不 受 制 止 ， 在 整 个 平 原 上 肆 虐 。 最 终 ， 一 群 由 基 特 · 卡 森 领 导 的 志 愿 者 成 功 击 败 了 纳 瓦 霍 人 并 迫 使 他 们 投 降 。 然 而 ， 阿 帕 奇 部 落 撤 退 到 山 中 并 继 续 进 行 袭 击 。 你 在 战 斗 中 成 为 一 名 战 士 ， 并 以 荣 誉 冠 军 的 身 份 回 到 你 的 人 民 身 边 。 
+qstr_As_the_fighting_drew_|由 于 战 争 迫 使 大 量 士 兵 撤 离 该 地 区 ， 科 曼 奇 人 和 基 奥 瓦 人 的 领 导 人 加 强 了 对 白 人 的 袭 击 。 美 国 ​​士 兵 人 数 减 少 意 味 着 战 马 增 多 ， 伤 亡 减 少 。 你 们 最 辉 煌 的 战 斗 发 生 在 阿 多 比 墙 之 战 ， 你 们 迫 使 基 特 · 卡 森 和 他 的 志 愿 者 撤 退 ， 以 躲 避 对 你 们 村 庄 的 袭 击 。 在 多 年 的 袭 击 中 ， 你 们 成 为 了 一 名 坚 强 的 战 士 ， 也 是 你 们 人 民 心 目 中 的 英 雄 。 
+qstr_You_never_liked_the_|你 从 未 想 过 要 为 任 何 理 由 献 出 自 己 的 生 命 ， 你 也 清 楚 战 争 给 有 胆 识 和 想 法 的 人 带 来 了 巨 大 的 机 会 。 你 在 黑 市 上 展 开 竞 价 ， 把 走 私 来 的 武 器 和 各 种 商 品 卖 给 出 价 最 高 的 人 。 空 闲 的 时 候 ， 你 也 会 不 时 带 人 去 四 周 那 些 毫 无 防 备 的 自 耕 农 那 里 赚 点 外 快 。 你 很 快 地 学 会 了 用 人 们 的 恐 惧 来 取 乐 ， 同 时 ， 你 发 现 抢 劫 也 是 一 种 对 促 进 生 意 很 有 效 的 手 段 。 你 只 要 在 他 们 的 房 前 留 下 一 些 不 显 眼 的 羽 毛 或 者 一 把 战 斧 ， 用 不 了 几 个 小 时 ， 那 些 心 惊 胆 战 的 乡 巴 佬 就 会 过 来 用 高 价 买 走 每 一 件 你 刚 刚 偷 来 的 武 器 。 可 是 当 战 争 结 束 的 时 候 ， 你 悲 伤 地 发 现 你 的 财 源 慢 慢 枯 竭 了 。 
+qstr_You_viewed_the_war_a|你 认 为 战 争 是 对 生 命 的 不 敬 和 巨 大 的 浪 费 ， 你 的 天 职 就 是 保 护 那 些 你 重 视 和 爱 着 的 人 们 ， 所 以 ， 你 加 入 了 本 地 的 民 兵 组 织 ， 对 抗 近 在 眼 前 的 暴 行 而 不 是 发 生 在 远 方 的 血 腥 战 斗 。 可 是 当 越 来 越 多 的 人 加 入 战 争 后 ， 法 律 荒 废 了 ， 社 会 阴 暗 和 肮 脏 的 一 面 开 始 浮 现 ， 到 了 最 后 ， 甚 至 连 那 些 你 留 下 来 保 护 的 人 们 也 或 死 或 逃 。 只 有 你 仍 然 坚 守 着 这 片 土 地 ， 期 待 着 有 一 天 战 争 结 束 ， 你 所 爱 着 的 那 些 人 会 重 新 回 到 家 园 。 当 宿 命 的 那 一 天 到 来 时 ， 那 些 你 认 识 的 人 们 满 脸 悲 凉 ， 摇 摇 晃 晃 地 迈 着 毫 无 活 力 的 步 子 回 到 了 家 园 ， 他 们 的 惨 状 击 碎 了 你 一 直 以 来 的 努 力 ， 你 绝 望 的 发 现 ， 你 没 能 保 护 到 哪 怕 一 个 人 。 
+qstr_In_a_time_of_so_much|在 战 火 纷 飞 、 敌 人 众 多 的 时 代 ， 你 选 择 花 时 间 照 顾 你 的 人 民 。 所 有 体 格 健 壮 的 战 士 都 参 与 了 突 袭 ， 保 卫 部 落 和 供 养 部 落 的 责 任 落 到 了 部 落 中 最 可 靠 的 人 身 上 。 在 你 的 悉 心 照 料 下 ， 你 成 功 地 在 艰 难 时 期 保 护 了 你 的 人 民 。 
+qstr_When_the_war_came_it|战 争 爆 发 后 ， 夺 走 的 不 只 是 男 人 ， 还 有 父 亲 和 兄 弟 。 你 开 始 当 小 学 老 师 。 你 很 快 就 形 成 了 自 己 的 教 学 方 法 ， 甚 至 在 帮 助 最 困 难 的 孩 子 方 面 也 非 常 有 效 。 最 终 ， 由 于 家 庭 农 场 需 要 孩 子 的 劳 作 ， 出 勤 率 下 降 ， 不 再 需 要 你 的 服 务 。 
+qstr_You_were_unable_to_f|你 无 法 参 加 战 争 ， 但 你 仍 然 想 做 点 什 么 来 提 供 帮 助 。 你 加 入 了 志 愿 护 士 组 成 的 医 疗 队 ， 帮 助 治 疗 伤 员 。 有 时 ， 可 用 的 原 始 工 具 和 药 品 似 乎 让 战 争 看 起 来 更 令 人 愉 快 ， 但 你 很 快 就 学 会 了 如 何 应 对 。 最 终 有 一 天 ， 你 觉 得 你 已 经 看 过 足 够 多 的 坏 疽 肢 体 和 截 肢 ， 你 决 定 继 续 前 进 。 
+qstr_You_just_happened_to|就 在 你 正 玩 牌 时 ， 镇 上 最 愚 蠢 、 最 富 有 、 最 醉 的 人 走 进 了 酒 馆 。 几 个 小 时 后 ， 你 拿 走 了 他 们 身 上 的 所 有 东 西 ， 除 了 他 们 穿 的 衣 服 。 当 你 开 始 听 到 作 弊 的 指 控 时 ， 你 离 开 了 酒 馆 ， 在 当 地 交 易 商 那 里 变 现 了 他 们 的 资 产 ， 然 后 带 着 一 笔 小 财 富 逃 往 下 一 个 城 镇 。 
+qstr_In_your_day_to_day_t|在 你 日 复 一 日 的 旅 行 中 ， 你 遇 到 了 一 辆 刚 被 袭 击 的 马 车 。 你 知 道 那 不 是 印 第 安 人 干 的 ； 太 多 货 物 被 遗 弃 了 。 这 绝 对 是 土 匪 的 作 为 ， 很 明 显 他 们 只 是 为 了 钱 。 幸 运 的 是 ， 他 们 留 下 了 许 多 别 的 贵 重 物 品 ， 像 任 何 善 于 抓 住 机 会 的 人 一 样 ， 你 决 定 拿 走 它 们 。 
+qstr_You_were_very_surpri|你 感 到 惊 讶 ， 你 最 近 的 旅 行 中 没 有 发 生 任 何 异 常 情 况 。 通 常 情 况 下 ， 你 的 生 活 充 满 了 新 鲜 事 。 也 许 日 子 开 始 变 得 平 淡 。 另 一 方 面 ， 也 许 这 只 是 暴 风 雨 前 的 宁 静 ......
+qstr_While_traveling_alon|在 你 独 自 的 旅 途 中 ， 你 遭 到 了 土 匪 的 伏 击 。 在 随 后 的 战 斗 中 你 被 打 昏 。 当 你 醒 来 时 ， 你 发 现 你 携 带 的 所 有 东 西 都 被 偷 了 ！ 
+qstr_Back_to_the_beginnin|退 回 开 始 … … 
+qstr_View_next_segment...|查 看 下 节 … … 
+qstr___| -
+qstr__+| +
+qstr_^No_food:___{reg7}|^食 物 短 缺 ： -{reg7}
+qstr_^Wage_debt:___{reg6}|^ 拖 欠 工 资 ： -{reg6}
+qstr_Current_party_morale|当 前 队 伍 士 气 ： {reg5}。 ^当 前 队 伍 士 气 修 正 值 为 ： ^^基 础 士 气 ： +50^队 伍 规 模 ： {s2}{reg1}^统 御 技 能 ： {s3}{reg2}^食 物 品 种 ： {s4}{reg3}{s5}{s6}^最 近 事 件 ： {s7}{reg4}^总 计 ： {reg5}
+qstr_Defending|防 卫 中 
+qstr_Gathering_army|集 结 军 队 中 
+qstr_Besieging_{s11}|围 攻 {s11}中 
+qstr_Raiding_{s11}|掠 夺 {s11}中 
+qstr_Attacking_enemies_ar|进 攻 {s11}附 近 的 敌 人 中 
+qstr_No_one|没 事 。 
+qstr_{s9}{s10}^Current_st|{s9}{s10}^现 阶 段 状 况 ： {s11}^元 帅 ： {s12}^最 后 的 进 攻 持 续 了 ： {reg1}小 时 ^攻 击 方 最 多 剩 下 ： {reg2}^^
+qstr_Selected_faction_is:|选 择 派 系 为 ： {s10}^^{s9}
+qstr_You_are_currently_re|你 正 在 阅 读 {s8}。 
+qstr_You_are_not_reading_|你 没 有 在 读 任 何 书 籍 。 
+qstr_none|无 
+qstr_{s5}_and_{s6}|{s5} 和 {s6}
+qstr_{s5}_{s6}|{s5}, {s6}
+qstr_Renown:_{reg2}.^Hono|声 望 值 为 ： {reg2}。 ^荣 誉 级 别 为 ： {reg3}。 ^朋 友 ： {s8}。 ^敌 人 ： {s6}。 ^{s9}
+qstr_Your_estates_are:_{s|你 的 封 地 在 ： {s8}。 ^{s9}
+qstr_You_are_a_protector_|你 是 {s8}的 保 护 者 。 ^{s9}
+qstr_Current_party_size_l|当 前 的 部 队 上 限 为 {reg5}^当 前 部 队 上 限 的 修 正 为 ： ^^因 基 础 人 数 ： +10^因 玩 家 统 御 ： {s2}{reg1}^因 玩 家 魅 力 ： {s3}{reg2}^因 玩 家 声 望 ： {s4}{reg3}^总 计 ： {reg5}
+qstr_{s3}^{s2}_has_been_b|{s3}^{s2}已 被 围 攻 。 
+qstr_{s0}_has_{reg0}_cent|在 围 攻 下 ， {s0}拥 有 {reg0}美 分 。 ^{s3}
+qstr_Total_weekly_wages:_|每 周 薪 资 支 出 :{reg0}^当 前 现 金 :{reg1}
+qstr_Your_relations_with_|你 与 各 个 阵 营 的 关 系 为 ： ^^主 要 派 系 ： 
+qstr_{s1}^{s4}:_{reg1}__{|{s1}^{s4}: {reg1} ({s3})
+qstr_{s1}^^Gang_Factions:|{s1}^^帮 派 派 系 ： 
+qstr_{s1}^^Minor_Factions|{s1}^^小 派 系 ： 
+qstr_{s1}^^Special_Factio|{s1}^^特 殊 派 系 ： 
+qstr_Player_renown_is_inc|玩 家 声 望 上 升 100点 。 
+qstr_One_Veteran_Voluntee|一 名 美 军 志 愿 老 兵 已 加 入 您 的 队 伍 。 
+qstr_One_Carabinero_has_b|一 名 墨 西 哥 卡 宾 枪 骑 兵 已 加 入 您 的 队 伍 。 
+qstr_One_Comanche_Wind_Ri|一 名 科 曼 切 驭 风 掠 夺 者 已 加 入 您 的 队 伍 。 
+qstr_One_Apache_Warrior_h|一 名 阿 帕 奇 部 落 武 士 已 加 入 您 的 队 伍 。 
+qstr_{reg1}_{s1}_{reg2?ac|{reg1}个 {s1}{reg2?接 受 :接 受 }你 的 提 议 。 
+qstr_No_one_accepts_the_o|没 有 人 接 受 这 个 提 议 。 
+qstr_A_Silent_Killer|一 名 无 声 杀 手 
+qstr_An_American_Soldier|一 名 美 利 坚 士 兵 
+qstr_An_American_Settler|一 位 美 利 坚 居 民 
+qstr_A_Mexican_Officer|一 名 墨 西 哥 军 官 
+qstr_An_Apache_Warrior|一 位 阿 帕 奇 部 落 武 士 
+qstr_A_Comanche_Tribal_Le|一 位 科 曼 切 部 落 首 领 
+qstr_ERROR|错 误 
+qstr_You_start_reading_{s|你 开 始 读 {s2}。 你 决 定 把 它 带 在 身 边 ， 任 何 有 空 的 时 候 就 读 几 页 。 
+qstr_You_flip_through_the|你 翻 着 {s2}， 但 你 发 现 里 面 的 内 容 很 难 理 解 。 看 了 几 页 后 ， 你 感 觉 到 头 很 痛 ， 然 后 放 弃 阅 读 了 。 
+qstr_You_paid_{s13}_of_yo|你 支 付 了 你 手 头 {s14}中 的 {s13}给 你 的 部 下 ， 现 在 你 还 有 {s15}。 
+qstr_Your_debt_to_your_me|你 总 共 拖 欠 了 你 的 部 下 工 资 {s13}， 但 是 ， 你 的 口 袋 里 只 有 {s14}。 当 拖 欠 的 工 资 累 计 到 {s15}时 ， 你 的 部 队 将 会 失 去 士 气 。 
+qstr_This_week_s_wages:_{|本 周 工 资 ： {s16}^之 前 拖 欠 工 资 ： {s12}美 分 ^总 共 要 支 付 ： {s13}^现 有 资 金 ： {s14}^^{s1}
+qstr_{s32}Your_honor_has_|{s32}你 的 荣 誉 值 大 幅 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_honor_has_g|{s32}你 的 荣 誉 值 大 大 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_honor_has_m|{s32}你 的 荣 誉 值 适 当 的 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_honor_has_s|{s32}你 的 荣 誉 值 稍 微 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_dishonor_h|{s32}您 的 无 耻 值 已 大 幅 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_dishonor_ha|{s32}您 的 无 耻 值 已 大 大 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_dishonor_has|{s32}您 的 无 耻 值 已 适 当 的 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_dishonor_has_|{s32}您 的 无 耻 值 已 稍 微 调 整 了 这 一 变 化 。 
+qstr_{s32}Your_honor_did_|{s32}你 的 荣 誉 值 对 此 变 化 没 有 影 响 。 
+qstr_{s32}^^Your_new_rela|{s32}^^你 的 新 关 系 是 :^
+qstr_{s32}^{s4}:_{reg1}_{|{s32}^{s4}: {reg1} {s3}
+qstr_{s32}^|{s32}^
+qstr_Villagers|村 民 
+qstr_You_have_encountered|你 遇 到 {s1}了 。 
+qstr_You_have_engaged_{s1|你 与 {s1}开 战 了 ， 他 们 曾 经 袭 击 过 {s3}。 
+qstr_You_were_caught_by_{|当 你 带 着 部 下 在 {s3}掠 夺 的 时 候 ， 被 {s1}撞 见 了 。 
+qstr_You_were_victorious!|你 获 胜 了 ！ 
+qstr_Your_side_lost_the_b|你 们 这 边 彻 底 失 败 了 。 
+qstr_You_re_too_wounded_t|你 受 了 重 伤 ， 无 法 战 斗 ， 你 的 同 伴 们 把 你 抬 走 了 。 
+qstr_You_have_defeated_th|你 击 败 了 敌 人 。 
+qstr_You_have_retreated_f|你 撤 离 了 战 场 。 
+qstr_^^Ally_Casualties:{s|^^友 军 伤 亡 ： {s0}
+qstr_{s1}_of_{s3}_managed|{s3}的 {s1}设 法 逃 离 。 
+qstr_{s17}|{s17}
+qstr_Victory_comment._Pla|胜 利 的 评 价 。 玩 家 单 独 赢 了 。 
+qstr_Ordinary_victory_com|普 通 胜 利 的 评 价 。 玩 家 尽 了 至 少 40%的 力 了 。 
+qstr_Player_participation|玩 家 参 与 的 评 价 。 敌 人 至 少 有 1000的 初 始 强 度 。 
+qstr_No_victory_comment._|无 胜 利 的 评 价 。 这 场 战 斗 很 小 ， 玩 家 尽 的 力 还 不 到 友 军 的 40%。 
+qstr_Some_of_your_tendons|你 的 一 些 肌 腱 在 战 斗 中 受 伤 了 ， 你 失 去 1点 力 量 。 
+qstr_You_took_a_nasty_wou|你 受 到 了 严 重 的 伤 害 ， 以 至 你 恢 复 以 后 腿 脚 还 是 有 一 些 小 的 不 便 。 你 失 去 1点 敏 捷 。 
+qstr_You_have_trouble_thi|这 场 战 斗 结 束 以 后 ， 你 发 现 你 思 考 问 题 的 时 候 有 些 困 难 ， 也 许 是 因 为 战 斗 中 你 的 头 部 挨 了 特 别 重 的 一 击 。 而 且 现 在 你 频 繁 地 感 到 头 痛 。 你 的 智 力 下 降 1点 。 
+qstr_Perhaps_I_m_getting_|也 许 我 的 运 气 在 变 差 … … 
+qstr_Retirement_is_starti|你 越 来 越 希 望 能 够 撤 离 。 
+qstr_No_matter!_I_will_pe|没 事 的 ！ 我 能 坚 持 下 去 ！ 
+qstr_What_did_I_do_to_des|我 到 底 做 了 什 么 才 会 遭 受 这 样 的 对 待 ？ 
+qstr_I_suppose_it_ll_make|我 猜 这 些 至 少 可 以 构 造 出 一 个 很 好 的 故 事 … … 
+qstr_Total_number_of_batt|战 斗 参 与 总 人 数 ： {reg0}
+qstr_Player_retreats_from|玩 家 从 战 场 里 撤 退 了 。 
+qstr_{s9}_wants_you_to_fo|{s9}希 望 你 能 够 在 接 到 进 一 步 的 指 令 以 前 跟 着 他 的 部 队 前 进 。 
+qstr_{s8}_of_{s9}|{s9}的 {s8}
+qstr__You_control_this_fo|你 掌 控 着 这 座 营 垒 。 
+qstr__This_fort_is_under_|{s7}掌 控 着 这 座 营 垒 。 
+qstr__This_fort_seems_to_|这 座 营 垒 看 起 来 不 属 于 任 何 人 。 
+qstr__You_control_this_to|你 掌 控 着 这 座 城 镇 。 
+qstr__This_town_is_under_|{s7}掌 控 着 这 座 城 镇 。 
+qstr__The_townsfolk_here_|这 些 镇 民 公 开 宣 布 这 是 他 们 的 独 立 镇 。 
+qstr_town|城 镇 
+qstr_fort|营 垒 
+qstr_hotel|旅 馆 
+qstr_The_{reg6?town_s:cas|好 像 {reg6?城 镇 的 ： 营 垒 的 }食 品 仓 库 中 的 存 粮 能 够 支 持 {reg3}天 。 
+qstr_The_{reg6?town_s:cast|{reg6?城 镇 的 ： 营 垒 的 }食 品 仓 库 中 已 经 没 有 存 粮 了 ， 守 城 人 员 快 要 饿 死 了 。 
+qstr_You_re_preparing_to_|你 正 准 备 攻 击 围 墙 ， 需 要 {reg9}小 时 的 时 间 准 备 。 
+qstr_Your_forces_are_buil|你 的 部 队 正 在 制 造 攻 城 塔 ， 需 要 {reg9}小 时 完 成 。 
+qstr_You_are_ready_to_att|你 准 备 好 随 时 攻 击 围 墙 了 。 
+qstr_The_siege_tower_is_b|攻 城 塔 造 好 了 ， 现 正 等 待 进 攻 命 令 。 
+qstr_As_a_last_defensive_|你 撤 退 到 要 塞 的 大 厅 里 进 行 最 后 的 防 御 。 你 和 你 手 下 残 余 的 士 兵 将 准 备 在 这 里 接 受 一 场 恶 战 。 如 果 你 战 败 了 ， 你 就 无 路 可 退 了 。 
+qstr_You_ve_been_driven_a|你 被 敌 人 从 城 墙 上 面 赶 下 去 了 ， 现 在 敌 人 大 量 涌 入 街 道 内 。 如 果 你 能 击 败 他 们 ， 你 也 许 能 扭 转 局 势 ， 反 败 为 胜 。 
+qstr_You_ve_breached_the_|你 已 经 突 破 了 城 墙 ， 但 是 那 些 顽 固 的 守 卫 者 继 续 在 街 道 上 抵 抗 你 的 攻 击 ！ 你 得 消 灭 他 们 才 能 攻 击 城 镇 中 心 的 要 塞 。 
+qstr_The_town_centre_is_y|这 个 城 镇 的 镇 广 场 是 你 的 了 ， 但 是 剩 下 的 守 卫 者 撤 退 到 要 塞 里 了 。 你 要 完 全 消 灭 他 们 才 能 取 得 完 全 的 胜 利 。 
+qstr_The_remaining_defend|剩 下 的 守 卫 撤 退 到 要 塞 这 个 最 后 的 防 线 。 你 必 须 冲 进 去 清 除 剩 余 的 抵 抗 力 量 。 
+qstr_However_since_you_ar|然 而 ， 自 从 你 放 弃 向 {s9}发 的 誓 言 。 他 是 绝 对 不 会 承 认 你 是 这 个 {reg8?城 镇 :营 垒 }的 {领 主 /领 主 }。 
+qstr_The_enemy_has_been_f|敌 人 被 迫 撤 退 了 。 进 攻 停 止 了 ， 但 是 围 城 还 在 继 续 。 
+qstr_{s8}_of_the_{s9}|{s9}的 {s8}
+qstr__This_village_and_th|这 个 村 子 及 周 围 的 土 地 属 于 你 。 
+qstr__You_remember_that_t|你 记 得 这 个 村 子 及 周 围 的 土 地 属 于 {s7}。 
+qstr__These_lands_are_und|这 些 土 地 不 属 于 任 何 人 。 
+qstr__{s3}__{reg9}_.| {s3} ({reg9})。 
+qstr__The_village_is_infe|这 个 村 子 受 到 {reg8}个 {s35}袭 击 。 
+qstr__The_village_has_bee|这 个 村 庄 受 到 了 掠 夺 ， 当 你 经 过 那 些 烧 毁 的 房 屋 时 ， 无 数 冤 魂 四 散 而 去 。 
+qstr__The_village_is_bein|村 庄 已 遭 到 袭 击 。 
+qstr_village|村 庄 
+qstr_No_one_here_seems_to|这 里 好 像 没 有 人 想 加 入 你 的 部 队 。 
+qstr_One_{s3}_volunteer_t|一 个 {s3}的 志 愿 者 决 定 跟 随 你 。 
+qstr_{reg5}_{s3}_voluntee|{reg5}个 {s3}的 志 愿 者 跟 随 你 
+qstr_One_{s3}_volunteers_|1个 {s3}的 志 愿 者 跟 随 你 。 
+qstr_{reg5}_{s3}_volunteer|{reg5}个 {s3}的 志 愿 者 决 定 跟 随 你 。 
+qstr_Try_as_you_might_you|不 论 你 怎 么 努 力 ， 你 都 没 有 能 打 败 这 些 强 盗 。 强 盗 们 十 分 生 气 地 烧 毁 了 村 子 来 报 复 那 些 农 民 ， 然 后 离 开 这 个 烧 焦 的 地 方 去 寻 找 别 的 地 方 进 行 掠 夺 。 
+qstr_{s18}_{s0}|{s18}, {s0}
+qstr_The_{s17}_has_no_imp|{s17}没 有 升 级 的 设 施 。 
+qstr_The_{s17}_has_the_fo|{s17}有 如 下 升 级 的 设 施 ： {s18}。 
+qstr_The_assasins_beat_yo|刺 客 把 你 放 倒 ， 然 后 让 你 躺 在 地 上 等 死 … … 
+qstr_You_have_fallen._The|你 倒 下 了 。 强 盗 们 迅 速 从 你 的 身 上 搜 刮 钱 财 ， 然 后 消 失 在 夜 幕 中 。 他 们 仅 仅 是 没 有 杀 了 你 。 
+qstr_Luckily_some_of_your|很 幸 运 的 是 ， 你 的 一 些 同 伴 发 现 你 没 有 回 来 就 出 来 寻 找 你 ， 并 且 发 现 你 躺 在 路 边 。 他 们 急 忙 把 你 抬 带 安 全 的 地 方 并 为 你 包 扎 伤 口 。 
+qstr_Luckily_some_passing|很 幸 运 的 是 ， 一 些 路 过 的 镇 民 发 现 你 躺 在 路 边 上 ， 他 们 差 点 就 把 你 当 成 乞 丐 了 。 他 们 把 你 抬 到 最 近 的 旅 馆 里 并 为 你 包 扎 伤 口 。 
+qstr_Forget_the_cattle!_P|别 管 那 些 牛 了 ， 想 活 命 的 话 就 准 备 作 战 ！ 
+qstr_You_fail_to_steal_an|你 没 能 偷 到 一 头 牛 。 当 地 居 民 发 现 了 你 的 行 为 ， 他 们 拿 起 武 器 向 你 冲 来 。 
+qstr_You_fail_to_steal_any|你 没 能 偷 到 一 头 牛 。 虽 然 当 地 居 民 发 现 了 你 的 行 为 ， 但 是 他 们 无 力 反 抗 。 
+qstr_You_drive_away_{reg1|你 从 村 子 的 牛 栏 里 赶 走 了 {reg17}{reg12?头 :头 }牛 。 
+qstr_Forget_the_horses!_P|别 管 那 些 马 了 ， 想 活 命 的 话 就 准 备 作 战 ！ 
+qstr_You_fail_to_steal_any_|你 没 能 偷 到 一 匹 马 。 当 地 居 民 发 现 了 你 的 行 为 ， 他 们 拿 起 武 器 向 你 冲 来 。 
+qstr_You_fail_to_steal_any_h|你 没 能 偷 到 一 匹 马 。 当 地 居 民 发 现 了 你 的 行 为 ， 但 是 他 们 无 力 反 抗 。 
+qstr_You_drive_away_{reg17|你 从 村 子 的 马 圈 里 赶 走 了 {reg17}匹 马 。 
+qstr_The_bank_s_guards_wi|银 行 守 卫 将 阻 止 任 何 抢 劫 银 行 的 人 ， 只 有 击 败 他 们 才 能 进 入 银 行 。 
+qstr_Some_of_the_angry_vi|一 些 愤 怒 的 农 民 抓 起 武 器 抵 抗 你 的 暴 行 ， 如 果 你 想 继 续 干 活 的 话 ， 得 先 摆 平 他 们 。 
+qstr_You_are_at_{s2}.|你 现 在 在 {s2}。 
+qstr__You_have_successful|你 成 功 潜 入 了 。 
+qstr___{s31}_per_night_|（ 每 晚 {s31}） 
+qstr_Moreover_you_earn_{s|此 外 ， 你 聪 明 通 过 下 注 赚 到 了 {s11}......
+qstr_Victory_is_yours!_Yo|你 赢 了 ！ 你 在 这 场 混 战 中 获 胜 了 ， 但 是 你 得 准 备 好 进 入 下 一 轮 比 赛 。 
+qstr_You_have_been_bested|你 在 混 战 重 被 打 败 了 ， 但 是 竞 技 场 老 板 相 当 认 可 你 的 技 能 和 勇 气 很 认 可 ， 允 许 你 进 入 下 一 轮 比 赛 。 
+qstr_{s11}^{s12}|{s11}^{s12}
+qstr_You_were_beaten._The|你 被 打 败 了 ， 这 些 农 民 被 他 们 的 胜 利 所 鼓 舞 ， 但 是 你 想 交 给 他 们 的 东 西 他 们 可 能 没 有 真 正 掌 握 … … 
+qstr_After_beating_your_l|在 你 击 倒 最 后 一 个 对 手 后 ， 你 向 这 些 农 民 解 释 怎 样 更 好 地 防 御 这 样 的 一 击 。 希 望 他 们 能 接 受 这 些 经 验 ， 下 次 能 提 前 做 好 准 备 。 
+qstr_The_bandits_are_brok|这 些 强 盗 被 打 败 了 ！ 那 些 还 活 着 的 和 意 识 还 清 醒 的 都 夹 着 尾 巴 逃 跑 了 ， 他 们 惧 怕 这 些 农 民 和 他 们 的 新 教 官 。 
+qstr_{s1}_s_Steamboat|{s1}的 汽 船 
+qstr_^{s3}_=_{reg1}{s1}|^{s3} = {reg1}{s1}
+qstr_^{s3}_=_{reg1}{s2}|^{s3} = {reg1}{s2}
+qstr_However_{reg3?You_ar|不 过 ， {reg3?你 :{s1}}不 能 找 到 任 何 能 够 给 你 带 来 利 润 的 商 品 。 
+qstr_^Buying_{s4}_here_an|^在 这 里 购 买 {s4}然 后 卖 到 {s5}去 ， 将 会 获 得 每 件 商 品 {s31}美 分 的 利 润 。 {s3}
+qstr_{reg3?You_find:{s1}_|{reg3?你 :{s1}}找 到 下 列 物 品 ： ^{s3}
+qstr_{s2}^{reg1}_{s1}_ear|{s2}^{reg1}个 {s1}获 得 {reg0}点 经 验 。 
+qstr_{s2}^{s1}_earned_an_|{s2}^{s1}获 得 了 {reg0}点 额 外 的 经 验 。 
+qstr_^You_earned_{reg0}_e|^你 获 得 了 {reg0}点 经 验 。 {s2}
+qstr_The_training_didn_t_|训 练 进 行 得 很 糟 糕 。 
+qstr_The_training_didn_t_g|训 练 进 行 得 不 太 好 。 
+qstr_The_training_went_qu|训 练 进 行 得 很 好 。 
+qstr_The_training_went_ve|训 练 进 行 得 非 常 好 。 
+qstr_The_training_went_pe|训 练 进 行 得 很 完 美 。 
+qstr_The_bounty_hunters_h|赏 金 猎 人 活 捉 了 你 。 你 不 知 道 接 下 来 要 去 哪 里 ， 但 你 猜 他 们 会 把 你 带 去 领 取 赏 金 。 
+qstr_Your_enemies_take_yo|你 的 敌 人 将 你 俘 虏 。 
+qstr_After_painful_days_o|在 经 历 了 作 为 囚 犯 被 拖 来 拖 去 的 痛 苦 日 子 后 ， 你 找 到 了 机 会 并 逃 离 了 赏 金 猎 人 。 ^^不 幸 的 是 ， 他 们 注 意 到 了 你 的 逃 跑 并 正 在 追 捕 ！ 
+qstr_After_painful_days_of|在 经 历 了 作 为 囚 犯 被 拖 拽 的 痛 苦 日 子 后 ， 你 找 到 了 机 会 并 逃 离 了 囚 禁 者 ！ 
+qstr_outlaws|不 法 之 徒 
+qstr_commoners|淘 金 者 
+qstr_The_bounty_hunters_ha|赏 金 猎 人 终 于 停 手 了 。 看 来 ， 悬 赏 你 的 人 {s2}已 经 安 排 将 你 交 给 {s1}。 ^^
+qstr_{s0}You_see_the_boun|{s0}你 看 到 赏 金 猎 人 和 警 卫 交 换 金 钱 并 握 手 。 然 后 一 个 袋 子 套 在 你 的 头 上 ， 你 被 带 回 牢 房 。 
+qstr_{s13}_asked_you_to_r|{s13} 要 求 你 带 着 至 少 {reg13} 支 部 队 向 他 报 告 。 
+qstr_{s13}_ordered_you_to|{s13} 命 令 你 加 入 对 {s14} 的 攻 击 。 
+qstr_Find_and_speak_with_|找 到 {s4} 的 {s3} 并 与 他 交 谈 ， 向 他 宣 誓 效 忠 。 
+qstr_you|你 
+qstr_You_and_your_compani|你 和 你 的 同 伴 
+qstr_You|你 
+qstr__have_been_separated|已 经 与 你 的 部 队 失 散 并 且 必 须 孤 身 作 战 ！ 
+qstr__must_prepare_to_mak|必 须 做 好 准 备 以 表 明 自 己 的 立 场 ！ 
+qstr_You_have_been_ambush|你 遭 到 了 {s1}的 伏 击 ！ ^^{s2}{s3}
+qstr_All_Deer_Escaped!|鹿 全 都 跑 啦 ！ 
+qstr_Buffalos_Escaped!|野 牛 逃 走 了 ！ 
+qstr_The_bandits_beat_you|土 匪 击 倒 了 你 ， 留 下 你 在 原 地 等 死 。 
+qstr_You_have_fallen._The_|你 倒 下 了 ， 土 匪 迅 速 搜 走 了 你 身 上 每 一 枚 硬 币 ， 消 失 在 平 原 尽 头 。 虽 然 情 况 不 佳 ， 起 码 你 活 下 来 了 。 
+qstr_Luckily_a_passing_tr|幸 运 的 是 ， 一 位 路 过 的 捕 兽 人 发 现 了 倒 在 路 边 的 你 ， 他 认 为 你 是 一 位 诚 实 的 先 生 ， 因 此 他 将 你 背 到 了 最 近 的 房 子 并 为 你 包 扎 了 伤 口 。 
+qstr__Current_faction_col|（ 当 前 派 系 颜 色 ） 
+qstr_The_United_States|美 利 坚 
+qstr_Mexico|墨 西 哥 
+qstr_The_Apache|阿 帕 奇 
+qstr_The_Comanche|科 曼 切 
+qstr_The_Mexican_Banda|墨 西 哥 帮 
+qstr_The_American_Lawmen|美 利 坚 执 法 队 
+qstr_The_American_Gang|美 国 帮 
+qstr_ERROR:_player_factio|错 误 ： 玩 家 阵 营 超 出 范 围 。 
+qstr_Breaking_camp...|终 止 宿 营 … … 
+qstr__DEBUG_Hotel_income_|DEBUG 旅 馆 收 入 为 {reg24}美 分 。 
+qstr__DEBUG_Stable_income|DEBUG 马 厩 收 入 为 {reg25}美 分 。 
+qstr__DEBUG_Way_Station_i|DEBUG 中 途 站 收 入 为 200美 分 外 加 {reg26}美 分 。 
+qstr__DEBUG_Saloon_income|DEBUG 酒 馆 收 入 为 {reg27} 美 分 。 
+qstr__DEBUG_Gambling_inco|DEBUG 赌 场 收 入 为 {reg28} 美 分 。 
+qstr__DEBUG_Bordello_inco|DEBUG 妓 院 收 入 为 250美 分 外 加 {reg29}美 分 。 
+qstr_Current_wealth:_{reg|当 前 财 富 ： {reg1}美 分 。 
+qstr_Your_party_is_spotte|你 的 部 队 被 {s1}发 现 了 。 
+qstr_Party_has_nothing_to|部 队 没 有 东 西 吃 了 ！ 
+qstr_{reg1}_{s1}_{reg2?ha|{reg1}个 {s1}{reg2?已 :已 }趁 着 夜 色 逃 离 了 你 的 队 伍 。 
+qstr_{s1}_of_{s3}_has_bee|{s3}的 {s1}已 经 从 监 狱 里 释 放 出 来 了 。 
+qstr_Building_of_{s0}_in_|{s4}的 建 筑 物 {s0}已 经 完 工 了 。 
+qstr_{s1}_is_infested_by_b|{s1}在 夜 间 有 大 批 的 强 盗 出 没 。 
+qstr_{s1}_is_no_longer_in|{s1}不 再 受 到 夜 间 的 强 盗 侵 扰 。 
+qstr_{s1}_is_infested_by_h|{s1}受 到 头 皮 猎 手 的 侵 扰 。 
+qstr_{s1}_is_no_longer_inf|{s1}不 再 受 到 头 皮 猎 手 的 侵 扰 。 
+qstr_You_pay_for_accommod|你 支 付 了 宿 金 。 
+qstr__Your_tactics_skill_|你 的 战 术 技 能 提 高 1级 。 
+qstr__Your_persuasion_ski|你 的 说 服 力 技 能 提 高 1级 。 
+qstr__Your_leadership_ski|你 的 统 御 技 能 提 高 1级 。 
+qstr__Your_intelligence_h|你 的 智 力 提 高 1点 。 
+qstr__Your_trade_skill_ha|你 的 交 易 技 能 提 高 1级 。 
+qstr__Your_weapon_master_|你 的 武 器 掌 握 技 能 提 高 1级 。 
+qstr__Your_engineer_skill|你 的 工 程 学 技 能 提 高 1级 。 
+qstr_You_have_finished_re|你 已 经 读 完 了 {s1}。 {s2}
+qstr_Book_Read|读 书 
+qstr_You_must_follow_{s1}|你 必 须 跟 随 {s1}！ 
+qstr_You_must_follow_{s1}!|你 必 须 跟 随 {s1}！ 最 后 警 告 你 一 次 ！ 
+qstr_{s1}_is_scouted.|{s1}已 经 侦 察 过 了 。 
+qstr_{s1}_has_switched_fr|{s1}由 {s2}转 到 {s3}。 
+qstr_{s1}_is_willing_to_s|{s1}将 由 {s2}转 到 {s3}。 
+qstr_DEBUG:_relocated_bou|调 试 ： 重 新 定 位 赏 金 猎 人 伏 击 地 点 。 
+qstr_DEBUG:_Ambush_Cooldo|调 试 ： 伏 击 冷 却 时 间 减 少 {reg1}
+qstr_DEBUG:_Ambushed!|调 试 ： 遭 到 伏 击 ！ 
+qstr_You_have_detected_an|您 已 利 用 侦 察 技 能 发 现 了 一 次 伏 击 ！ 
+qstr_DEBUG:_You_have_been|调 试 ： 你 已 被 提 交 悬 赏 ！ 
+qstr_{reg18?my_Lady:my_go|{reg18?我 的 女 士 :我 的 好 先 生 }
+qstr_{reg18?My_Lady:My_go|{reg18?我 的 女 士 :我 的 好 先 生 }
+qstr_{reg18?ma_am:sir}|{reg18?女 士 :先 生 }
+qstr_{reg18?Ma_am:Sir}|{reg18?女 士 :先 生 }
+qstr_{reg18?ma_am:Sir}|{reg18?女 士 :先 生 }
+qstr_{reg18?my_Lady:good_|{reg18?我 的 女 士 :我 的 好 先 生 }
+qstr_Don_t_play_dumb_with|别 跟 我 装 傻 。 我 扣 扳 机 的 手 指 已 经 开 始 发 痒 了 。 
+qstr_We_can_do_this_the_e|我 们 可 以 选 择 简 单 的 方 子 ， 也 可 以 选 择 麻 烦 的 法 子 。 我 不 介 意 搜 查 你 的 尸 体 。 
+qstr_These_bullets_only_c|这 些 子 弹 只 花 了 我 几 个 铜 板 ， 所 以 杀 了 你 不 会 给 我 带 来 任 何 损 失 。 
+qstr_Have_it_your_way._*c|随 你 便 吧 。 *扣 下 扳 机 的 声 音 *
+qstr_You_ve_already_robbe|你 已 经 抢 劫 过 我 了 ！ 你 还 想 要 什 么 ？ 要 我 给 你 颁 一 枚 勋 章 吗 ？ 
+qstr_What_d_you_come_back|你 还 回 来 干 什 么 ？ 要 把 我 的 鞋 子 抢 走 吗 ？ 
+qstr_You_already_got_my_m|你 已 经 拿 走 了 我 的 钱 。 你 最 好 现 在 就 给 我 走 开 。 
+qstr_Please_I_ve_given_yo|拜 托 ， 我 已 经 给 你 钱 了 ， 你 还 想 要 什 么 ？ 
+qstr_Ain_t_no_more_money.|已 经 没 有 钱 了 。 别 把 我 惹 毛 了 拿 刀 砍 你 。 
+qstr_Take_your_blood_mone|带 着 你 的 不 义 之 财 走 吧 。 
+qstr_You_ve_already_robbed|你 都 已 经 抢 劫 过 我 了 。 
+qstr_Don_t_hurt_me_{reg18|别 伤 害 我 ， {reg18?女 士 :先 生 }！ 我 还 有 老 婆 和 孩 子 ！ 
+qstr_No_need_to_do_anythi|没 必 要 操 之 过 急 ， 我 们 就 不 能 像 绅 士 一 样 好 好 谈 论 这 件 事 吗 ？ 
+qstr_Don_t_shoot!_Don_t_s|别 开 枪 ！ 别 开 枪 ！ 
+qstr_Please_don_t_kill_me|请 不 要 杀 了 我 ！ 我 有 很 多 想 要 做 的 事 情 没 做 啊 ！ 
+qstr_Easy_there_pardner._|放 轻 松 ， 伙 计 。 这 里 没 人 想 找 麻 烦 。 
+qstr_Whoa_there_we_re_all|哇 哦 ， 我 们 是 朋 友 ， 对 吧 ？ 
+qstr_Don_t_let_me_get_in_|别 让 我 碍 到 你 ， 老 兄 。 我 不 想 卷 入 这 件 事 。 
+qstr_Hey_ease_up_buckaroo|嘿 ， 冷 静 点 ， 伙 计 。 如 果 我 告 诉 我 妻 子 我 中 枪 了 ， 她 会 杀 了 我 的 。 
+qstr_Nice_shooter.|神 射 手 ！ 
+qstr_You_best_not_point_t|最 好 别 用 那 东 西 指 着 我 ， 除 非 你 打 算 真 的 用 到 它 。 
+qstr_Am_I_supposed_to_be_|那 我 是 不 是 应 该 表 现 的 很 惊 讶 ？ 
+qstr_You_got_something_to|你 有 什 么 要 证 明 给 我 看 的 吗 ？ 小 子 。 
+qstr_Is_that_any_way_to_t|难 道 你 就 是 这 样 对 待 女 士 的 吗 ？ 礼 貌 吗 你 ？ 
+qstr_Eek!_Don_t_hurt_me!|哎 呀 ！ 别 伤 害 我 ！ 
+qstr_I_got_a_baby_at_home|我 家 里 还 有 个 宝 宝 ！ 他 的 父 亲 已 经 去 世 了 ， 你 不 会 想 让 她 成 为 孤 儿 吧 ？ 
+qstr_Lordy!_I_m_innocent!|天 啊 ！ 我 是 无 辜 的 ！ 
+qstr_That_a_gun?_You_{reg|那 是 把 枪 ？ 那 是 你 {reg18?小 女 孩 :小 男 孩 }和 你 的 玩 具 。 
+qstr_No_need_to_get_rough|没 必 要 动 粗 ， 帅 哥 。 
+qstr_You_think_you_re_the|你 以 为 你 是 第 一 个 向 我 挥 枪 的 {reg18?女 人 :男 人 }吗 ？ 
+qstr_Watch_it_buddy_I_got|注 意 点 ， 伙 计 ， 这 个 鸟 笼 里 有 的 不 只 是 奶 子 。 
+qstr_I_am_a_citizen._I_ha|我 是 公 民 。 我 有 我 的 证 件 。 
+qstr_You_know_I_ve_had_it|您 知 道 吗 ， 我 已 经 受 够 了 疯 狂 的 白 种 {reg18?女 人 :男 人 }。 
+qstr__says_nothing_|（ 什 么 也 没 说 ） 
+qstr_I_m_just_passing_thr|我 只 是 路 过 ， 求 你 了 。 让 我 走 吧 。 
+qstr_OK_OK_let_me_just_ch|好 吧 ， 好 吧 ， 让 我 掏 出 我 的 钱 包 先 。 
+qstr_Keep_your_hat_on_I_v|戴 好 你 的 帽 子 ， 钱 就 在 我 这 里 … … 
+qstr_Whoa!_Take_the_money|哇 哦 ！ 拿 去 钱 吧 ， 我 不 想 被 爆 菊 。 
+qstr_I_have_to_say_you_an|我 不 得 不 说 ， 你 和 你 的 那 把 枪 说 的 话 确 实 很 有 道 理 。 
+qstr_Whoa_there_hold_your|哇 哦 ， 稍 安 勿 躁 ， 好 的 ， 我 明 白 了 。 
+qstr_Don_t_get_your_dande|别 生 气 ， 我 会 把 我 的 东 西 给 你 的 。 
+qstr_Won_t_buy_you_happin|不 会 给 你 带 来 幸 福 ， 伙 计 。 
+qstr_Why_you_gotta_pick_o|你 干 嘛 要 针 对 工 人 ？ 
+qstr_You_ll_regret_this_y|你 会 后 悔 的 ， 你 这 个 疯 狂 的 {reg18?婊 子 :狗 东 西 }。 
+qstr_You_don_t_know_who_y|我 看 你 是 不 知 道 你 在 跟 谁 混 在 一 起 ， {reg18?姑 娘 :伙 计 }。 
+qstr_Fine_have_it_your_wa|好 吧 ， 随 你 便 吧 ， 反 正 今 天 天 气 太 热 ， 不 适 合 决 斗 。 
+qstr_Dammit_maybe_I_just_|该 死 ， 也 许 我 不 适 合 做 这 种 事 。 
+qstr_I_didn_t_want_it_to_|我 不 想 叫 事 情 落 到 这 个 地 步 ...
+qstr_Lord_protect_me!|上 帝 保 佑 我 ！ 
+qstr_Here_it_is!_Everythi|来 啦 ！ 受 死 吧 ！ *咻 咻 *
+qstr_Fine_just_take_it!_B|行 啦 ， 拿 去 吧 ！ 但 请 让 我 毫 发 无 伤 的 离 开 好 吗 ！ 
+qstr_You_re_my_toughest_c|你 是 我 这 周 最 难 缠 的 客 人 呢 。 
+qstr_{reg18?Women:Men}_li|像 你 这 样 的 {reg18?女 人 :男 人 }总 是 在 想 着 弥 补 一 些 东 西 。 
+qstr_Can_t_cut_a_working_|你 就 不 肯 给 在 干 活 的 女 孩 一 点 休 息 的 时 间 ， 不 是 吗 你 ？ 
+qstr_You_know_you_want_to|你 知 道 吗 ， 如 果 你 想 抢 劫 我 ， 你 至 少 可 以 先 礼 貌 地 吻 我 一 下 。 
+qstr_Disgraceful.|真 可 耻 。 
+qstr_Take_it._Your_people|拿 去 吧 。 你 们 这 帮 人 已 经 抢 走 了 我 的 全 部 东 西 ！ 
+qstr_The_Great_Spirit_wil|这 份 罪 孽 最 终 会 惩 罚 你 的 ！ 
+qstr_Sorry_boss_I_m_flat_|对 不 起 头 ， 我 已 经 身 无 分 文 了 。 
+qstr_I_don_t_carry_cash_a|我 出 来 不 会 随 身 携 带 现 金 的 ！ 全 部 钱 都 存 放 在 银 行 里 面 ！ 
+qstr_Sorry_{reg18?ma_am:s|抱 歉 ， {reg18?女 士 :先 生 }， 恐 怕 我 把 所 有 的 钱 都 留 在 了 牌 桌 上 。 
+qstr_Whoa_easy_there!_I_m|哇 ， 冷 静 点 ！ 我 现 在 手 头 有 点 紧 ， 你 就 不 能 给 我 多 点 时 间 吗 ？ 
+qstr_I_ain_t_got_nothin__|我 身 上 什 么 也 没 有 。 
+qstr_Afraid_I_m_just_a_po|恐 怕 我 只 是 个 没 钱 的 放 牛 娃 ， 身 上 可 没 半 分 钱 。 
+qstr_Too_bad_for_you_I_in|真 可 惜 ， 我 把 所 有 的 钱 都 花 在 威 士 忌 上 ， 而 且 都 喝 光 了 呢 。 
+qstr_Money?_Do_I_look_lik|钱 ？ 你 看 我 像 是 有 钱 人 吗 ？ 
+qstr_Go_boil_your_shirt.|找 你 自 己 的 麻 烦 去 。 
+qstr_You_gonna_keep_walki|你 还 要 继 续 走 吗 ， 还 是 要 我 把 你 介 绍 给 黑 眼 睛 苏 珊 ？ 
+qstr_Heh._Tell_me_another|嘿 。 换 个 故 事 讲 讲 吧 。 
+qstr_I_ve_got_a_counter_p|我 提 个 跟 你 相 反 的 意 见 ： 闭 上 你 那 臭 大 嘴 巴 ， 那 样 的 话 就 我 就 不 会 给 你 胸 口 上 来 几 拳 。 
+qstr_I_can_t_afford_that!|我 付 不 起 这 么 多 ！ 我 还 要 养 家 糊 口 ！ 
+qstr_Please_have_a_heart_|求 你 了 ！ 别 这 样 ， {reg18?女 士 :先 生 }。 我 只 是 个 可 怜 的 寡 妇 。 
+qstr_I_can_t_give_you_any|我 不 能 把 钱 给 你 。 那 样 我 丈 夫 会 打 我 的 。 
+qstr_You_sure_you_can_t_j|你 真 的 不 能 放 我 走 吗 ？ 我 不 会 告 诉 任 何 人 ， 我 保 证 ！ 
+qstr_You_wanna_rephrase_t|你 能 更 礼 貌 地 重 新 跟 我 说 一 遍 吗 ， 甜 心 ？ 
+qstr_You_want_some_tail_{|如 果 你 想 找 个 伴 ， {reg18?女 士 :先 生 }， 那 么 你 就 像 其 他 嫖 客 一 样 付 现 金 。 
+qstr_You_call_that_a_gun?|你 把 那 东 西 叫 做 枪 ？ 你 别 笑 死 我 好 吗 。 
+qstr_Don_t_you_take_one_s|别 再 靠 近 了 。 这 只 ‘ ‘ 小 猫 ” 长 着 爪 子 呢 。 
+qstr_I_am_just_a_poor_far|我 只 是 个 穷 农 人 啊 ， 没 有 钱 的 。 
+qstr_I_just_spent_the_las|我 才 把 我 最 后 的 那 点 钱 花 在 了 酒 上 。 
+qstr_I_warn_you_do_not_pu|我 警 告 你 ， 别 再 逼 我 了 。 
+qstr_How_about_I_pay_you_|我 用 子 弹 支 付 给 你 怎 么 样 ？ 
+qstr_Look_behind_you!_It_|快 看 你 后 面 ！ 是 乔 治 华 盛 顿 ！ 
+qstr_Fine_don_t_get_your_|好 吧 ， 别 生 气 ， 我 会 把 我 东 西 的 给 你 。 
+qstr_You_want_it_you_can_|想 拿 到 的 话 ， 你 就 得 把 它 从 我 冰 冷 的 、 死 去 的 手 中 把 它 撬 出 来 ！ 
+qstr_Hope_you_shoot_faste|希 望 你 拔 枪 的 速 度 比 说 话 的 速 度 快 ！ 
+qstr_You_don_t_know_who_yo|你 不 知 道 你 在 跟 谁 打 交 道 ， 伙 计 。 
+qstr_You_ve_left_me_no_ch|你 让 我 别 无 选 择 ， 你 这 个 天 杀 的 恶 棍 ！ 
+qstr_This_ll_teach_you_so|这 会 教 你 懂 一 些 礼 貌 ！ 
+qstr_Too_close!|好 险 ！ 
+qstr_Would_you_really_sho|你 真 的 要 对 女 士 拔 枪 吗 ， {reg18?甜 心 :帅 哥 }？ 
+qstr_This_time_you_have_p|你 把 我 逼 得 太 紧 了 这 下 。 
+qstr_Not_this_time_washic|现 在 还 不 能 。 。 ！ 
+qstr_Go_to_the_graveyard_|去 墓 地 进 行 决 斗 。 
+qstr_Your_spotting_skill_|你 的 侦 察 技 能 已 经 提 高 。 
+qstr_Your_trail_blazing_s|你 的 向 导 技 能 提 升 了 
+qstr_Your_tracking_skill_|你 的 追 踪 技 能 提 升 了 
+qstr_Buckskin_Bill_needs_|老 鹿 皮 比 尔 需 要 一 些 鹿 皮 和 过 往 的 印 第 安 人 交 易 ， 他 会 用 一 堆 木 柴 和 你 换 5张 鹿 皮 。 这 笔 生 意 看 起 来 并 不 怎 么 划 算 … … 
+qstr_Buckskin_Bill_needs_w|老 鹿 皮 比 尔 需 要 威 士 忌 来 保 证 他 能 建 好 他 的 小 屋 ， 他 会 用 一 堆 木 柴 和 你 换 5瓶 威 士 忌 。 回 过 头 来 想 一 想 ， 你 似 乎 是 被 阴 了 … … 
+qstr_Quest_successfully_c|任 务 完 成 。 
+qstr_Mr._Barrett_in_Cotto|棉 白 杨 镇 的 巴 雷 特 先 生 欠 葬 礼 承 办 人 一 笔 钱 ， 和 他 谈 谈 并 解 决 这 件 事 。 
+qstr_You_offered_Mr._Barr|你 答 应 巴 雷 特 先 生 会 和 保 安 官 谈 谈 关 于 比 利 尸 体 的 事 。 
+qstr_Tell_Mr._Barrett_tha|告 诉 巴 雷 特 先 生 ， 他 现 在 可 以 领 回 他 儿 子 的 尸 体 了 。 
+qstr_Find_and_kill_a_Cott|杀 掉 一 个 棉 白 杨 镇 的 不 法 之 徒 。 
+qstr_Talk_to_Alice_Saunde|和 爱 丽 丝 · 桑 德 斯 的 丈 夫 谈 谈 ， 爱 丽 斯 认 为 她 的 丈 夫 正 处 在 危 险 中 。 
+qstr_Speak_to_Alice_Saund|和 爱 丽 丝 · 桑 德 斯 以 及 警 长 谈 谈 。 
+qstr_Speak_to_the_Sheriff|和 警 长 谈 谈 。 
+qstr_Talk_to_Deputy_Saund|告 诉 副 警 长 桑 德 斯 ， 简 森 先 生 希 望 他 能 帮 忙 对 付 雷 明 顿 · 罗 伯 特 。 
+qstr_You_ve_been_on_the_w|你 逍 遥 法 外 的 时 间 已 经 够 长 了 。 
+qstr_It_s_time_for_your_c|跟 你 逍 遥 法 外 的 日 子 说 再 见 吧 ， 就 在 这 里 ， 就 是 现 在 ！ 
+qstr_You_re_coming_with_u|你 要 跟 我 们 一 起 去 见 法 官 ， 然 后 你 就 会 被 绞 死 。 
+qstr_Hey_there_{reg18?mis|嘿 ， {reg18?女 士 :先 生 }。 最 近 有 瞧 见 装 着 很 多 好 东 西 的 马 车 ？ 
+qstr_Aw_hell!_Relax!_We_a|噢 ， 天 啊 ！ 放 轻 松 ！ 我 们 不 会 在 这 里 抢 劫 的 。 除 非 你 想 让 我 们 这 么 做 ！ 
+qstr_This_might_be_as_goo|现 在 是 休 息 的 好 时 机 ， 否 则 我 们 都 会 成 为 秃 鹰 的 诱 饵 。 想 跟 我 交 换 些 故 事 听 吗 ？ 
+qstr_Dangerous_parts_roun|周 围 很 危 险 的 ， 朋 友 。 你 一 定 得 自 个 好 好 观 察 一 下 。 
+qstr_Howdy_friend._Shoot_|你 好 朋 友 。 最 近 有 瞅 见 过 什 么 看 着 很 有 意 思 的 家 伙 吗 ？ 
+qstr_We_ve_been_out_here_|我 们 在 这 儿 呆 够 久 啦 ！ 该 进 城 喝 点 酒 了 ！ 
+qstr_Howdy_pard._Our_raid|你 好 伙 计 。 最 近 我 们 洗 劫 的 生 计 成 效 还 行 。 生 意 怎 么 样 ？ 
+qstr_Well_what_is_it_you_|那 么 ， 你 需 要 什 么 ， {playername}？ 
+qstr_Watch_yourself_round|在 这 小 心 点 。 印 第 安 人 无 处 不 在 。 确 保 晚 上 火 堆 是 一 直 亮 着 的 。 
+qstr_What_are_you_still_d|你 怎 么 还 呆 在 这 儿 ？ 
+qstr_Get_lost_dammit._We_|给 我 滚 啊 ！ 我 们 跟 你 没 什 么 好 谈 的 。 
+qstr_Don_t_test_our_patie|别 考 验 我 们 的 耐 心 。 我 们 没 时 间 理 会 像 你 这 样 的 人 。 
+qstr_Hey_there_{reg18?miss|嘿 ， {reg18?姑 娘 :伙 计 }， 现 在 我 要 像 宰 猪 一 样 开 把 你 肚 子 剖 开 了 。 
+qstr_I_jus__loaded_up_ma_|我 正 好 把 子 弹 装 满 ， 快 把 钱 拿 出 来 吧 ， 不 然 我 又 得 再 装 次 子 弹 了 。 
+qstr_How__bout_y_all_gimm|你 们 最 好 把 你 东 西 都 交 出 来 ， 那 样 的 话 我 们 就 没 必 要 动 粗 ， 听 见 了 吗 ？ 不 然 的 话 就 有 你 们 好 受 的 。 
+qstr_You_look_pretty_rich|你 看 着 很 有 钱 啊 。 至 少 比 我 看 上 去 有 钱 。 不 对 。 我 兜 里 揣 着 枪 呢 。 明 白 我 的 意 思 了 吗 ？ 
+qstr_This_is_a_real_dange|你 刚 刚 误 入 了 一 个 非 常 危 险 的 地 方 。 现 在 我 们 不 想 让 任 何 人 受 伤 ， 对 吧 ？ 你 不 如 给 我 一 些 漂 亮 的 闪 亮 硬 币 ， 这 样 大 家 伙 就 不 会 动 粗 了 ， 听 到 了 吗 你 ？ 
+qstr_I_m_gettin__tired_of|我 受 够 了 让 像 你 这 样 的 混 蛋 从 我 指 尖 溜 走 。 给 我 点 钱 ， 我 们 就 不 会 惹 麻 烦 给 你 。 懂 了 吗 ？ 
+qstr_There_s_a_toll_for_p|此 山 是 我 开 ， 此 树 是 我 栽 ， 要 想 从 这 过 ， 留 下 买 路 财 。 
+qstr_Hey_there_{reg18?miss:|嗨 ， {reg18?小 姐 :先 生 }。 你 知 道 我 们 可 以 在 哪 里 弄 到 点 吃 的 吗 ？ 
+qstr_Lucky_you_ain_t_on_o|幸 好 你 不 在 我 们 的 抢 劫 名 单 上 ！ 
+qstr_Bein__on_the_run_fro|想 一 直 逍 遥 法 外 是 没 那 么 简 单 的 。 我 们 现 在 有 麻 烦 找 上 门 了 。 
+qstr_It_s_yer_money_or_ye|要 钱 还 是 要 命 ， {reg18?小 姐 :先 生 }。 别 耍 小 花 招 ， 否 则 我 和 我 老 妈 子 会 杀 了 你 。 
+qstr_Lucky_fer_you_ya_cau|你 真 走 运 ， 碰 巧 我 心 情 很 好 。 把 钱 都 交 出 来 ， 也 许 我 就 能 让 你 活 下 来 。 
+qstr_Hey_looks_like_ya_go|嘿 ， 看 来 你 已 经 无 路 可 逃 了 。 把 东 西 都 交 出 来 ！ 
+qstr_Hey_there_{reg18?miss:m|嘿 ， {reg18?小 姐 :伙 计 }。 有 龙 舌 兰 酒 吗 ？ 
+qstr_Amigo_it_is_good_to_|朋 友 ， 很 高 兴 见 到 你 。 有 你 在 这 ， 大 家 伙 都 觉 得 会 更 安 全 点 。 
+qstr_Fortune_has_not_been|命 运 总 是 那 么 残 酷 ， 但 很 高 兴 您 对 我 们 是 那 么 的 仁 慈 。 
+qstr_It_s_yer_dinero_or_y|要 钱 还 是 要 命 ， {reg18?小 妞 :伙 计 }。 你 自 己 选 。 
+qstr_You_are_lucky_that_I|你 真 幸 运 ， 我 刚 睡 醒 。 把 钱 交 出 来 我 就 留 你 一 条 小 命 。 
+qstr_Yo_quierro_tu_dinero|把 钱 交 出 来 ！ 
+qstr_These_republican_reb|这 些 共 和 挡 的 叛 乱 分 子 真 该 死 ！ 马 克 西 米 安 万 岁 ！ 
+qstr_The_glory_of_Mexico_|墨 西 哥 的 辉 煌 将 在 我 们 的 马 克 西 米 安 的 领 导 下 恢 复 ， 而 不 是 在 贝 尼 托 · 胡 亚 雷 斯 的 领 导 下 ！ 
+qstr_The_Mexican_republic|墨 西 哥 共 和 军 在 北 方 给 我 们 制 造 了 麻 烦 。 我 们 需 要 回 到 我 们 在 墨 西 哥 城 的 权 力 基 地 。 
+qstr_What_s_this?!_We_tho|啊 ？ ！ 我 们 还 以 为 你 是 敌 人 ！ 抱 歉 哈 哈 哈 。 
+qstr_Ah_I_see_that_you_ar|额 ， 我 想 你 对 帝 国 没 有 威 胁 。 接 着 走 吧 。 
+qstr_We_thought_you_were_|我 们 还 以 为 你 是 个 天 杀 的 共 和 军 士 兵 呢 ！ 快 走 吧 ， 别 让 我 们 在 怀 疑 你 一 次 ！ 
+qstr_You_don_t_fight_for_|你 不 为 马 克 西 米 安 皇 帝 而 战 ！ 给 钱 不 然 就 去 死 吧 ！ 
+qstr_By_order_of_Emperor_|奉 马 克 西 米 安 皇 帝 之 命 ， 现 在 要 缴 纳 帝 国 战 争 税 的 钱 ！ 
+qstr_You_are_trespassing_|你 正 在 侵 占 墨 西 哥 帝 国 的 领 土 。 判 决 是 死 刑 。 当 然 ， 这 可 以 通 过 向 帝 国 国 库 捐 款 来 赦 罪 。 
+qstr_We_ain_t_sure_how_to|这 仗 我 们 现 在 不 知 道 怎 么 打 了 。 我 们 得 把 戴 维 斯 总 统 从 弗 吉 尼 亚 的 监 狱 里 救 出 来 才 行 。 
+qstr_The_only_thing_worse|比 北 方 佬 更 坏 的 就 是 铁 石 心 肠 的 北 方 佬 ！ 我 们 会 就 地 处 决 这 些 叛 徒 ！ 
+qstr_It_makes_me_sick_wha|这 些 洋 基 小 子 对 我 们 国 家 的 所 作 所 为 让 我 觉 得 恶 心 。 我 们 可 能 是 赢 不 了 ， 但 我 们 不 会 停 止 战 斗 ！ 
+qstr_By_Jiminy!_Nice_seei|很 高 兴 在 这 片 荒 凉 的 地 方 看 到 像 你 这 样 的 南 方 人 ！ 
+qstr_Well_look_at_this!_A|看 哪 ！ 一 个 邦 联 的 叛 徒 ！ 
+qstr_My_mistake_friend._F|我 的 错 ， 朋 友 。 远 远 瞅 过 去 ， 我 还 以 为 你 是 个 北 方 佬 。 天 哪 ！ 
+qstr_Welcome_to_our_confe|欢 迎 参 加 我 们 的 联 邦 募 捐 活 动 。 您 需 要 捐 赠 足 够 多 的 金 额 才 行 。 
+qstr_We_ve_got_more_ammun|我 们 的 子 弹 可 比 我 们 的 钱 要 多 ， 想 不 给 钱 就 走 的 话 ， 那 就 吃 点 枪 子 吧 ！ 
+qstr_We_need_money_to_fig|我 们 需 要 钱 来 对 抗 北 方 佬 ， 而 且 我 们 有 枪 。 所 以 ， 你 得 为 我 们 的 事 业 出 份 力 ， 然 后 你 就 可 以 上 路 了 。 
+qstr_The_white_man_takes_|白 皮 猪 夺 走 了 我 们 的 土 地 和 尊 严 。 他 让 我 们 像 农 场 里 的 动 物 一 样 苟 活 于 世 。 我 们 将 为 我 们 的 人 民 而 战 。 
+qstr_The_white_man_promis|白 皮 猪 承 诺 过 保 护 我 们 、 给 我 们 带 来 和 平 。 我 们 的 兄 弟 用 土 地 跟 白 人 签 这 些 条 约 。 现 在 来 看 这 些 条 约 不 过 是 一 张 张 废 纸 ！ 
+qstr_We_have_tried_to_mak|我 们 曾 试 图 与 白 皮 猪 和 平 相 处 ， 得 到 的 却 只 有 苦 难 。 现 在 我 们 要 开 战 ！ 
+qstr_The_great_spirit_wat|伟 大 的 灵 魂 正 在 注 视 着 我 们 。 今 天 我 们 将 屠 宰 成 堆 的 白 皮 猪 ！ 
+qstr_I_did_not_think_you_|我 之 前 不 认 同 你 ， 但 现 在 我 明 白 了 。 
+qstr_My_friend_I_greet_yo|我 的 朋 友 ， 我 向 您 致 意 ， 并 希 望 你 在 死 亡 时 获 得 安 宁 。 
+qstr_We_come_for_your_hor|我 们 奔 着 马 来 到 这 儿 的 ， 同 时 我 们 也 不 会 留 下 任 何 活 口 。 
+qstr_The_great_spirit_has|先 祖 保 佑 ， 已 为 我 指 明 了 通 向 你 的 道 路 。 现 在 我 会 证 明 自 己 的 力 量 。 
+qstr_It_is_a_good_day_to_|慷 慨 赴 死 就 在 今 天 ！ 
+qstr_Como_estas?_The_weat|怎 么 样 ？ 现 在 天 气 还 不 算 太 糟 。 头 皮 很 容 易 脱 落 。 
+qstr_We_ve_met_a_lot_of_t|到 目 前 为 止 ， 我 们 已 经 遇 到 了 很 多 旅 行 者 。 生 意 还 算 过 得 去 ！ 
+qstr_Keep_your_knife_shar|把 你 的 到 磨 利 点 。 你 永 远 不 知 道 什 么 时 候 要 用 到 它 ！ 
+qstr_Hola._It_is_good_tha|你 好 。 真 高 兴 你 带 这 一 把 猎 头 刀 嘛 。 我 们 是 不 会 伤 害 同 伴 的 ， 再 见 。 
+qstr_Ah_we_know_by_the_kn|啊 ， 从 你 腰 带 上 的 刀 子 来 看 ， 你 肯 定 是 个 头 皮 猎 人 。 那 我 们 就 不 打 扰 你 了 。 
+qstr_It_seems_you_carry_t|看 起 来 你 带 着 头 皮 猎 人 的 刀 。 那 你 就 是 我 们 的 敌 人 了 ！ 
+qstr_You_will_die_like_do|你 会 像 条 狗 一 样 死 去 ！ 
+qstr_No_se_preocupe_Amigo|别 担 心 ， 朋 友 。 我 用 我 有 的 人 头 来 换 钱 ！ 
+qstr_Yo_quiero_tu_cabeza!|我 要 你 的 脑 袋 ！ 
+qstr_We_re_just_trappers_|我 们 只 是 一 些 寻 找 猎 物 的 猎 人 ， 请 饶 过 我 们 ！ 
+qstr_We_re_just_takin__ou|我 们 正 在 把 我 们 猎 物 的 毛 皮 带 到 城 镇 去 ， 我 们 不 想 惹 麻 烦 。 
+qstr_Just_finished_huntin|我 们 刚 刚 结 束 一 场 收 获 颇 丰 的 围 猎 ， 你 找 我 们 有 什 么 事 ？ 
+qstr_The_next_hunt_can_wa|我 们 可 以 等 会 再 去 打 猎 。 看 起 来 这 里 有 更 有 意 思 的 家 伙 等 着 我 猎 杀 。 
+qstr_I_heard_of_someone_m|你 很 符 合 我 从 别 人 哪 里 听 到 的 描 述 ， 现 在 ， 告 诉 我 那 个 人 是 不 是 你 吗 ？ 
+qstr_Interested_in_visiti|有 兴 趣 参 观 ‘ 空 中 大 狩 猎 场 ’ 吗 ？ 
+qstr_We_re_just_miners_lo|我 们 只 是 矿 工 而 已 ， 在 找 我 们 的 下 一 个 富 矿 。 你 就 别 看 我 们 在 找 什 么 啦 ！ 
+qstr_We_re_just_thinkin__|我 们 只 是 想 回 去 拿 补 给 。 不 想 惹 什 么 麻 烦 。 
+qstr_Just_finished_minin_|我 们 才 对 这 个 国 家 一 半 土 地 的 进 行 了 开 采 和 淘 金 ， 却 什 么 也 没 发 现 。 
+qstr_Eureka!_Looks_like_w|尤 里 卡 ！ 看 来 我 们 发 财 了 。 我 敢 打 赌 你 口 袋 里 的 金 子 比 整 个 加 州 都 多 ！ 
+qstr_You_look_like_that_f|你 看 起 来 不 像 是 好 人 。 如 果 你 缠 着 我 们 ， 那 你 就 有 麻 烦 了 。 
+qstr_We_know_who_you_are_|我 们 知 道 你 是 谁 ， 但 我 们 不 想 惹 麻 烦 。 别 再 打 扰 到 我 们 了 。 
+qstr_We_re_just_homestead|我 们 只 是 在 找 一 个 能 住 的 地 方 而 已 。 请 别 打 扰 我 们 。 
+qstr_We_ve_seen_so_much_d|我 们 从 东 方 来 到 这 里 ， 已 经 见 识 过 太 多 的 死 亡 。 我 真 希 望 这 里 的 日 子 比 我 们 在 东 方 那 边 的 日 子 要 好 过 些 。 
+qstr_We_ve_been_wandering|我 们 一 直 在 这 个 国 家 游 荡 ， 但 这 儿 的 情 况 还 是 和 我 们 在 东 方 那 边 听 到 的 消 息 不 一 样 。 
+qstr_We_heard_stories_abo|我 们 听 说 过 像 你 这 样 的 人 的 故 事 。 我 们 不 想 打 架 ， 但 如 果 真 的 要 打 架 ， 我 们 是 不 会 退 缩 的 。 
+qstr_We_ain_t_got_nothing|我 们 又 没 有 什 么 东 西 能 偷 ， 消 停 会 吧 。 
+qstr_You_goddamned_bandit|你 们 这 些 该 死 的 强 盗 ！ 你 们 就 不 能 让 我 们 这 些 可 怜 的 人 活 下 去 吗 ？ 
+qstr_What?_How_in_the_hel|什 么 ？ 你 们 怎 么 这 么 快 就 到 了 这 里 了 ？ ！ 我 们 的 优 势 没 了 ， 小 伙 子 们 ！ 无 论 如 何 ， 杀 了 他 们 ！ 
+qstr_What_the_hell?_You_r|什 么 鬼 ？ 你 不 应 该 出 现 在 这 里 的 ！ 杀 了 这 个 臭 {reg18?婊 子 :傻 逼 }！ 
+qstr_Where_in_the_hell_di|你 们 他 妈 是 从 哪 里 冒 出 来 的 ？ 行 吧 ， 兄 弟 们 ！ 把 枪 从 兜 里 踹 出 来 吧 ！ 
+qstr_Shit!_You_worthless_|操 ！ 你 们 这 些 没 用 的 东 西 竟 然 让 我 们 给 他 们 偷 袭 了 ！ 赶 快 杀 了 他 们 ， 不 然 我 们 就 坏 事 了 ！ 
+qstr_Here_we_go_boys!_Amb|出 发 啦 ， 小 伙 子 们 ！ 现 在 等 着 埋 伏 {reg18?她 :他 }！ 
+qstr_Ambush_this_miserabl|伏 击 这 个 臭 {reg18?婊 子 :狗 娘 养 的 }！ 
+qstr_Now_s_our_chance_tha|现 在 是 我 们 进 行 包 围 的 机 会 ！ 埋 伏 {reg18?她 :他 }！ 
+qstr_We_re_in_position!_S|我 们 已 就 位 ！ 立 即 进 行 攻 击 ！ 
+qstr_Here_we_go_boys!_We_|加 油 ， 小 伙 子 们 ！ 我 们 终 于 追 上 {reg18?她 :他 } 了 ！ 
+qstr_Catch_this_miserable|抓 住 这 个 臭 {reg18?婊 子 :傻 逼 } 让 {reg18?她 :他 } 为 逃 跑 付 出 代 价 ！ 
+qstr_Sombody_shoot_this_s|快 开 枪 打 这 个 偷 偷 摸 摸 的 {reg18?婊 子 :傻 逼 } 的 腿 ！ {reg18?她 :他 } 再 也 逃 不 掉 了 ！ 
+qstr_Let_s_show_this_{reg|让 我 们 向 这 个 {reg18?婊 子 :傻 逼 } 展 示 一 下 我 们 的 手 腕 ！ 
+qstr_we_have_made_very_li|到 目 前 为 止 ， 我 们 基 本 没 有 什 么 进 展 
+qstr_we_have_suceeded_in_|我 们 成 功 占 领 了 一 些 土 地 ， 但 是 我 们 还 有 很 长 的 一 段 路 要 走 
+qstr_we_have_become_a_sig|我 们 现 在 成 了 显 赫 一 方 的 势 力 了 ， 我 们 很 有 机 会 能 赢 得 最 终 的 胜 利 。 
+qstr_we_are_winning_the_w|我 们 赢 得 了 这 场 战 争 ， 但 是 我 们 的 敌 人 还 在 顽 强 抵 抗 
+qstr_we_are_on_the_verge_|我 们 已 经 接 近 最 终 的 胜 利 了 。 残 余 的 敌 人 完 全 够 不 成 威 胁 ， 但 是 我 们 仍 然 需 要 将 他 们 赶 尽 杀 绝 。 
+qstr__no_fiefs_|（ 无 封 地 ） 
+qstr__fiefs:_{s0}_|(封 地 :{s0})
+qstr_{playername}_when_we|{playername}， 当 我 们 开 始 力 图 实 现 我 们 远 大 目 标 的 时 候 ， 很 少 有 人 有 胆 量 支 持 我 们 ， 还 是 有 极 少 数 的 人 愿 意 冒 性 命 危 险 支 持 我 们 。 但 是 对 于 投 身 到 对 抗 我 们 敌 人 的 事 情 ， 你 一 刻 也 没 有 犹 豫 。 我 们 风 雨 同 舟 走 过 了 相 当 长 的 一 段 路 ， 其 间 有 几 次 我 都 要 绝 望 了 。 但 是 受 到 上 帝 保 佑 ， 我 们 都 挺 过 来 了 。 现 在 我 得 离 开 你 然 后 去 获 取 我 应 得 的 权 利 。 从 现 在 开 始 ， 我 将 担 负 起 统 治 {s3}的 重 任 。 我 们 前 面 还 有 许 多 挑 战 等 着 我 们 ， 我 还 指 望 你 能 帮 助 我 去 克 服 。 当 然 ， 你 始 终 都 是 我 最 重 要 的 部 下 。 
+qstr_{s6}_has_joined_your_|{s6}加 入 了 你 的 部 队 。 
+qstr_Your_mission_is_comp|你 的 任 务 完 成 了 ， {s9}希 望 你 能 够 在 接 到 进 一 步 的 指 令 以 前 继 续 跟 着 他 的 部 队 前 进 。 
+qstr_{s13}_asked_you_to_g|{s13}要 你 收 集 {reg3}头 牛 ， 并 给 他 送 去 。 
+qstr_{s9}_asked_you_to_sc|{s9}要 你 侦 察 {s13}， {s14}和 {s15}， 然 后 回 去 向 他 汇 报 。 
+qstr_{s16}_and_{s17}|{s16}和 {s17}
+qstr_{s16}_{s17}|{s16}, {s17}
+qstr_Very_well_I_will_acc|很 好 ， 如 果 你 再 次 宣 誓 于 我 ， 我 还 是 能 够 接 纳 你 的 。 
+qstr_A_pardon_will_only_b|我 不 会 宽 恕 你 的 ， 除 非 你 把 {s17}割 让 给 我 。 你 同 意 我 开 出 的 条 件 吗 ？ 
+qstr_No._There_is_no_chan|不 ， 我 跟 你 没 有 和 平 的 可 能 性 存 在 ， 我 对 这 个 提 议 不 感 兴 趣 。 
+qstr_I_am_{s4}_the_army_c|我 是 {s4},{s6}的 指 挥 官 。 
+qstr_I_am_{s4}_a_commandi|我 是 {s4},{s6}的 一 名 指 挥 官 。 
+qstr_{s9}{reg5?_and_the_o|{s9}{reg5?而 且 是 {s8}的 领 主 。 :。 
+qstr_We_are_not_at_war_wi|我 们 没 有 与 任 何 人 交 战 。 
+qstr_We_are_at_war_with_{|我 们 正 在 与 {s12}交 战 。 
+qstr_Prior_argument_effec|先 前 辩 论 的 效 果 ： {reg6}， 反 叛 机 会 ： {reg7}
+qstr_Rebellion_chance__30|反 叛 机 会 因 为 对 手 而 -30， 现 在 是 {reg7}
+qstr_Consistency_check:_{|协 调 检 查 ： {reg10}/{reg11}
+qstr_Current_argument_eff|现 在 辩 论 的 效 果 ： {reg6}， 反 叛 机 会 ： {reg7}
+qstr_Persuasion_effect:_{|说 服 的 效 果 ： {reg6}， 反 叛 机 会 ： {reg7}
+qstr_Personal_relation_ef|个 人 关 系 的 效 果 ： {reg6}， 反 叛 机 会 ： {reg7}
+qstr_Rebellion_check:_{re|反 叛 检 查 ： {reg6}
+qstr_You_promised_to_help|你 答 应 帮 助 {s13}取 得 {s14}的 最 高 权 力 。 
+qstr_a_Sawn_Off_Wincheste|一 柄 短 管 温 彻 斯 特 步 枪 。 
+qstr_25_bucks|25 bucks
+qstr_{s9}_asked_you_to_ta|{s9}要 你 带 一 个 口 信 给 {s13}。 在 你 接 受 这 个 任 务 的 时 候 ， {s13}确 信 在 {s4}。 
+qstr_{s9}_asked_you_to_tak|{s9}要 你 带 一 个 从 {s15}那 里 得 到 口 信 给 {s13}。 在 你 接 受 这 个 任 务 的 时 候 ， {s13}确 信 在 {s4}。 
+qstr_{s11}_asked_you_to_e|{s11}要 你 护 送 他 的 {s17}{s13}到 {s14}。 
+qstr_{s13}_asked_you_to_d|{s13}要 你 对 付 那 些 侵 占 了 {s15}作 为 避 难 所 的 强 盗 ， 并 返 回 向 他 报 告 情 况 。 
+qstr_{s9}_asked_you_to_ra|{s9}要 求 帮 他 培 养 {reg1}名 {s14}， 并 给 他 送 去 。 
+qstr_{s9}_asked_you_to_co|{s9}要 你 去 {s3}征 税 。 他 答 应 你 征 收 的 税 款 中 的 20%归 你 所 得 。 
+qstr_{s9}_asked_you_to_hu|{s9}要 你 抓 捕 名 叫 {s4}的 通 缉 犯 。 他 现 在 确 信 在 {s3}。 
+qstr_{s9}_asked_you_to_as|{s9}要 你 杀 死 一 个 {s3}的 地 方 商 人 。 
+qstr_{s9}_has_asked_you_t|{s9}要 你 到 {s13}见 一 个 间 谍 。 
+qstr_{s9}_asked_you_to_ca|{s9}要 你 抓 住 并 掠 夺 {reg13}个 商 队 以 挑 起 与 {s13}的 战 争 。 
+qstr_{s9}_asked_you_to_cat|{s9}要 你 抓 捕 三 群 逃 跑 的 奴 隶 到 {s4}。 他 说 三 群 农 奴 一 定 是 朝 着 {s3}的 方 向 逃 跑 的 。 
+qstr_{s11}_asked_you_to_f|{s11}要 你 跟 踪 将 要 离 开 {s12}的 间 谍 。 你 必 须 小 心 ， 别 让 他 在 半 路 发 现 你 ， 否 则 他 可 能 会 起 疑 心 并 折 返 回 去 。 一 旦 他 与 他 的 同 伙 碰 头 ， 你 得 伏 击 他 们 并 把 他 们 两 人 带 回 去 交 给 {s11}。 
+qstr_{s11}_asked_you_to_c|{s11}要 你 抓 捕 {s13}的 一 个 指 挥 官 ， 随 便 一 个 。 然 后 带 到 {s11}严 密 监 禁 起 来 。 
+qstr_{s9}_asked_you_to_le|{s9}要 你 把 你 的 同 伴 {s3}借 给 他 用 一 个 星 期 。 
+qstr_{s9}_asked_you_to_col|{s9}要 你 帮 他 去 讨 要 {s3}欠 他 的 {s31}美 分 。 当 你 接 受 这 个 任 务 的 时 候 {s3}正 在 {s4}。 
+qstr_{s11}_gave_you_a_fak|{s11}给 你 一 封 伪 造 的 信 ， 要 你 送 给 {s13}， 以 欺 骗 他 让 他 流 放 他 的 部 下 {s16}。 你 得 到 {s14}附 近 ， 并 把 信 交 给 你 的 一 个 {s15}， 然 后 把 他 作 为 一 个 信 使 送 到 城 镇 里 去 。 相 信 他 的 命 令 会 变 成 真 的 。 
+qstr_{s9}_has_requested_y|{s9}要 你 帮 他 抓 捕 {reg1}个 {s3}俘 虏 。 
+qstr_{s9}_has_requested_yo|{s9}要 你 帮 他 抓 捕 {reg1}个 {s3}俘 虏 。 
+qstr_{s9}_has_asked_you_to|{s9} 要 求 你 保 卫 藏 身 处 ， 抵 御 警 长 及 其 手 下 的 攻 击 。 
+qstr_Lend_your_experience|把 你 的 老 练 的 外 科 医 生 {s3}借 给 {s1}。 
+qstr_Then_take_it_with_my|收 下 这 些 ， 这 些 代 表 我 永 恒 的 谢 意 。 你 是 一 个 高 尚 的 {reg18?女 士 :先 生 }。 我 永 远 都 不 会 忘 记 你 在 我 最 需 要 的 时 候 帮 助 了 我 。 
+qstr_Forgive_me_{playerna|不 行 ， {playername}， 你 必 须 得 拿 着 这 笔 钱 。 这 些 钱 对 我 来 说 算 不 了 什 么 ， 可 我 欠 你 的 实 在 是 太 多 了 。 给 你 ， 拿 去 吧 ， 不 要 再 推 辞 了 。 
+qstr_{playername}_what_a_|{playername}， 你 是 一 个 多 么 可 爱 的 {reg18?人 :人 }， 但 是 我 不 允 许 你 拒 绝 这 个 ， 我 欠 你 的 比 我 说 的 还 多 ， 我 相 信 你 将 把 这 些 钱 比 我 用 在 更 好 的 方 面 。 
+qstr_{s11}_asked_you_to_r|{s11}要 你 从 {s14}营 救 她 的 {s17}， {s13}。 你 得 跟 他 交 换 衣 服 并 代 替 他 呆 在 监 狱 里 。 
+qstr_{s11}_asked_you_to_d|{s11}要 你 送 信 给 被 囚 禁 在 {s14}的 {s13}。 
+qstr_You_agreed_to_challe|你 同 意 与 {s13}决 斗 以 维 护 {s11}的 名 誉 。 
+qstr_{s5}__Persuasion_str|{s5}（ 说 服 力 ： {reg5}） 
+qstr_Persuasion_Attempt|尝 试 说 服 
+qstr_{s4}_is_wanted_dead_|{s4} 被 通 缉 ， 无 论 是 死 是 活 ， 都 将 被 送 往 {s6} 的 {s5}。 目 前 听 说 他 身 处 {s3}。 
+qstr_Seen_anyone_we_can_k|有 找 着 什 么 我 们 可 以 抢 劫 的 人 了 吗 ？ 我 们 的 钱 快 用 完 了 。 
+qstr_We_ve_got_no_fight_w|我 们 不 想 跟 你 有 什 么 冲 突 。 你 知 道 这 边 谁 比 较 有 钱 吗 ？ 
+qstr_Good_to_see_you_out_|很 高 兴 在 这 里 见 到 你 。 我 们 现 在 很 窘 迫 了 。 你 能 帮 帮 忙 吗 ？ 
+qstr_Still_want_to_give_u|是 想 送 我 们 更 多 的 钱 还 是 什 么 ？ 
+qstr_What_part_of_get_los|你 是 迷 路 了 吗 ？ ！ 
+qstr_You_better_have_a_go|你 最 好 有 个 充 分 理 由 来 解 释 你 怎 么 还 在 这 。 
+qstr_We_left_our_army_and|我 们 已 经 离 开 军 队 了 ， 只 为 了 自 己 而 战 。 把 东 西 都 交 出 来 ， 否 则 我 们 就 杀 了 你 们 所 有 人 ！ 
+qstr_If_you_aren_t_prepar|是 过 路 费 ， 还 是 你 的 小 命 。 
+qstr_Let_s_see_those_hand|举 起 你 的 双 手 ， 我 们 要 拿 走 你 全 部 的 东 西 。 
+qstr_A_villager_from_{s7}|一 个 从 {s7}来 的 村 民 恳 求 你 ， 希 望 你 能 把 他 们 的 村 子 从 那 群 强 盗 手 里 解 救 出 来 。 
+qstr_Telescope|望 远 镜 
+qstr_Compass|指 南 针 
+qstr_The_sheriff_of_{s13}|{s13}的 警 长 要 你 去 找 出 不 法 之 徒 的 藏 身 之 处 。 
+qstr_The_sheriff_of_{s13}_|{s13}的 警 长 请 求 你 帮 助 附 近 的 村 民 对 付 强 盗 。 
+qstr_{s9}_of_{s3}_asked_y|{s3}的 {s9}请 你 在 7天 内 带 {reg5}单 位 的 {s6}到 {s4}的 酒 馆 。 
+qstr_Escort_the_stagecoac|护 送 公 共 马 车 到 达 {s8}。 
+qstr_Merchant_{s9}_of_{s4|{s4}的 {s9}要 你 消 灭 在 镇 子 附 近 的 难 对 付 的 强 盗 。 
+qstr_Sheriff_of_{s4}_gave|{s4}的 警 长 官 付 给 你 {s31}美 分 作 为 被 科 曼 切 绑 匪 绑 架 的 女 孩 的 赎 金 。 你 在 {s3}付 给 那 些 绑 匪 赎 金 ， 然 后 把 那 个 女 孩 带 回 {s4}。 
+qstr_Sheriff_of_{s4}_prom|{s4}的 警 长 答 应 给 你 {s31}美 分 ， 如 果 你 能 使 得 {s12}和 {s13}不 再 对 {s15}和 {s14}的 和 平 形 式 表 现 出 一 种 威 胁 。 要 做 到 这 个 ， 你 得 说 服 他 们 中 的 一 个 或 者 他 们 都 被 俘 虏 并 且 还 活 着 ， 直 到 达 成 和 平 协 议 。 
+qstr_The_sheriff_of_{s14}|{s14}的 警 长 要 你 解 决 一 群 游 荡 在 {s14}街 道 上 的 强 盗 。 他 们 只 在 晚 上 出 来 ， 并 且 袭 击 街 上 单 身 的 旅 行 者 。 
+qstr_Sheriff_of_{s10}_ask|{s10}的 警 长 要 你 把 一 群 牛 赶 到 {s13}去 。 你 将 会 挣 得 {s31}美 分 的 报 酬 。 
+qstr_Sheriff_of_{s10}_aske|{s10}的 警 长 要 你 把 一 群 马 赶 到 {s13}去 。 你 将 会 挣 得 {s31}美 分 的 报 酬 。 
+qstr_He_is_not_commanding|他 现 在 没 有 指 挥 任 何 人 。 
+qstr_He_currently_command|他 现 在 指 挥 着 {reg0}人 。 {reg1?其 中 {reg1}人 负 伤 。 :}
+qstr_pk:_{reg0}|pk: {reg0}
+qstr_The_elder_of_the_vil|{s3}村 的 长 老 要 你 搞 到 {reg5}袋 小 麦 给 他 。 
+qstr_Escort_the_settlers_|护 送 移 民 到 {s8}。 
+qstr_The_elder_of_the_vill|{s13}村 的 长 老 要 你 训 练 {reg5}个 农 民 以 抵 抗 当 地 的 强 盗 。 
+qstr_The_elder_of_the_villa|{s3}村 的 长 老 要 你 搞 到 {reg5}头 牛 给 他 。 
+qstr_{s16}_and_{s15}|{s16}和 {s15}
+qstr_{s16}_{s15}|{s16}, {s15}
+qstr_One_Prostitute_joine|一 名 妓 女 加 入 了 你 的 派 对 
+qstr_A_{s5}?_Well..._yeah|{s5}？ 嗯 … … 是 的 ， 我 想 是 的 。 这 个 问 题 很 奇 怪 。 
+qstr_The_hell?_No_it_ain_|什 么 鬼 ？ 不 ， 这 不 是 {s5}。 如 果 我 是 你 ， 我 会 觉 得 自 己 眼 睛 出 了 问 题 。 
+qstr_This_is_the_{reg4?to|这 里 是 {reg4?镇 :村 }， {s5}, {reg18?女 士 :先 生 }
+qstr_{s6}_Our_{reg4?town:|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 属 于 你 ， {reg18?夫 人 :大 人 }。 
+qstr_{s6}_Our_{reg4?town:v|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 属 于 {s8}的 {s7}。 
+qstr_{s3}_and_{s5}|{s3}和 {s5}
+qstr_{s3}_{s5}|{s3}, {s5}
+qstr_{reg20?We_mostly_pro|{reg20?我 们 这 里 主 要 是 出 产 {s5}:这 些 天 我 们 这 里 几 乎 什 么 都 没 有 出 产 }。 如 果 你 想 了 解 更 多 的 情 况 ， 你 可 以 去 问 我 们 的 {reg4?警 长 :村 长 }。 他 就 在 附 近 ， 看 ， 就 在 那 边 。 
+qstr_You_chose_well_{reg1|明 智 的 选 择 ， {reg18?女 士 :先 生 }。 我 们 会 让 你 知 道 你 付 的 钱 是 物 有 所 值 的 。 
+qstr_A_wise_choice_{reg18|明 智 的 选 择 ， {reg18?女 士 :先 生 }。 只 要 接 着 给 足 我 们 龙 舌 兰 酒 和 美 元 ， 我 们 会 为 你 把 恶 魔 也 干 掉 。 
+qstr_We_re_at_your_servic|我 们 听 命 于 你 ， {reg18?女 士 :先 生 }。 你 只 要 告 诉 我 们 哪 些 人 你 想 干 掉 就 可 以 了 。 
+qstr_You_won_t_be_disappo|你 绝 不 会 失 望 的 ， {reg18?女 士 :先 生 }。 我 们 是 你 能 在 西 部 找 到 的 最 好 的 枪 手 。 

@@ -1,0 +1,1236 @@
+itm_no_item|无 效 物 品 
+itm_no_item_pl|无 效 物 品 
+itm_horse_meat|马 肉 
+itm_horse_meat_pl|马 肉 
+itm_practice_sword|练 习 用 剑 
+itm_practice_sword_pl|练 习 用 剑 
+itm_heavy_practice_sword|重 型 练 习 剑 
+itm_heavy_practice_sword_pl|重 型 练 习 剑 
+itm_practice_axe|练 习 用 斧 
+itm_practice_axe_pl|练 习 用 斧 
+itm_arena_lance|长 枪 （ 骑 枪 ） 
+itm_arena_lance_pl|长 枪 （ 骑 枪 ） 
+itm_practice_staff|练 习 用 木 制 长 杖 
+itm_practice_staff_pl|练 习 用 木 制 长 杖 
+itm_practice_lance|练 习 长 枪 
+itm_practice_lance_pl|练 习 长 枪 
+itm_practice_shield|练 习 盾 
+itm_practice_shield_pl|练 习 盾 
+itm_practice_bow|练 习 弓 
+itm_practice_bow_pl|练 习 弓 
+itm_practice_crossbow|练 习 弩 
+itm_practice_crossbow_pl|练 习 弩 
+itm_practice_javelin|练 习 标 枪 
+itm_practice_javelin_pl|练 习 标 枪 
+itm_practice_throwing_daggers|飞 刀 
+itm_practice_throwing_daggers_pl|飞 刀 
+itm_practice_throwing_daggers_100_amount|飞 刀 
+itm_practice_throwing_daggers_100_amount_pl|飞 刀 
+itm_practice_horse|练 习 用 马 匹 
+itm_practice_horse_pl|练 习 用 马 匹 
+itm_practice_arrows|练 习 箭 矢 
+itm_practice_arrows_pl|练 习 箭 矢 
+itm_practice_bolts|练 习 弩 矢 
+itm_practice_bolts_pl|练 习 弩 矢 
+itm_practice_arrows_10_amount|练 习 箭 矢 
+itm_practice_arrows_10_amount_pl|练 习 箭 矢 
+itm_practice_arrows_100_amount|练 习 箭 矢 
+itm_practice_arrows_100_amount_pl|练 习 箭 矢 
+itm_practice_bolts_9_amount|练 习 弩 矢 
+itm_practice_bolts_9_amount_pl|练 习 弩 矢 
+itm_practice_boots|训 练 靴 
+itm_practice_boots_pl|训 练 靴 
+itm_red_tourney_armor|红 色 竞 技 甲 
+itm_red_tourney_armor_pl|红 色 竞 技 甲 
+itm_blue_tourney_armor|蓝 色 竞 技 甲 
+itm_blue_tourney_armor_pl|蓝 色 竞 技 甲 
+itm_green_tourney_armor|绿 色 竞 技 甲 
+itm_green_tourney_armor_pl|绿 色 竞 技 甲 
+itm_gold_tourney_armor|金 色 竞 技 护 甲 
+itm_gold_tourney_armor_pl|金 色 竞 技 护 甲 
+itm_red_tourney_helmet|红 色 竞 技 盔 
+itm_red_tourney_helmet_pl|红 色 竞 技 盔 
+itm_blue_tourney_helmet|蓝 色 竞 技 盔 
+itm_blue_tourney_helmet_pl|蓝 色 竞 技 盔 
+itm_green_tourney_helmet|绿 色 竞 技 盔 
+itm_green_tourney_helmet_pl|绿 色 竞 技 盔 
+itm_gold_tourney_helmet|金 色 竞 技 盔 
+itm_gold_tourney_helmet_pl|金 色 竞 技 盔 
+itm_arena_shield_red|盾 牌 
+itm_arena_shield_red_pl|盾 牌 
+itm_arena_shield_blue|盾 牌 
+itm_arena_shield_blue_pl|盾 牌 
+itm_arena_shield_green|盾 牌 
+itm_arena_shield_green_pl|盾 牌 
+itm_arena_shield_yellow|盾 牌 
+itm_arena_shield_yellow_pl|盾 牌 
+itm_arena_armor_white|白 色 竞 技 甲 
+itm_arena_armor_white_pl|白 色 竞 技 甲 
+itm_arena_armor_red|红 色 竞 技 护 甲 
+itm_arena_armor_red_pl|红 色 竞 技 护 甲 
+itm_arena_armor_blue|蓝 色 竞 技 护 甲 
+itm_arena_armor_blue_pl|蓝 色 竞 技 护 甲 
+itm_arena_armor_green|绿 色 竞 技 护 甲 
+itm_arena_armor_green_pl|绿 色 竞 技 护 甲 
+itm_arena_armor_yellow|黄 色 竞 技 护 甲 
+itm_arena_armor_yellow_pl|黄 色 竞 技 护 甲 
+itm_arena_tunic_white|竞 技 短 袍 （ 白 色 ） 
+itm_arena_tunic_white_pl|竞 技 短 袍 （ 白 色 ） 
+itm_arena_tunic_red|红 色 竞 技 短 袍 
+itm_arena_tunic_red_pl|红 色 竞 技 场 外 衣 
+itm_arena_tunic_blue|蓝 色 竞 技 短 袍 
+itm_arena_tunic_blue_pl|蓝 色 竞 技 短 袍 
+itm_arena_tunic_green|绿 色 竞 技 场 外 衣 
+itm_arena_tunic_green_pl|绿 色 竞 技 场 外 衣 
+itm_arena_tunic_yellow|黄 色 竞 技 短 袍 
+itm_arena_tunic_yellow_pl|黄 色 竞 技 短 袍 
+itm_arena_helmet_red|红 色 竞 技 盔 
+itm_arena_helmet_red_pl|红 色 竞 技 盔 
+itm_arena_helmet_blue|蓝 色 竞 技 盔 
+itm_arena_helmet_blue_pl|蓝 色 竞 技 盔 
+itm_arena_helmet_green|绿 色 竞 技 盔 
+itm_arena_helmet_green_pl|绿 色 竞 技 盔 
+itm_arena_helmet_yellow|黄 色 竞 技 盔 
+itm_arena_helmet_yellow_pl|黄 色 竞 技 盔 
+itm_steppe_helmet_white|白 色 草 原 盔 
+itm_steppe_helmet_white_pl|白 色 草 原 盔 
+itm_steppe_helmet_red|红 色 草 原 盔 
+itm_steppe_helmet_red_pl|红 色 草 原 盔 
+itm_steppe_helmet_blue|蓝 色 草 原 盔 
+itm_steppe_helmet_blue_pl|蓝 色 草 原 盔 
+itm_steppe_helmet_green|绿 色 草 原 盔 
+itm_steppe_helmet_green_pl|绿 色 草 原 盔 
+itm_steppe_helmet_yellow|黄 色 草 原 盔 
+itm_steppe_helmet_yellow_pl|黄 色 草 原 盔 
+itm_tourney_helm_white|白 色 竞 技 盔 
+itm_tourney_helm_white_pl|白 色 竞 技 盔 
+itm_tourney_helm_red|红 色 竞 技 盔 
+itm_tourney_helm_red_pl|红 色 竞 技 盔 
+itm_tourney_helm_blue|蓝 色 竞 技 盔 
+itm_tourney_helm_blue_pl|蓝 色 竞 技 盔 
+itm_tourney_helm_green|绿 色 竞 技 盔 
+itm_tourney_helm_green_pl|绿 色 竞 技 盔 
+itm_tourney_helm_yellow|黄 色 竞 技 盔 
+itm_tourney_helm_yellow_pl|黄 色 竞 技 盔 
+itm_book_tactics|军 制 论 
+itm_book_tactics_pl|军 制 论 
+itm_book_persuasion|修 辞 学 
+itm_book_persuasion_pl|修 辞 学 
+itm_book_leadership|亚 历 山 大 传 记 
+itm_book_leadership_pl|亚 历 山 大 传 记 
+itm_book_intelligence|逻 辑 论 文 
+itm_book_intelligence_pl|逻 辑 论 文 
+itm_book_trade|价 值 论 
+itm_book_trade_pl|价 值 论 
+itm_book_weapon_mastery|现 代 火 器 
+itm_book_weapon_mastery_pl|现 代 火 器 
+itm_book_engineering|机 械 原 理 
+itm_book_engineering_pl|机 械 原 理 
+itm_book_wound_treatment_reference|治 疗 医 书 
+itm_book_wound_treatment_reference_pl|治 疗 医 书 
+itm_book_training_reference|兵 器 手 册 
+itm_book_training_reference_pl|兵 器 手 册 
+itm_book_surgery_reference|手 术 大 全 
+itm_book_surgery_reference_pl|手 术 大 全 
+itm_manacles|镣 铐 
+itm_manacles_pl|镣 铐 
+itm_compass|罗 盘 
+itm_compass_pl|罗 盘 
+itm_telescope|望 远 镜 
+itm_telescope_pl|望 远 镜 
+itm_smoked_fish|烟 熏 鱼 
+itm_smoked_fish_pl|烟 熏 鱼 
+itm_dried_meat|烟 熏 野 牛 肉 
+itm_dried_meat_pl|烟 熏 野 牛 肉 
+itm_cattle_meat|牛 肉 
+itm_cattle_meat_pl|牛 肉 
+itm_pork|猪 肉 
+itm_pork_pl|猪 肉 
+itm_bread|面 包 
+itm_bread_pl|面 包 
+itm_apples|苹 果 
+itm_apples_pl|苹 果 
+itm_cheese|奶 酪 
+itm_cheese_pl|奶 酪 
+itm_chicken|鸡 肉 
+itm_chicken_pl|鸡 肉 
+itm_honey|南 瓜 
+itm_honey_pl|南 瓜 
+itm_sausages|干 肉 饼 
+itm_sausages_pl|干 肉 饼 
+itm_cabbages|玉 米 
+itm_cabbages_pl|玉 米 
+itm_butter|黄 油 
+itm_butter_pl|黄 油 
+itm_deer_meat|鹿 肉 
+itm_deer_meat_pl|鹿 肉 
+itm_wine|威 士 忌 
+itm_wine_pl|威 士 忌 
+itm_ale|龙 舌 兰 酒 
+itm_ale_pl|龙 舌 兰 酒 
+itm_spice|香 料 
+itm_spice_pl|香 料 
+itm_deer_hide|鹿 皮 
+itm_deer_hide_pl|鹿 皮 
+itm_grain|小 麦 
+itm_grain_pl|小 麦 
+itm_flour|野 牛 皮 
+itm_flour_pl|野 牛 皮 
+itm_iron|生 铁 
+itm_iron_pl|生 铁 
+itm_fire_wood|柴 火 
+itm_fire_wood_pl|柴 火 
+itm_pottery|陶 器 
+itm_pottery_pl|陶 器 
+itm_linen|帆 布 
+itm_linen_pl|帆 布 
+itm_furs|皮 草 
+itm_furs_pl|皮 草 
+itm_wool|羊 毛 
+itm_wool_pl|羊 毛 
+itm_velvet|毛 毡 
+itm_velvet_pl|毛 毡 
+itm_tools|开 采 工 具 
+itm_tools_pl|开 采 工 具 
+itm_building_supplies|建 筑 材 料 
+itm_building_supplies_pl|建 筑 材 料 
+itm_gold_bar|金 条 
+itm_gold_bar_pl|金 条 
+itm_silver_bar|银 条 
+itm_silver_bar_pl|银 条 
+itm_certificate_1|存 款 证 明 
+itm_certificate_1_pl|存 款 证 明 
+itm_certificate_2|存 款 证 明 
+itm_certificate_2_pl|存 款 证 明 
+itm_certificate_3|存 款 证 明 
+itm_certificate_3_pl|存 款 证 明 
+itm_certificate_4|存 款 证 明 
+itm_certificate_4_pl|存 款 证 明 
+itm_certificate_5|存 款 证 明 
+itm_certificate_5_pl|存 款 证 明 
+itm_certificate_6|存 款 证 明 
+itm_certificate_6_pl|存 款 证 明 
+itm_certificate_7|存 款 证 明 
+itm_certificate_7_pl|存 款 证 明 
+itm_certificate_8|存 款 证 明 
+itm_certificate_8_pl|存 款 证 明 
+itm_certificate_9|存 款 证 明 
+itm_certificate_9_pl|存 款 证 明 
+itm_certificate_10|存 款 证 明 
+itm_certificate_10_pl|存 款 证 明 
+itm_certificates_end|
+itm_certificates_end_pl|
+itm_siege_supply|补 给 品 
+itm_siege_supply_pl|补 给 品 
+itm_quest_wine|葡 萄 酒 
+itm_quest_wine_pl|葡 萄 酒 
+itm_quest_ale|麦 芽 酒 
+itm_quest_ale_pl|麦 芽 酒 
+itm_tutorial_sword|剑 
+itm_tutorial_sword_pl|剑 
+itm_tutorial_axe|斧 头 
+itm_tutorial_axe_pl|斧 头 
+itm_tutorial_spear|长 矛 
+itm_tutorial_spear_pl|长 矛 
+itm_tutorial_club|木 棒 
+itm_tutorial_club_pl|木 棒 
+itm_tutorial_battle_axe|战 斧 
+itm_tutorial_battle_axe_pl|战 斧 
+itm_tutorial_arrows|箭 
+itm_tutorial_arrows_pl|箭 
+itm_tutorial_bolts|弩 矢 
+itm_tutorial_bolts_pl|弩 矢 
+itm_tutorial_short_bow|短 弓 
+itm_tutorial_short_bow_pl|短 弓 
+itm_tutorial_crossbow|弩 
+itm_tutorial_crossbow_pl|弩 
+itm_tutorial_throwing_daggers|飞 刀 
+itm_tutorial_throwing_daggers_pl|飞 刀 
+itm_tutorial_saddle_horse|旅 行 马 
+itm_tutorial_saddle_horse_pl|旅 行 马 
+itm_tutorial_shield|筝 形 盾 
+itm_tutorial_shield_pl|筝 形 盾 
+itm_tutorial_staff_no_attack|长 棍 
+itm_tutorial_staff_no_attack_pl|长 棍 
+itm_tutorial_staff|长 棍 
+itm_tutorial_staff_pl|长 棍 
+itm_feral_horse|野 马 
+itm_feral_horse_pl|野 马 
+itm_donkey_a|驴 子 
+itm_donkey_a_pl|驴 子 
+itm_indian_perlino_a|浅 黄 色 美 洲 印 第 安 马 
+itm_indian_perlino_a_pl|浅 黄 色 美 洲 印 第 安 马 
+itm_indian_perlino_b|浅 黄 色 美 洲 印 第 安 马 
+itm_indian_perlino_b_pl|浅 黄 色 美 洲 印 第 安 马 
+itm_indian_light_bay_a|浅 褐 色 美 洲 印 第 安 马 
+itm_indian_light_bay_a_pl|浅 褐 色 美 洲 印 第 安 马 
+itm_indian_light_bay_b|浅 褐 色 美 洲 印 第 安 马 
+itm_indian_light_bay_b_pl|浅 褐 色 美 洲 印 第 安 马 
+itm_appaloosa_blue_roan|蓝 花 斑 阿 帕 卢 萨 马 
+itm_appaloosa_blue_roan_pl|蓝 花 斑 阿 帕 卢 萨 马 
+itm_appaloosa_brown|棕 色 阿 帕 卢 萨 马 
+itm_appaloosa_brown_pl|棕 色 阿 帕 卢 萨 马 
+itm_paint_tobiano|托 比 亚 诺 花 色 马 
+itm_paint_tobiano_pl|托 比 亚 诺 花 色 马 
+itm_paint_sabino|萨 宾 诺 花 色 马 
+itm_paint_sabino_pl|萨 宾 诺 花 色 马 
+itm_quarter_brown|棕 色 夸 特 马 
+itm_quarter_brown_pl|棕 色 夸 特 马 
+itm_quarter_red_roan|红 白 花 夸 特 马 
+itm_quarter_red_roan_pl|红 白 花 夸 特 马 
+itm_quarter_bay|褐 色 夸 特 马 
+itm_quarter_bay_pl|褐 色 夸 特 马 
+itm_quarter_black|黑 色 夸 特 马 
+itm_quarter_black_pl|黑 色 夸 特 马 
+itm_quarter_white|白 色 夸 特 马 
+itm_quarter_white_pl|白 色 夸 特 马 
+itm_quarter_strawberry_roan|枣 红 花 夸 特 马 
+itm_quarter_strawberry_roan_pl|枣 红 花 夸 特 马 
+itm_quarter_grulla|灰 色 夸 特 马 
+itm_quarter_grulla_pl|灰 色 夸 特 马 
+itm_mustang_steel_grey|青 灰 色 野 马 
+itm_mustang_steel_grey_pl|青 灰 色 野 马 
+itm_mustang_light_bay|浅 褐 色 野 马 
+itm_mustang_light_bay_pl|浅 褐 色 野 马 
+itm_mustang_brown|棕 色 野 马 
+itm_mustang_brown_pl|棕 色 野 马 
+itm_mustang_dapple_grey|灰 斑 点 野 马 
+itm_mustang_dapple_grey_pl|灰 斑 点 野 马 
+itm_mustang_bay|深 棕 色 野 马 
+itm_mustang_bay_pl|深 棕 色 野 马 
+itm_mustang_black|黑 色 野 马 
+itm_mustang_black_pl|黑 色 野 马 
+itm_mustang_chestnut|米 粟 色 野 马 
+itm_mustang_chestnut_pl|米 粟 色 野 马 
+itm_mustang_buckskin|浅 黄 斑 点 野 马 
+itm_mustang_buckskin_pl|浅 黄 斑 点 野 马 
+itm_mustang_silver_dapple|银 斑 点 野 马 
+itm_mustang_silver_dapple_pl|银 斑 点 野 马 
+itm_mustang_white|白 色 野 马 
+itm_mustang_white_pl|白 色 野 马 
+itm_mustang_red_roan|红 花 色 野 马 
+itm_mustang_red_roan_pl|红 花 色 野 马 
+itm_mustang_strawberry_roan|红 花 色 野 马 
+itm_mustang_strawberry_roan_pl|红 花 色 野 马 
+itm_mustang_dark_bay|深 褐 色 野 马 
+itm_mustang_dark_bay_pl|深 褐 色 野 马 
+itm_mustang_grulla|灰 色 野 马 
+itm_mustang_grulla_pl|灰 色 野 马 
+itm_morgan_bay|褐 色 摩 根 马 
+itm_morgan_bay_pl|褐 色 摩 根 马 
+itm_morgan_black|黑 色 摩 根 马 
+itm_morgan_black_pl|黑 色 摩 根 马 
+itm_morgan_chestnut|米 粟 色 摩 根 马 
+itm_morgan_chestnut_pl|米 粟 色 摩 根 马 
+itm_morgan_perlino|浅 黄 色 摩 根 马 
+itm_morgan_perlino_pl|浅 黄 色 摩 根 马 
+itm_morgan_red_roan|红 白 花 摩 根 马 
+itm_morgan_red_roan_pl|红 白 花 摩 根 马 
+itm_morgan_buckskin|浅 黄 斑 点 摩 根 马 
+itm_morgan_buckskin_pl|浅 黄 斑 点 摩 根 马 
+itm_morgan_silver_dapple|银 斑 点 摩 根 马 
+itm_morgan_silver_dapple_pl|银 斑 点 摩 根 马 
+itm_standardbred_chestnut|米 粟 色 标 准 马 
+itm_standardbred_chestnut_pl|米 粟 色 标 准 马 
+itm_standardbred_black|黑 色 标 准 马 
+itm_standardbred_black_pl|黑 色 标 准 马 
+itm_standardbred_red_roan|红 白 花 标 准 马 
+itm_standardbred_red_roan_pl|红 白 花 标 准 马 
+itm_standardbred_dapple_grey|灰 斑 点 标 准 马 
+itm_standardbred_dapple_grey_pl|灰 斑 点 标 准 马 
+itm_standardbred_dark_bay|深 褐 色 标 准 马 
+itm_standardbred_dark_bay_pl|深 褐 色 标 准 马 
+itm_thouroughbred_brown|棕 色 标 准 马 
+itm_thouroughbred_brown_pl|棕 色 标 准 马 
+itm_thouroughbred_chestnut|米 粟 色 标 准 马 
+itm_thouroughbred_chestnut_pl|米 粟 色 标 准 马 
+itm_thouroughbred_bay|褐 色 标 准 马 
+itm_thouroughbred_bay_pl|褐 色 标 准 马 
+itm_thouroughbred_black|黑 色 标 准 马 
+itm_thouroughbred_black_pl|黑 色 标 准 马 
+itm_thouroughbred_white|白 色 标 准 马 
+itm_thouroughbred_white_pl|白 色 标 准 马 
+itm_leather_gloves|皮 革 手 套 
+itm_leather_gloves_pl|皮 革 手 套 
+itm_leather_gloves_b|皮 革 手 套 
+itm_leather_gloves_b_pl|皮 革 手 套 
+itm_wine_bottle|葡 萄 酒 瓶 
+itm_wine_bottle_pl|葡 萄 酒 瓶 
+itm_wrapping_boots|绑 腿 
+itm_wrapping_boots_pl|绑 腿 
+itm_woolen_hose|羊 毛 紧 身 裤 
+itm_woolen_hose_pl|羊 毛 紧 身 裤 
+itm_blue_hose|蓝 紧 身 裤 
+itm_blue_hose_pl|蓝 紧 身 裤 
+itm_hunter_boots|猎 靴 
+itm_hunter_boots_pl|猎 靴 
+itm_hide_boots|缝 制 兽 皮 靴 
+itm_hide_boots_pl|缝 制 兽 皮 靴 
+itm_ankle_boots|短 靴 
+itm_ankle_boots_pl|短 靴 
+itm_nomad_boots|裹 皮 靴 
+itm_nomad_boots_pl|裹 皮 靴 
+itm_leather_boots|皮 靴 
+itm_leather_boots_pl|皮 靴 
+itm_black_boots|黑 色 皮 靴 
+itm_black_boots_pl|黑 色 皮 靴 
+itm_leather_boots_spur|带 马 刺 皮 靴 
+itm_leather_boots_spur_pl|带 马 刺 皮 靴 
+itm_black_boots_spur|带 马 刺 黑 色 皮 靴 
+itm_black_boots_spur_pl|带 马 刺 黑 色 皮 靴 
+itm_steel_toed_boots|钢 头 靴 
+itm_steel_toed_boots_pl|钢 头 靴 
+itm_soldier_brogan_us|北 方 联 邦 士 兵 短 靴 
+itm_soldier_brogan_us_pl|北 方 联 邦 士 兵 短 靴 
+itm_soldier_brogan_csa|南 方 邦 联 士 兵 短 靴 
+itm_soldier_brogan_csa_pl|南 方 邦 联 士 兵 短 靴 
+itm_leather_jacket|皮 制 夹 克 
+itm_leather_jacket_pl|皮 制 夹 克 
+itm_rawhide_coat|生 皮 外 套 
+itm_rawhide_coat_pl|生 皮 外 套 
+itm_fur_coat|毛 皮 外 套 
+itm_fur_coat_pl|毛 皮 外 套 
+itm_pilgrim_disguise|朝 圣 者 伪 装 
+itm_pilgrim_disguise_pl|朝 圣 者 伪 装 
+itm_dress|连 衣 裙 
+itm_dress_pl|连 衣 裙 
+itm_blue_dress|蓝 色 连 衣 裙 
+itm_blue_dress_pl|蓝 色 连 衣 裙 
+itm_peasant_dress|农 妇 连 衣 裙 
+itm_peasant_dress_pl|农 妇 连 衣 裙 
+itm_woolen_dress|羊 毛 连 衣 裙 
+itm_woolen_dress_pl|羊 毛 连 衣 裙 
+itm_shirt|衬 衫 
+itm_shirt_pl|衬 衫 
+itm_union_suit|联 邦 制 服 
+itm_union_suit_pl|联 邦 制 服 
+itm_linen_tunic|亚 麻 上 衣 
+itm_linen_tunic_pl|亚 麻 上 衣 
+itm_short_tunic|富 人 上 衣 
+itm_short_tunic_pl|富 人 上 衣 
+itm_robe|僧 侣 袍 
+itm_robe_pl|僧 侣 袍 
+itm_coarse_tunic|粗 布 短 袖 衫 
+itm_coarse_tunic_pl|粗 布 短 袖 衫 
+itm_leather_apron|皮 革 围 裙 
+itm_leather_apron_pl|皮 革 围 裙 
+itm_leather_vest|皮 背 心 
+itm_leather_vest_pl|皮 背 心 
+itm_nomad_vest|水 牛 皮 大 衣 
+itm_nomad_vest_pl|水 牛 皮 大 衣 
+itm_ragged_outfit|铁 匠 套 装 
+itm_ragged_outfit_pl|铁 匠 套 装 
+itm_sheriff_jacket_a|治 安 官 夹 克 
+itm_sheriff_jacket_a_pl|治 安 官 夹 克 
+itm_cowboy_shirt|牛 仔 衬 衫 
+itm_cowboy_shirt_pl|牛 仔 衬 衫 
+itm_cowboy_shirt_b|牛 仔 衬 衫 
+itm_cowboy_shirt_b_pl|牛 仔 衬 衫 
+itm_cowboy_shirt_c|牛 仔 衬 衫 
+itm_cowboy_shirt_c_pl|牛 仔 衬 衫 
+itm_cowboy_shirt_d|牛 仔 衬 衫 
+itm_cowboy_shirt_d_pl|牛 仔 衬 衫 
+itm_cowboy_shirt_e|牛 仔 衬 衫 
+itm_cowboy_shirt_e_pl|牛 仔 衬 衫 
+itm_overcoat_a|灰 色 大 衣 
+itm_overcoat_a_pl|灰 色 大 衣 
+itm_overcoat_b|棕 色 大 衣 
+itm_overcoat_b_pl|棕 色 大 衣 
+itm_overcoat_c|黑 色 大 衣 
+itm_overcoat_c_pl|黑 色 大 衣 
+itm_overcoat_d|棕 褐 色 大 衣 
+itm_overcoat_d_pl|棕 褐 色 大 衣 
+itm_waistcoat_a|棕 色 长 风 衣 
+itm_waistcoat_a_pl|棕 色 长 风 衣 
+itm_waistcoat_ab|黑 色 长 风 衣 
+itm_waistcoat_ab_pl|黑 色 长 风 衣 
+itm_waistcoat_b|黑 色 闭 口 大 衣 
+itm_waistcoat_b_pl|黑 色 闭 口 大 衣 
+itm_waistcoat_bb|棕 色 闭 口 大 衣 
+itm_waistcoat_bb_pl|棕 色 闭 口 大 衣 
+itm_waistcoat_c|敞 口 棕 色 大 衣 
+itm_waistcoat_c_pl|敞 口 棕 色 大 衣 
+itm_waistcoat_cb|敞 口 黑 色 外 套 
+itm_waistcoat_cb_pl|敞 口 黑 色 外 套 
+itm_cavalry_uniform_a|美 利 坚 第 一 军 团 中 尉 制 服 
+itm_cavalry_uniform_a_pl|美 利 坚 第 一 军 团 中 尉 制 服 
+itm_cavalry_uniform_b|美 利 坚 第 二 军 团 中 尉 制 服 
+itm_cavalry_uniform_b_pl|美 利 坚 第 二 军 团 中 尉 制 服 
+itm_cavalry_uniform_c|美 利 坚 准 将 制 服 
+itm_cavalry_uniform_c_pl|美 利 坚 准 将 制 服 
+itm_cavalry_uniform_d|美 利 坚 上 校 制 服 
+itm_cavalry_uniform_d_pl|美 利 坚 上 校 制 服 
+itm_cavalry_uniform_e|美 利 坚 陆 军 上 尉 制 服 
+itm_cavalry_uniform_e_pl|美 利 坚 陆 军 上 尉 制 服 
+itm_cavalry_uniform_f|美 利 坚 陆 军 中 校 制 服 
+itm_cavalry_uniform_f_pl|美 利 坚 陆 军 中 校 制 服 
+itm_cavalry_uniform_g|美 利 坚 陆 军 中 将 制 服 
+itm_cavalry_uniform_g_pl|美 利 坚 陆 军 中 将 制 服 
+itm_cavalry_uniform_h|美 利 坚 陆 军 少 校 制 服 
+itm_cavalry_uniform_h_pl|美 利 坚 陆 军 少 校 制 服 
+itm_cavalry_uniform_i|美 利 坚 陆 军 少 将 制 服 
+itm_cavalry_uniform_i_pl|美 利 坚 陆 军 少 将 制 服 
+itm_cavalry_uniform_j|美 利 坚 陆 军 骑 兵 军 士 长 制 服 
+itm_cavalry_uniform_j_pl|美 利 坚 陆 军 骑 兵 军 士 长 制 服 
+itm_cavalry_uniform_k|美 利 坚 第 一 军 团 军 士 长 制 服 
+itm_cavalry_uniform_k_pl|美 利 坚 第 一 军 团 军 士 长 制 服 
+itm_cavalry_uniform_l|美 利 坚 陆 军 军 士 制 服 
+itm_cavalry_uniform_l_pl|美 利 坚 陆 军 军 士 制 服 
+itm_cavalry_uniform_m|美 利 坚 陆 军 军 士 制 服 
+itm_cavalry_uniform_m_pl|美 利 坚 陆 军 军 士 制 服 
+itm_cavalry_uniform_n|美 利 坚 军 士 侦 察 骑 兵 制 服 
+itm_cavalry_uniform_n_pl|美 利 坚 军 士 侦 察 骑 兵 制 服 
+itm_cavalry_uniform_o|美 利 坚 军 士 侦 察 兵 制 服 
+itm_cavalry_uniform_o_pl|美 利 坚 军 士 侦 察 兵 制 服 
+itm_mexican_uniform_a|墨 西 哥 军 队 制 服 
+itm_mexican_uniform_a_pl|墨 西 哥 军 队 制 服 
+itm_mexican_uniform_b|墨 西 哥 第 6列 步 兵 营 制 服 
+itm_mexican_uniform_b_pl|墨 西 哥 第 6列 步 兵 营 制 服 
+itm_mexican_uniform_c|墨 西 哥 野 战 炮 兵 制 服 
+itm_mexican_uniform_c_pl|墨 西 哥 野 战 炮 兵 制 服 
+itm_mexican_uniform_d|墨 西 哥 线 列 步 兵 制 服 
+itm_mexican_uniform_d_pl|墨 西 哥 线 列 步 兵 制 服 
+itm_mexican_uniform_e|墨 西 哥 第 二 莫 雷 利 亚 营 制 服 
+itm_mexican_uniform_e_pl|墨 西 哥 第 二 莫 雷 利 亚 营 制 服 
+itm_us_coat|合 众 国 军 大 衣 
+itm_us_coat_pl|合 众 国 军 大 衣 
+itm_csa_uniform_a|同 盟 军 中 尉 制 服 
+itm_csa_uniform_a_pl|同 盟 军 中 尉 制 服 
+itm_csa_uniform_b|同 盟 军 少 尉 制 服 
+itm_csa_uniform_b_pl|同 盟 军 少 尉 制 服 
+itm_csa_uniform_c|同 盟 军 上 尉 制 服 
+itm_csa_uniform_c_pl|同 盟 军 上 尉 制 服 
+itm_csa_uniform_d|同 盟 骑 兵 士 官 一 级 军 士 制 服 
+itm_csa_uniform_d_pl|同 盟 骑 兵 士 官 一 级 军 士 制 服 
+itm_csa_uniform_e|同 盟 军 士 长 制 服 
+itm_csa_uniform_e_pl|同 盟 军 士 长 制 服 
+itm_csa_uniform_f|同 盟 国 骑 兵 士 官 下 士 制 服 
+itm_csa_uniform_f_pl|同 盟 国 骑 兵 士 官 下 士 制 服 
+itm_csa_uniform_g|邦 联 军 士 长 制 服 
+itm_csa_uniform_g_pl|邦 联 军 士 长 制 服 
+itm_csa_uniform_h|同 盟 骑 兵 团 级 战 斗 队 军 士 制 服 
+itm_csa_uniform_h_pl|同 盟 骑 兵 团 级 战 斗 队 军 士 制 服 
+itm_csa_uniform_i|邦 联 团 级 战 斗 队 军 士 制 服 
+itm_csa_uniform_i_pl|邦 联 团 级 战 斗 队 军 士 制 服 
+itm_csa_coat|邦 联 大 衣 
+itm_csa_coat_pl|邦 联 大 衣 
+itm_leather_jerkin_cs|邦 联 制 服 
+itm_leather_jerkin_cs_pl|邦 联 制 服 
+itm_poncho_a|短 披 风 外 套 
+itm_poncho_a_pl|短 披 风 外 套 
+itm_poncho_b|短 披 风 外 套 
+itm_poncho_b_pl|短 披 风 外 套 
+itm_mexican_tunic|墨 西 哥 衬 衫 
+itm_mexican_tunic_pl|墨 西 哥 衬 衫 
+itm_mexican_jacket|墨 西 哥 夹 克 
+itm_mexican_jacket_pl|墨 西 哥 夹 克 
+itm_native_body_warpaint|外 衣 
+itm_native_body_warpaint_pl|外 衣 
+itm_prisoner_suit|囚 服 
+itm_prisoner_suit_pl|囚 服 
+itm_apache_vest_a|衬 衫 与 背 心 
+itm_apache_vest_a_pl|衬 衫 与 背 心 
+itm_apache_vest_b|衬 衫 与 背 心 
+itm_apache_vest_b_pl|衬 衫 与 背 心 
+itm_leather_shirt|皮 衬 衫 
+itm_leather_shirt_pl|皮 衬 衫 
+itm_leather_armor|战 团 原 版 皮 甲 
+itm_leather_armor_pl|战 团 原 版 皮 甲 
+itm_frock_a|礼 服 大 衣 
+itm_frock_a_pl|礼 服 大 衣 
+itm_frock_b|礼 服 大 衣 
+itm_frock_b_pl|礼 服 大 衣 
+itm_frock_c|礼 服 大 衣 
+itm_frock_c_pl|礼 服 大 衣 
+itm_frock_d|礼 服 大 衣 
+itm_frock_d_pl|礼 服 大 衣 
+itm_frock_e|礼 服 大 衣 
+itm_frock_e_pl|礼 服 大 衣 
+itm_frock_f|礼 服 大 衣 
+itm_frock_f_pl|礼 服 大 衣 
+itm_frock_g|礼 服 大 衣 
+itm_frock_g_pl|礼 服 大 衣 
+itm_frock_h|礼 服 大 衣 
+itm_frock_h_pl|礼 服 大 衣 
+itm_frock_i|礼 服 大 衣 
+itm_frock_i_pl|礼 服 大 衣 
+itm_frock_j|礼 服 大 衣 
+itm_frock_j_pl|礼 服 大 衣 
+itm_frock_k|礼 服 大 衣 
+itm_frock_k_pl|礼 服 大 衣 
+itm_frock_l|礼 服 大 衣 
+itm_frock_l_pl|礼 服 大 衣 
+itm_frock_m|礼 服 大 衣 
+itm_frock_m_pl|礼 服 大 衣 
+itm_frock_n|礼 服 大 衣 
+itm_frock_n_pl|礼 服 大 衣 
+itm_frock_o|礼 服 大 衣 
+itm_frock_o_pl|礼 服 大 衣 
+itm_frock_p|礼 服 大 衣 
+itm_frock_p_pl|礼 服 大 衣 
+itm_frock_q|礼 服 大 衣 
+itm_frock_q_pl|礼 服 大 衣 
+itm_wimple_a|妇 女 头 巾 
+itm_wimple_a_pl|妇 女 头 巾 
+itm_wimple_with_veil|妇 女 头 巾 带 面 纱 
+itm_wimple_with_veil_pl|妇 女 头 巾 带 面 纱 
+itm_straw_hat|草 帽 
+itm_straw_hat_pl|草 帽 
+itm_common_hood|风 帽 
+itm_common_hood_pl|风 帽 
+itm_headcloth|头 巾 
+itm_headcloth_pl|头 巾 
+itm_woolen_hood|羊 毛 兜 帽 
+itm_woolen_hood_pl|羊 毛 兜 帽 
+itm_fur_hat|毛 皮 帽 
+itm_fur_hat_pl|毛 皮 帽 
+itm_woolen_cap|羊 毛 风 帽 
+itm_woolen_cap_pl|羊 毛 风 帽 
+itm_felt_hat|毛 皮 帽 
+itm_felt_hat_pl|毛 皮 帽 
+itm_arming_cap|亚 麻 防 风 帽 
+itm_arming_cap_pl|亚 麻 防 风 帽 
+itm_pilgrim_hood|朝 圣 者 风 帽 
+itm_pilgrim_hood_pl|朝 圣 者 风 帽 
+itm_sombrero_a_1_1|窄 边 墨 西 哥 帽 
+itm_sombrero_a_1_1_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_a_1_2|窄 边 墨 西 哥 帽 
+itm_sombrero_a_1_2_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_a_1_3|窄 边 墨 西 哥 帽 
+itm_sombrero_a_1_3_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_1|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_1_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_2|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_2_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_3|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_3_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_4|窄 边 墨 西 哥 帽 
+itm_sombrero_a_2_4_pl|窄 边 墨 西 哥 帽 
+itm_sombrero_b_1_1|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_1_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_2|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_2_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_3|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_3_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_4|宽 边 墨 西 哥 帽 
+itm_sombrero_b_1_4_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_1|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_1_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_2|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_2_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_3|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_3_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_4|宽 边 墨 西 哥 帽 
+itm_sombrero_b_2_4_pl|宽 边 墨 西 哥 帽 
+itm_sombrero_c|黑 色 装 饰 墨 西 哥 帽 
+itm_sombrero_c_pl|黑 色 装 饰 墨 西 哥 帽 
+itm_sombrero_d|白 色 装 饰 墨 西 哥 帽 
+itm_sombrero_d_pl|白 色 装 饰 墨 西 哥 帽 
+itm_sombrero_e_1_1|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_1_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_2|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_2_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_3|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_3_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_4|低 顶 墨 西 哥 帽 
+itm_sombrero_e_1_4_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_1|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_1_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_2|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_2_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_3|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_3_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_4|低 顶 墨 西 哥 帽 
+itm_sombrero_e_2_4_pl|低 顶 墨 西 哥 帽 
+itm_sombrero_c_bandana|花 边 墨 西 哥 帽 
+itm_sombrero_c_bandana_pl|花 边 墨 西 哥 帽 
+itm_sombrero_d_bandana|白 色 花 边 墨 西 哥 帽 
+itm_sombrero_d_bandana_pl|白 色 花 边 墨 西 哥 帽 
+itm_mexican_imperial_hat|墨 西 哥 皇 家 卫 队 帽 
+itm_mexican_imperial_hat_pl|墨 西 哥 皇 家 卫 队 帽 
+itm_mexican_officer_hat|墨 西 哥 军 官 帽 
+itm_mexican_officer_hat_pl|墨 西 哥 军 官 帽 
+itm_mexican_officer_hat_alt|墨 西 哥 军 官 帽 
+itm_mexican_officer_hat_alt_pl|墨 西 哥 军 官 帽 
+itm_mexican_soldier_hat|墨 西 哥 军 帽 
+itm_mexican_soldier_hat_pl|墨 西 哥 军 帽 
+itm_mexican_hat_1|墨 西 哥 帽 
+itm_mexican_hat_1_pl|墨 西 哥 帽 
+itm_mexican_hat_2|墨 西 哥 帽 
+itm_mexican_hat_2_pl|墨 西 哥 帽 
+itm_mexican_hat_3|墨 西 哥 帽 
+itm_mexican_hat_3_pl|墨 西 哥 帽 
+itm_mexican_hat_4|墨 西 哥 帽 
+itm_mexican_hat_4_pl|墨 西 哥 帽 
+itm_cavalry_hat_a|合 众 国 骑 兵 帽 
+itm_cavalry_hat_a_pl|合 众 国 骑 兵 帽 
+itm_cavalry_hat_b|带 遮 盖 骑 兵 帽 
+itm_cavalry_hat_b_pl|带 遮 盖 骑 兵 帽 
+itm_cavalry_hat_c|合 众 国 骑 兵 平 顶 软 帽 
+itm_cavalry_hat_c_pl|合 众 国 骑 兵 平 顶 软 帽 
+itm_cavalry_hat_d|合 众 国 哈 迪 帽 
+itm_cavalry_hat_d_pl|合 众 国 哈 迪 帽 
+itm_cavalry_hat_e|合 众 国 宽 边 软 帽 
+itm_cavalry_hat_e_pl|合 众 国 宽 边 软 帽 
+itm_cavalry_hat_f|合 众 国 平 顶 宽 边 软 帽 
+itm_cavalry_hat_f_pl|合 众 国 平 顶 宽 边 软 帽 
+itm_cavalry_hat_g|合 众 国 骑 兵 布 帽 
+itm_cavalry_hat_g_pl|合 众 国 骑 兵 布 帽 
+itm_csa_hat_a|邦 联 宽 边 软 帽 
+itm_csa_hat_a_pl|邦 联 宽 边 软 帽 
+itm_csa_hat_b|邦 联 平 顶 宽 边 软 帽 
+itm_csa_hat_b_pl|邦 联 平 顶 宽 边 软 帽 
+itm_hat_brown|棕 色 帽 
+itm_hat_brown_pl|棕 色 帽 
+itm_hat_black|黑 色 帽 
+itm_hat_black_pl|黑 色 帽 
+itm_hat_a|牛 仔 草 帽 
+itm_hat_a_pl|牛 仔 草 帽 
+itm_hat_d|棕 色 牛 仔 帽 
+itm_hat_d_pl|棕 色 牛 仔 帽 
+itm_hat_a_bandana|蒙 面 牛 仔 草 帽 
+itm_hat_a_bandana_pl|蒙 面 牛 仔 草 帽 
+itm_hat_d_bandana|蒙 面 棕 色 牛 仔 帽 
+itm_hat_d_bandana_pl|蒙 面 棕 色 牛 仔 帽 
+itm_hat_ab|牛 仔 草 帽 
+itm_hat_ab_pl|牛 仔 草 帽 
+itm_hat_ac|牛 仔 草 帽 
+itm_hat_ac_pl|牛 仔 草 帽 
+itm_hat_cigarette_only|香 烟 
+itm_hat_cigarette_only_pl|香 烟 
+itm_hat_straw_only|麦 秆 
+itm_hat_straw_only_pl|麦 秆 
+itm_trapper_hat_a|熊 皮 风 帽 
+itm_trapper_hat_a_pl|熊 皮 风 帽 
+itm_trapper_hat_b|熊 皮 风 帽 
+itm_trapper_hat_b_pl|熊 皮 风 帽 
+itm_hat_winter|礼 帽 
+itm_hat_winter_pl|礼 帽 
+itm_bowler|圆 顶 礼 帽 
+itm_bowler_pl|圆 顶 礼 帽 
+itm_undertaker_hat|圆 筒 帽 
+itm_undertaker_hat_pl|圆 筒 帽 
+itm_clown_headpiece|小 丑 帽 
+itm_clown_headpiece_pl|小 丑 帽 
+itm_chieftain_hat|酋 长 帽 
+itm_chieftain_hat_pl|酋 长 帽 
+itm_horns|牛 角 帽 
+itm_horns_pl|牛 角 帽 
+itm_feather_a|羽 毛 头 饰 
+itm_feather_a_pl|羽 毛 头 饰 
+itm_feather_b|羽 毛 头 饰 
+itm_feather_b_pl|羽 毛 头 饰 
+itm_feather_c|羽 毛 头 饰 
+itm_feather_c_pl|羽 毛 头 饰 
+itm_cavalry_hat_a_apache|骑 兵 帽 
+itm_cavalry_hat_a_apache_pl|骑 兵 帽 
+itm_santahat|神 秘 之 帽 
+itm_santahat_pl|神 秘 之 帽 
+itm_top_hat_white|大 礼 帽 
+itm_top_hat_white_pl|大 礼 帽 
+itm_top_hat_black|大 礼 帽 
+itm_top_hat_black_pl|大 礼 帽 
+itm_hat_banded|带 状 牛 仔 帽 
+itm_hat_banded_pl|带 状 牛 仔 帽 
+itm_campaign_hat_a|竞 选 帽 
+itm_campaign_hat_a_pl|竞 选 帽 
+itm_campaign_hat_b|竞 选 帽 
+itm_campaign_hat_b_pl|竞 选 帽 
+itm_campaign_hat_c|竞 选 帽 
+itm_campaign_hat_c_pl|竞 选 帽 
+itm_campaign_hat_d|竞 选 帽 
+itm_campaign_hat_d_pl|竞 选 帽 
+itm_fez1_a|毛 毡 帽 
+itm_fez1_a_pl|毛 毡 帽 
+itm_fez1_b|毛 毡 帽 
+itm_fez1_b_pl|毛 毡 帽 
+itm_fez2_a|毛 毡 帽 
+itm_fez2_a_pl|毛 毡 帽 
+itm_fez2_b|毛 毡 帽 
+itm_fez2_b_pl|毛 毡 帽 
+itm_native_shield_a|圆 盾 
+itm_native_shield_a_pl|圆 盾 
+itm_native_shield_b|圆 盾 
+itm_native_shield_b_pl|圆 盾 
+itm_wooden_stick|木 棍 
+itm_wooden_stick_pl|木 棍 
+itm_club|木 棒 
+itm_club_pl|木 棒 
+itm_sledgehammer|木 制 铁 道 工 人 用 大 锤 
+itm_sledgehammer_pl|木 制 铁 道 工 人 用 大 锤 
+itm_warhammer|金 属 铁 道 工 人 用 大 锤 
+itm_warhammer_pl|金 属 铁 道 工 人 用 大 锤 
+itm_sickle|镰 刀 
+itm_sickle_pl|镰 刀 
+itm_cleaver|切 肉 刀 
+itm_cleaver_pl|切 肉 刀 
+itm_butchering_knife|屠 宰 刀 
+itm_butchering_knife_pl|屠 宰 刀 
+itm_hatchet|短 斧 
+itm_hatchet_pl|短 斧 
+itm_pitch_fork|农 用 叉 
+itm_pitch_fork_pl|农 用 叉 
+itm_lance|骑 枪 
+itm_lance_pl|骑 枪 
+itm_staff|长 棍 
+itm_staff_pl|长 棍 
+itm_spear|矛 
+itm_spear_pl|矛 
+itm_cavalry_sabre_b|鹰 头 柄 骑 兵 剑 
+itm_cavalry_sabre_b_pl|鹰 头 柄 骑 兵 剑 
+itm_m1862_sabre|骑 兵 刀 
+itm_m1862_sabre_pl|骑 兵 刀 
+itm_artillery_sword|炮 兵 短 剑 
+itm_artillery_sword_pl|炮 兵 短 剑 
+itm_machete|弯 砍 刀 
+itm_machete_pl|弯 砍 刀 
+itm_machete_b|墨 西 哥 砍 刀 
+itm_machete_b_pl|墨 西 哥 砍 刀 
+itm_axe_a|斧 
+itm_axe_a_pl|斧 
+itm_broadaxe|宽 刃 斧 
+itm_broadaxe_pl|宽 刃 斧 
+itm_pickaxe|镐 
+itm_pickaxe_pl|镐 
+itm_2by4|木 棒 
+itm_2by4_pl|木 棒 
+itm_2by4nails|钉 头 木 棒 
+itm_2by4nails_pl|钉 头 木 棒 
+itm_adze_a|木 工 扁 斧 
+itm_adze_a_pl|木 工 扁 斧 
+itm_crowbar|撬 棍 
+itm_crowbar_pl|撬 棍 
+itm_leadpipe|铅 管 
+itm_leadpipe_pl|铅 管 
+itm_knife|多 用 途 格 斗 刀 
+itm_knife_pl|多 用 途 格 斗 刀 
+itm_bigknife|宽 匕 首 
+itm_bigknife_pl|宽 匕 首 
+itm_rifleman_knife|来 复 枪 刺 刀 
+itm_rifleman_knife_pl|来 复 枪 刺 刀 
+itm_toothpick|阿 肯 色 牙 签 短 刀 
+itm_toothpick_pl|阿 肯 色 牙 签 短 刀 
+itm_shovel|铁 铲 
+itm_shovel_pl|铁 铲 
+itm_axehandle|斧 柄 
+itm_axehandle_pl|斧 柄 
+itm_scalpingknife|剥 皮 匕 首 
+itm_scalpingknife_pl|剥 皮 匕 首 
+itm_antlerknife|多 头 匕 首 
+itm_antlerknife_pl|多 头 匕 首 
+itm_bowie|博 伊 猎 刀 
+itm_bowie_pl|博 伊 猎 刀 
+itm_machete3|大 砍 刀 
+itm_machete3_pl|大 砍 刀 
+itm_ball_warclub|圆 头 棒 
+itm_ball_warclub_pl|圆 头 棒 
+itm_iron_tomahawk|印 第 安 铁 制 战 斧 
+itm_iron_tomahawk_pl|印 第 安 铁 制 战 斧 
+itm_stone_tomahawk|印 第 安 石 斧 
+itm_stone_tomahawk_pl|印 第 安 石 斧 
+itm_gunclub|枪 托 
+itm_gunclub_pl|枪 托 
+itm_gunclub2|枪 托 
+itm_gunclub2_pl|枪 托 
+itm_gunclub3|枪 托 
+itm_gunclub3_pl|枪 托 
+itm_spear_a|猎 牛 矛 
+itm_spear_a_pl|猎 牛 矛 
+itm_spear_b|带 饰 物 短 矛 
+itm_spear_b_pl|带 饰 物 短 矛 
+itm_spear_c|锈 矛 
+itm_spear_c_pl|锈 矛 
+itm_arrows|箭 矢 
+itm_arrows_pl|箭 矢 
+itm_khergit_arrows|剃 刀 箭 
+itm_khergit_arrows_pl|剃 刀 箭 
+itm_barbed_arrows|倒 刺 箭 
+itm_barbed_arrows_pl|倒 刺 箭 
+itm_bodkin_arrows|锥 头 箭 
+itm_bodkin_arrows_pl|锥 头 箭 
+itm_cartridges_bolts|来 复 枪 弹 药 
+itm_cartridges_bolts_pl|来 复 枪 弹 药 
+itm_cartridges|手 枪 弹 药 
+itm_cartridges_pl|手 枪 弹 药 
+itm_cartridges_bolts_100|训 练 用 来 复 枪 弹 药 
+itm_cartridges_bolts_100_pl|训 练 用 来 复 枪 弹 药 
+itm_cartridges_100|训 练 用 手 枪 弹 药 
+itm_cartridges_100_pl|训 练 用 手 枪 弹 药 
+itm_cartridges_bolts_0|来 复 枪 弹 药 
+itm_cartridges_bolts_0_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_1|来 复 枪 弹 药 
+itm_cartridges_bolts_1_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_2|来 复 枪 弹 药 
+itm_cartridges_bolts_2_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_3|来 复 枪 弹 药 
+itm_cartridges_bolts_3_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_4|来 复 枪 弹 药 
+itm_cartridges_bolts_4_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_5|来 复 枪 弹 药 
+itm_cartridges_bolts_5_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_6|来 复 枪 弹 药 
+itm_cartridges_bolts_6_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_7|来 复 枪 弹 药 
+itm_cartridges_bolts_7_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_8|来 复 枪 弹 药 
+itm_cartridges_bolts_8_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_9|来 复 枪 弹 药 
+itm_cartridges_bolts_9_pl|来 复 枪 弹 药 
+itm_cartridges_bolts_10|来 复 枪 弹 药 
+itm_cartridges_bolts_10_pl|来 复 枪 弹 药 
+itm_cartridges_0|手 枪 弹 药 
+itm_cartridges_0_pl|手 枪 弹 药 
+itm_cartridges_1|手 枪 弹 药 
+itm_cartridges_1_pl|手 枪 弹 药 
+itm_cartridges_2|手 枪 弹 药 
+itm_cartridges_2_pl|手 枪 弹 药 
+itm_cartridges_3|手 枪 弹 药 
+itm_cartridges_3_pl|手 枪 弹 药 
+itm_cartridges_4|手 枪 弹 药 
+itm_cartridges_4_pl|手 枪 弹 药 
+itm_cartridges_5|手 枪 弹 药 
+itm_cartridges_5_pl|手 枪 弹 药 
+itm_cartridges_6|手 枪 弹 药 
+itm_cartridges_6_pl|手 枪 弹 药 
+itm_cartridges_7|手 枪 弹 药 
+itm_cartridges_7_pl|手 枪 弹 药 
+itm_cartridges_8|手 枪 弹 药 
+itm_cartridges_8_pl|手 枪 弹 药 
+itm_cartridges_9|手 枪 弹 药 
+itm_cartridges_9_pl|手 枪 弹 药 
+itm_cartridges_10|手 枪 弹 药 
+itm_cartridges_10_pl|手 枪 弹 药 
+itm_cartridges_end|手 枪 弹 药 
+itm_cartridges_end_pl|手 枪 弹 药 
+itm_un_cartridges_bolts_0|来 复 枪 弹 药 
+itm_un_cartridges_bolts_0_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_1|来 复 枪 弹 药 
+itm_un_cartridges_bolts_1_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_2|来 复 枪 弹 药 
+itm_un_cartridges_bolts_2_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_3|来 复 枪 弹 药 
+itm_un_cartridges_bolts_3_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_4|来 复 枪 弹 药 
+itm_un_cartridges_bolts_4_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_5|来 复 枪 弹 药 
+itm_un_cartridges_bolts_5_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_6|来 复 枪 弹 药 
+itm_un_cartridges_bolts_6_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_7|来 复 枪 弹 药 
+itm_un_cartridges_bolts_7_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_8|来 复 枪 弹 药 
+itm_un_cartridges_bolts_8_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_9|来 复 枪 弹 药 
+itm_un_cartridges_bolts_9_pl|来 复 枪 弹 药 
+itm_un_cartridges_bolts_10|来 复 枪 弹 药 
+itm_un_cartridges_bolts_10_pl|来 复 枪 弹 药 
+itm_un_cartridges_0|手 枪 弹 药 
+itm_un_cartridges_0_pl|手 枪 弹 药 
+itm_un_cartridges_1|手 枪 弹 药 
+itm_un_cartridges_1_pl|手 枪 弹 药 
+itm_un_cartridges_2|手 枪 弹 药 
+itm_un_cartridges_2_pl|手 枪 弹 药 
+itm_un_cartridges_3|手 枪 弹 药 
+itm_un_cartridges_3_pl|手 枪 弹 药 
+itm_un_cartridges_4|手 枪 弹 药 
+itm_un_cartridges_4_pl|手 枪 弹 药 
+itm_un_cartridges_5|手 枪 弹 药 
+itm_un_cartridges_5_pl|手 枪 弹 药 
+itm_un_cartridges_6|手 枪 弹 药 
+itm_un_cartridges_6_pl|手 枪 弹 药 
+itm_un_cartridges_7|手 枪 弹 药 
+itm_un_cartridges_7_pl|手 枪 弹 药 
+itm_un_cartridges_8|手 枪 弹 药 
+itm_un_cartridges_8_pl|手 枪 弹 药 
+itm_un_cartridges_9|手 枪 弹 药 
+itm_un_cartridges_9_pl|手 枪 弹 药 
+itm_un_cartridges_10|手 枪 弹 药 
+itm_un_cartridges_10_pl|手 枪 弹 药 
+itm_un_cartridges_end|手 枪 弹 药 
+itm_un_cartridges_end_pl|手 枪 弹 药 
+itm_javelin|标 枪 
+itm_javelin_pl|标 枪 
+itm_stones|石 子 
+itm_stones_pl|石 子 
+itm_throwing_knives|飞 刀 
+itm_throwing_knives_pl|飞 刀 
+itm_throwing_knife|投 掷 多 用 途 格 斗 刀 
+itm_throwing_knife_pl|投 掷 多 用 途 格 斗 刀 
+itm_iron_throwing_tomahawks|印 第 安 铁 制 投 斧 
+itm_iron_throwing_tomahawks_pl|印 第 安 铁 制 投 斧 
+itm_stone_throwing_tomahawks|印 第 安 石 投 斧 
+itm_stone_throwing_tomahawks_pl|印 第 安 石 投 斧 
+itm_hunting_bow|猎 弓 
+itm_hunting_bow_pl|猎 弓 
+itm_short_bow|短 弓 
+itm_short_bow_pl|短 弓 
+itm_nomad_bow|游 牧 弓 
+itm_nomad_bow_pl|游 牧 弓 
+itm_long_bow|长 弓 
+itm_long_bow_pl|长 弓 
+itm_khergit_bow|反 曲 弓 
+itm_khergit_bow_pl|反 曲 弓 
+itm_strong_bow|硬 弓 
+itm_strong_bow_pl|硬 弓 
+itm_war_bow|战 弓 
+itm_war_bow_pl|战 弓 
+itm_dynamite|炸 药 
+itm_dynamite_pl|炸 药 
+itm_dynamite_big|联 装 炸 药 
+itm_dynamite_big_pl|联 装 炸 药 
+itm_springfield_shotgun|斯 普 林 菲 尔 德 12号 霰 弹 枪 
+itm_springfield_shotgun_pl|斯 普 林 菲 尔 德 12号 霰 弹 枪 
+itm_doublebarrelshotgun|双 管 散 弹 枪 
+itm_doublebarrelshotgun_pl|双 管 散 弹 枪 
+itm_coachgun|马车霰弹枪 (双管/X键枪托)
+itm_coachgun_pl|马车霰弹枪 (双管/X键枪托)
+itm_shotgun8|散 弹 枪 
+itm_shotgun8_pl|散 弹 枪 
+itm_un_shotgun8|散 弹 枪 
+itm_un_shotgun8_pl|散 弹 枪 
+itm_henry_a|亨利连发步枪 (X键枪托近战)
+itm_henry_a_pl|亨利连发步枪 (X键枪托近战)
+itm_henry_b|亨 利 连 射 来 复 枪 
+itm_henry_b_pl|亨 利 连 射 来 复 枪 
+itm_winchester_musket|温 彻 斯 特 滑 膛 步 枪 
+itm_winchester_musket_pl|温 彻 斯 特 滑 膛 步 枪 
+itm_winchester_rifle|温 彻 斯 特 来 复 枪 
+itm_winchester_rifle_pl|温 彻 斯 特 来 复 枪 
+itm_winchester_carbine|温彻斯特卡宾枪 (X键枪托近战)
+itm_winchester_carbine_pl|温彻斯特卡宾枪 (X键枪托近战)
+itm_winchester_shorty|短 温 彻 斯 特 步 枪 
+itm_winchester_shorty_pl|短 温 彻 斯 特 步 枪 
+itm_winchester_rifle_nickel|镀 镍 温 彻 斯 特 步 枪 
+itm_winchester_rifle_nickel_pl|镀 镍 温 彻 斯 特 步 枪 
+itm_winchester_carbine_nickel|镀 镍 温 彻 斯 特 卡 宾 枪 
+itm_winchester_carbine_nickel_pl|镀 镍 温 彻 斯 特 卡 宾 枪 
+itm_starrcarbine|斯 塔 尔 卡 宾 枪 
+itm_starrcarbine_pl|斯 塔 尔 卡 宾 枪 
+itm_sharps_carbine|夏 普 斯 M1863卡 宾 枪 
+itm_sharps_carbine_pl|夏 普 斯 M1863卡 宾 枪 
+itm_sharps_rifle|夏 普 斯 M1859来 复 枪 
+itm_sharps_rifle_pl|夏 普 斯 M1859来 复 枪 
+itm_sharps_scoped|夏 普 斯 狙 击 步 枪 
+itm_sharps_scoped_pl|夏 普 斯 狙 击 步 枪 
+itm_burnside|伯 恩 赛 德 卡 宾 枪 
+itm_burnside_pl|伯 恩 赛 德 卡 宾 枪 
+itm_morse|莫 尔 斯 卡 宾 枪 
+itm_morse_pl|莫 尔 斯 卡 宾 枪 
+itm_smithcarbine|史 密 斯 卡 宾 枪 
+itm_smithcarbine_pl|史 密 斯 卡 宾 枪 
+itm_maynard|梅 纳 德 卡 宾 枪 
+itm_maynard_pl|梅 纳 德 卡 宾 枪 
+itm_tarpley|塔 普 利 卡 宾 枪 
+itm_tarpley_pl|塔 普 利 卡 宾 枪 
+itm_hallcarbine|霍 尔 诺 斯 卡 宾 枪 
+itm_hallcarbine_pl|霍 尔 诺 斯 卡 宾 枪 
+itm_joslyn|乔 斯 林 M1864卡 宾 枪 
+itm_joslyn_pl|乔 斯 林 M1864卡 宾 枪 
+itm_volcanic_rifle|史 密 斯 &威 森 火 山 式 连 射 步 枪 
+itm_volcanic_rifle_pl|史 密 斯 &威 森 火 山 式 连 射 步 枪 
+itm_spencer_a|斯 潘 塞 连 射 来 复 枪 
+itm_spencer_a_pl|斯 潘 塞 连 射 来 复 枪 
+itm_spencer_b|斯 潘 塞 连 射 卡 宾 枪 
+itm_spencer_b_pl|斯 潘 塞 连 射 卡 宾 枪 
+itm_triplett_a|Triplett&Scott来 复 枪 
+itm_triplett_a_pl|Triplett&Scott来 复 枪 
+itm_triplett_b|Triplett&Scott卡 宾 枪 
+itm_triplett_b_pl|Triplett&Scott卡 宾 枪 
+itm_ballcarbine|钢 珠 卡 宾 枪 
+itm_ballcarbine_pl|钢 珠 卡 宾 枪 
+itm_chassepot_rifle|后 膛 步 枪 
+itm_chassepot_rifle_pl|后 膛 步 枪 
+itm_enfield_trade_gun|帕 特 恩 M1861恩 菲 尔 德 商 用 枪 
+itm_enfield_trade_gun_pl|帕 特 恩 M1861恩 菲 尔 德 商 用 枪 
+itm_enfield_trade_gun_b|帕 特 恩 M1860恩 菲 尔 德 商 用 枪 
+itm_enfield_trade_gun_b_pl|帕 特 恩 M1860恩 菲 尔 德 商 用 枪 
+itm_enfield_trade_gun_c|帕 特 恩 M1853恩 菲 尔 德 商 用 枪 
+itm_enfield_trade_gun_c_pl|帕 特 恩 M1853恩 菲 尔 德 商 用 枪 
+itm_enfield_carbine|帕 特 恩 M1861恩 菲 尔 德 短 膛 枪 
+itm_enfield_carbine_pl|帕 特 恩 M1861恩 菲 尔 德 短 膛 枪 
+itm_enfield_2band|帕 特 恩 M1860恩 菲 尔 德 来 复 枪 
+itm_enfield_2band_pl|帕 特 恩 M1860恩 菲 尔 德 来 复 枪 
+itm_enfield_3band|帕 特 恩 M1853恩 菲 尔 德 来 复 枪 
+itm_enfield_3band_pl|帕 特 恩 M1853恩 菲 尔 德 来 复 枪 
+itm_enfield_carbine_csa|邦 联 恩 菲 尔 德 卡 宾 枪 
+itm_enfield_carbine_csa_pl|邦 联 恩 菲 尔 德 卡 宾 枪 
+itm_enfield_2band_csa|邦 联 恩 菲 尔 德 M1860来 复 枪 
+itm_enfield_2band_csa_pl|邦 联 恩 菲 尔 德 M1860来 复 枪 
+itm_enfield_3band_csa|邦 联 恩 菲 尔 德 M1853来 复 枪 
+itm_enfield_3band_csa_pl|邦 联 恩 菲 尔 德 M1853来 复 枪 
+itm_whitworth|惠 特 沃 斯 来 复 枪 
+itm_whitworth_pl|惠 特 沃 斯 来 复 枪 
+itm_enfield_scoped|恩 菲 尔 德 M1853狙 击 枪 
+itm_enfield_scoped_pl|恩 菲 尔 德 M1853狙 击 枪 
+itm_snider|施 奈 德 -恩 菲 尔 德 步 枪 
+itm_snider_pl|施 奈 德 -恩 菲 尔 德 步 枪 
+itm_springfield_07|春 田 M1816式 步 枪 
+itm_springfield_07_pl|春 田 M1816式 步 枪 
+itm_springfield_42|春 田 M1842式 步 枪 
+itm_springfield_42_pl|春 田 M1842式 步 枪 
+itm_springfield_42carbine|春 田 M1842卡 宾 枪 
+itm_springfield_42carbine_pl|春 田 M1842卡 宾 枪 
+itm_springfield|春 田 M1861式 步 枪 
+itm_springfield_pl|春 田 M1861式 步 枪 
+itm_coltriflealt|点 56口 径 柯 尔 特 M1855转 轮 步 枪 
+itm_coltriflealt_pl|点 56口 径 柯 尔 特 M1855转 轮 步 枪 
+itm_coltrifle|点 44口 径 柯 尔 特 M1855转 轮 步 枪 
+itm_coltrifle_pl|点 44口 径 柯 尔 特 M1855转 轮 步 枪 
+itm_coltcarbinealt|点 56口 径 柯 尔 特 M1855转 轮 卡 宾 枪 
+itm_coltcarbinealt_pl|点 56口 径 柯 尔 特 M1855转 轮 卡 宾 枪 
+itm_coltcarbine|点 44口 径 柯 尔 特 M1855转 轮 卡 宾 枪 
+itm_coltcarbine_pl|点 44口 径 柯 尔 特 M1855转 轮 卡 宾 枪 
+itm_hawken|霍 肯 步 枪 
+itm_hawken_pl|霍 肯 步 枪 
+itm_colt_navy_36|柯 尔 特 M1851海 军 转 轮 手 枪 
+itm_colt_navy_36_pl|柯 尔 特 M1851海 军 转 轮 手 枪 
+itm_colt_navy_36_rusty|生 锈 的 柯 尔 特 M1851海 军 转 轮 手 枪 
+itm_colt_navy_36_rusty_pl|生 锈 的 柯 尔 特 M1851海 军 转 轮 手 枪 
+itm_colt_navy_61|柯 尔 特 M1861海 军 转 轮 手 枪 
+itm_colt_navy_61_pl|柯 尔 特 M1861海 军 转 轮 手 枪 
+itm_colt_navy_61_rusty|生 锈 的 柯 尔 特 M1861海 军 转 轮 手 枪 
+itm_colt_navy_61_rusty_pl|生 锈 的 柯 尔 特 M1861海 军 转 轮 手 枪 
+itm_colt_navy_36_double|双 管 柯 尔 特 海 军 手 枪 
+itm_colt_navy_36_double_pl|双 管 柯 尔 特 海 军 手 枪 
+itm_colt_army_44|柯 尔 特 M1860军 用 手 枪 
+itm_colt_army_44_pl|柯 尔 特 M1860军 用 手 枪 
+itm_colt_army_44_chrome|镀 铬 柯 尔 特 M1860军 用 手 枪 
+itm_colt_army_44_chrome_pl|镀 铬 柯 尔 特 M1860军 用 手 枪 
+itm_colt_army_44_rusty|老 旧 的 柯 尔 特 M1860陆 军 制 式 手 枪 
+itm_colt_army_44_rusty_pl|老 旧 的 柯 尔 特 M1860陆 军 制 式 手 枪 
+itm_colt_walker_44|柯 尔 特 M1847沃 克 左 轮 手 枪 
+itm_colt_walker_44_pl|柯 尔 特 M1847沃 克 左 轮 手 枪 
+itm_remington_a|雷 明 顿 新 式 海 军 手 枪 
+itm_remington_a_pl|雷 明 顿 新 式 海 军 手 枪 
+itm_remington_b|雷 明 顿 新 式 陆 军 手 枪 
+itm_remington_b_pl|雷 明 顿 新 式 陆 军 手 枪 
+itm_remington_c|特 制 雷 明 顿 新 式 手 枪 
+itm_remington_c_pl|特 制 雷 明 顿 新 式 手 枪 
+itm_starr_sa|斯 塔 尔 陆 军 制 式 手 枪 
+itm_starr_sa_pl|斯 塔 尔 陆 军 制 式 手 枪 
+itm_starr_da|斯 塔 尔 陆 军 制 式 手 枪 
+itm_starr_da_pl|斯 塔 尔 陆 军 制 式 手 枪 
+itm_starr_triggerless|改 良 型 斯 塔 尔 陆 军 手 枪 
+itm_starr_triggerless_pl|改 良 型 斯 塔 尔 陆 军 手 枪 
+itm_starr_navy_da|斯 塔 尔 海 军 制 式 手 枪 
+itm_starr_navy_da_pl|斯 塔 尔 海 军 制 式 手 枪 
+itm_starr_navy_triggerless|改 良 型 斯 塔 尔 海 军 手 枪 
+itm_starr_navy_triggerless_pl|改 良 型 斯 塔 尔 海 军 手 枪 
+itm_spiller_burr|斯 派 勒 &巴 尔 左 轮 手 枪 
+itm_spiller_burr_pl|斯 派 勒 &巴 尔 左 轮 手 枪 
+itm_whitney|海 军 制 式 惠 特 尼 左 轮 手 枪 
+itm_whitney_pl|海 军 制 式 惠 特 尼 左 轮 手 枪 
+itm_sharps_pepperbox|夏 普 斯 转 管 手 枪 
+itm_sharps_pepperbox_pl|夏 普 斯 转 管 手 枪 
+itm_sharps_pepperbox_rusty|老 旧 的 夏 普 斯 转 管 手 枪 
+itm_sharps_pepperbox_rusty_pl|老 旧 的 夏 普 斯 转 管 手 枪 
+itm_allen_t_pepperbox|艾 伦 &瑟 伯 转 管 手 枪 
+itm_allen_t_pepperbox_pl|艾 伦 &瑟 伯 转 管 手 枪 
+itm_smithwesson2|史 密 斯 &威 森 2型 手 枪 
+itm_smithwesson2_pl|史 密 斯 &威 森 2型 手 枪 
+itm_smithwesson1|史 密 斯 &威 森 1型 手 枪 
+itm_smithwesson1_pl|史 密 斯 &威 森 1型 手 枪 
+itm_ger_pinfire|基 尔 希 巴 姆 针 发 式 左 轮 手 枪 
+itm_ger_pinfire_pl|基 尔 希 巴 姆 针 发 式 左 轮 手 枪 
+itm_fr_pinfire|勒 福 舍 M1854转 轮 手 枪 
+itm_fr_pinfire_pl|勒 福 舍 M1854转 轮 手 枪 
+itm_beaumont_adams|博 蒙 特 · 亚 当 斯 转 轮 手 枪 
+itm_beaumont_adams_pl|博 蒙 特 · 亚 当 斯 转 轮 手 枪 
+itm_rollingblock|雷 明 顿 M1865滚 轮 式 闭 锁 步 枪 
+itm_rollingblock_pl|雷 明 顿 M1865滚 轮 式 闭 锁 步 枪 
+itm_volcanic_pistol|史 密 斯 威 森 火 山 手 枪 
+itm_volcanic_pistol_pl|史 密 斯 威 森 火 山 手 枪 
+itm_lemat|LeMat.42
+itm_lemat_pl|LeMat.42
+itm_savage|Savage-North Navy 海 军 转 轮 手 枪 
+itm_savage_pl|Savage-North Navy 海 军 转 轮 手 枪 
+itm_m1842|M1842火 帽 击 发 式 手 枪 
+itm_m1842_pl|M1842火 帽 击 发 式 手 枪 
+itm_lefau20|勒 福 舍 20响 转 轮 手 枪 
+itm_lefau20_pl|勒 福 舍 20响 转 轮 手 枪 
+itm_mortimer|莫 蒂 默 转 轮 手 枪 
+itm_mortimer_pl|莫 蒂 默 转 轮 手 枪 
+itm_coltpocket|柯 尔 特 M1849 袖 珍 转 轮 手 枪 
+itm_coltpocket_pl|柯 尔 特 M1849 袖 珍 转 轮 手 枪 
+itm_coltfargo|柯 尔 特 M1849口 袋 型 转 轮 手 枪 
+itm_coltfargo_pl|柯 尔 特 M1849口 袋 型 转 轮 手 枪 
+itm_coltdragoon|柯 尔 特 M1848龙 骑 兵 型 转 轮 手 枪 
+itm_coltdragoon_pl|柯 尔 特 M1848龙 骑 兵 型 转 轮 手 枪 
+itm_coltpolice|柯 尔 特 警 用 口 袋 手 枪 
+itm_coltpolice_pl|柯 尔 特 警 用 口 袋 手 枪 
+itm_moore|摩 尔 转 轮 手 枪 
+itm_moore_pl|摩 尔 转 轮 手 枪 
+itm_bacon_navy|贝 肯 M3型 海 军 转 轮 手 枪 
+itm_bacon_navy_pl|贝 肯 M3型 海 军 转 轮 手 枪 
+itm_bootpistol|训 练 用 手 枪 
+itm_bootpistol_pl|训 练 用 手 枪 
+itm_singleshot|训 练 用 手 枪 
+itm_singleshot_pl|训 练 用 手 枪 
+itm_deringer|费 城 德 林 格 袖 珍 手 枪 
+itm_deringer_pl|费 城 德 林 格 袖 珍 手 枪 
+itm_sawnoffshotgun|锯 短 霰 弹 枪 
+itm_sawnoffshotgun_pl|锯 短 霰 弹 枪 
+itm_baconpocket|贝 肯 袖 珍 手 枪 
+itm_baconpocket_pl|贝 肯 袖 珍 手 枪 
+itm_doublebarrel|双 管 手 枪 
+itm_doublebarrel_pl|双 管 手 枪 
+itm_banjo_rifle|班 卓 琴 来 复 枪 
+itm_banjo_rifle_pl|班 卓 琴 来 复 枪 
+itm_umbrella_rifle|伞 枪 
+itm_umbrella_rifle_pl|伞 枪 
+itm_colt1911|奇 异 的 柯 尔 特 1911
+itm_colt1911_pl|奇 异 的 柯 尔 特 1911
+itm_torch|火 把 
+itm_torch_pl|火 把 
+itm_strange_armor|东 洋 甲 
+itm_strange_armor_pl|东 洋 甲 
+itm_strange_boots|东 洋 胫 
+itm_strange_boots_pl|东 洋 胫 
+itm_strange_helmet|东 洋 盔 
+itm_strange_helmet_pl|东 洋 盔 
+itm_strange_sword|武 士 刀 
+itm_strange_sword_pl|武 士 刀 
+itm_strange_great_sword|武 士 长 刀 
+itm_strange_great_sword_pl|武 士 长 刀 
+itm_strange_short_sword|武 士 胁 差 
+itm_strange_short_sword_pl|武 士 胁 差 
+itm_saloon_table|酒 馆 桌 子 
+itm_saloon_table_pl|酒 馆 桌 子 
+itm_woodchair_tonfa|警 棍 
+itm_woodchair_tonfa_pl|警 棍 
+itm_woodchair_shield|椅 子 （ 盾 牌 ） 
+itm_woodchair_shield_pl|椅 子 （ 盾 牌 ） 
+itm_broom| 扫 把 
+itm_broom_pl| 扫 把 
+itm_stones_of_death|亡 者 之 石 
+itm_stones_of_death_pl|亡 者 之 石 
+itm_mighty_broom|魔 力 扫 帚 
+itm_mighty_broom_pl|魔 力 扫 帚 
+itm_banjo|班 卓 琴 
+itm_banjo_pl|班 卓 琴 
+itm_deer|鹿 
+itm_deer_pl|鹿 
+itm_buffalo|野 牛 
+itm_buffalo_pl|野 牛 
+itm_invisible_armor|隐 形 手 套 
+itm_invisible_armor_pl|隐 形 手 套 
+itm_invisible_helmet|隐 形 头 盔 
+itm_invisible_helmet_pl|隐 形 头 盔 
+itm_invisible_boots|隐 形 靴 子 
+itm_invisible_boots_pl|隐 形 靴 子 
+itm_invisible_gloves|隐 形 手 套 
+itm_invisible_gloves_pl|隐 形 手 套 
+itm_springfield_z|春田 M1861式 步枪 (带刺刀/X键近战)
+itm_springfield_z_pl|春田 M1861式 步枪 (带刺刀/X键近战)
+itm_springfield_61_bayonet|春田 M1861式 刺刀 (刺刀近战模式)
+itm_springfield_61_bayonet_pl|春田 M1861式 刺刀 (刺刀近战模式)
+itm_cartridges_bolts_useless|步 枪 弹 药 
+itm_cartridges_bolts_useless_pl|步 枪 弹 药 
+itm_end|隐 形 手 套 
+itm_end_pl|隐 形 手 套 itm_coachgun_melee|马车霰弹枪 (枪托近战模式)
+itm_coachgun_melee_pl|马车霰弹枪 (枪托近战模式)
+itm_henry_a_melee|亨利连发步枪 (枪托近战模式)
+itm_henry_a_melee_pl|亨利连发步枪 (枪托近战模式)
+itm_winchester_carbine_melee|温彻斯特卡宾枪 (枪托近战模式)
+itm_winchester_carbine_melee_pl|温彻斯特卡宾枪 (枪托近战模式)
+itm_coachgun_melee|马车霰弹枪 (枪托近战模式)

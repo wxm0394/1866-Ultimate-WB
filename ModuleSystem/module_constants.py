@@ -61,4 +61,23 @@ companions_begin = "trp_npc1"
 companions_end = "trp_kingdom_heroes_including_player_begin"
 
 arms_meshes_begin = "mesh_arms_a01"
+
+# Troop Tree slots
+slot_faction_tier_1_troop = 250
+slot_troop_tree_site_x = 160
+slot_troop_tree_site_y = 161
+slot_troop_tree_site_x_end = 162
+slot_troop_tree_site_y_end = 163
+slot_troop_tree_site_site  = 164
+
+# UI constants
+troop_tree_space_x = 150
+troop_tree_space_y = 60
+troop_tree_start_x = 50
+troop_tree_start_y = 550
+
+# Colors
+title_black = 0xFF000000
+title_red   = 0xFF880000
+
 arms_meshes_end_minus_one = "mesh_arms_f21"

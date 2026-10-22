@@ -1,0 +1,1627 @@
+﻿str_no_string|NO STRING!
+str_empty_string|
+str_yes|是 
+str_no|否 
+str_blank_string|
+str_error_string|错 错 错 错 错 错 错 全 是 错 误 的 ！ ！ ！ 
+str_noone|没 事 
+str_s0|{s0}
+str_blank_s1|
+str_reg1|{reg1}
+str_s50_comma_s51|
+str_s50_and_s51|{s50}和 {s51}
+str_s5_s_party|{s5}的 军 队 
+str_given_by_s1_at_s2|由 {s1}于 {s2}给 予 
+str_given_by_s1_in_wilderness|野 外 的 {s1}给 予 
+str_s7_raiders|{s7}掠 夺 者 
+str_bandits_eliminated_by_another|棘 手 的 强 盗 已 经 被 别 的 队 伍 消 灭 了 。 
+str_msg_battle_won|战 斗 胜 利 ！ 按 TAB键 离 开 … … 
+str_tutorial_map1|你 现 在 是 在 地 图 模 式 中 。 在 地 图 上 按 左 键 可 以 旅 行 /进 入 镇 子 /或 与 其 他 队 伍 遭 遇 。 如 果 你 的 队 伍 停 止 不 动 ， 时 间 不 会 流 逝 。 如 果 你 想 在 某 处 等 待 ， 按 住 空 格 键 一 直 不 动 （ 再 按 住 Ctrl键 可 以 使 时 间 加 速 流 逝 ） 。 
+str_change_color_1|改 变 颜 色 1
+str_change_color_2|改 变 颜 色 2
+str_change_background|改 变 背 景 
+str_change_flag_type|改 变 旗 帜 样 式 
+str_change_map_flag_type|改 变 大 地 图 模 式 下 旗 帜 样 式 
+str_randomize|随 机 
+str_sample_banner|旗 帜 样 例 
+str_sample_map_banner|大 地 图 模 式 下 旗 帜 样 例 
+str_number_of_charges|改 变 的 数 量 ： 
+str_change_charge_1|改 变 旗 帜 上 的 纹 章 1
+str_change_charge_1_color|改 变 旗 帜 上 的 纹 章 1的 颜 色 
+str_change_charge_2|改 变 旗 帜 上 的 纹 章 2
+str_change_charge_2_color|改 变 旗 帜 上 的 纹 章 2的 颜 色 
+str_change_charge_3|改 变 旗 帜 上 的 纹 章 3
+str_change_charge_3_color|改 变 旗 帜 上 的 纹 章 3的 颜 色 
+str_change_charge_4|改 变 旗 帜 上 的 纹 章 4
+str_change_charge_4_color|改 变 旗 帜 上 的 纹 章 4的 颜 色 
+str_change_charge_position|改 变 旗 帜 上 的 纹 章 位 置 
+str_choose_position|选 择 一 个 位 置 ： 
+str_choose_charge|选 择 一 个 纹 章 ： 
+str_choose_background|选 择 一 种 背 景 色 ： 
+str_choose_flag_type|选 择 一 种 样 式 ： 
+str_choose_map_flag_type|选 择 一 种 大 地 图 模 式 下 的 样 式 ： 
+str_choose_color|选 择 一 种 颜 色 ： 
+str_accept|确 认 
+str_charge_no_1|填 充 #1:
+str_charge_no_2|填 充 #2:
+str_charge_no_3|填 充 #3:
+str_charge_no_4|填 充 #4:
+str_change|更 改 
+str_plus|+
+str_minus|-
+str_color_no_1|颜 色 #1:
+str_color_no_2|颜 色 #2:
+str_charge|冲 锋 
+str_color|颜 色 
+str_flip_horizontal|水 平 翻 转 
+str_flip_vertical|垂 直 翻 转 
+str_hold_fire|停 止 射 击 
+str_blunt_hold_fire|钝 器 /停 止 射 击 
+str_tutorial_ammo_refilled|补 充 弹 药 
+str_tutorial_failed|这 次 你 输 了 ， 不 过 别 担 心 。 仔 细 按 照 说 明 做 ， 下 次 你 会 做 得 更 好 。 按 Tab键 返 回 到 可 以 重 试 本 教 程 的 菜 单 。 
+str_tutorial_1_msg_1|在 这 个 教 程 里 ， 你 将 学 习 基 本 的 动 作 和 攻 击 。 在 骑 马 与 砍 杀 里 面 ， 你 能 使 用 鼠 标 来 环 视 场 景 ， 用 键 盘 上 的 “ WASD” 键 来 移 动 人 物 。 你 在 教 程 中 的 第 一 个 任 务 就 是 把 房 间 里 的 一 面 黄 旗 拿 开 。 在 任 何 时 候 ， 你 只 要 按 下 “ Tab” 键 ， 就 能 来 离 开 这 一 教 程 （ 或 离 开 到 另 一 场 景 ） 。 现 在 就 去 拿 黄 旗 吧 。 
+str_tutorial_1_msg_2|干 得 好 。 现 在 ， 我 们 继 续 接 受 武 器 使 用 的 训 练 。 在 这 一 个 教 程 中 ， 你 将 装 备 一 把 剑 ， 一 把 弓 以 及 一 些 弓 箭 ， 和 一 面 盾 。 如 果 要 拔 出 武 器 和 盾 牌 ， 你 必 须 使 用 鼠 标 中 间 的 滚 轮 。 往 前 滚 ， 将 抽 出 你 的 下 一 件 武 器 ； 往 后 滚 ， 将 抽 出 你 的 盾 牌 ， 或 在 你 已 经 拔 出 来 的 时 候 收 起 你 的 盾 牌 。 现 在 就 尝 试 使 用 鼠 标 滚 轮 来 切 换 你 的 武 器 吧 。 当 你 准 备 好 了 ， 就 到 黄 旗 去 继 续 下 一 个 任 务 。 
+str_tutorial_1_msg_3|很 好 。 让 我 们 继 续 学 习 如 何 攻 击 。 你 将 使 用 你 鼠 标 上 的 左 键 进 行 攻 击 。 按 下 并 压 下 鼠 标 左 键 ， 你 将 出 现 攻 击 的 准 备 动 作 ； 松 开 左 键 ， 你 将 进 行 攻 击 。 假 如 你 压 下 鼠 标 左 键 一 段 时 间 ， 你 的 攻 击 力 将 会 更 强 。 现 在 拔 出 你 的 剑 ， 攻 击 并 摧 毁 房 间 里 的 木 偶 。 
+str_tutorial_1_msg_4|太 好 了 ！ 你 摧 毁 了 所 有 木 偶 。 你 现 在 可 以 走 到 下 一 个 房 间 了 。 
+str_tutorial_1_msg_5|正 如 你 所 见 ， 在 房 间 的 深 处 这 里 有 一 个 箭 靶 。 你 的 下 一 个 任 务 就 是 在 靶 上 留 下 三 支 箭 。 你 必 须 按 下 并 压 住 鼠 标 左 键 来 引 箭 上 弦 ， 松 开 鼠 标 左 键 来 进 行 射 击 。 注 意 ， 射 击 准 心 代 表 着 你 的 准 确 度 。 为 了 更 精 准 地 击 中 目 标 ， 你 必 须 在 射 击 准 心 最 小 的 时 候 射 出 你 的 箭 。 现 在 就 去 尝 试 射 击 吧 。 
+str_tutorial_1_msg_6|你 已 经 学 完 了 基 础 攻 击 技 巧 。 要 记 住 ： 多 练 多 得 。 在 第 二 个 教 程 里 ， 你 将 学 到 进 阶 的 格 斗 技 巧 和 面 对 装 备 武 装 的 对 手 。 现 在 ， 你 可 以 按 下 “ Tab” 键 回 到 教 程 菜 单 。 
+str_tutorial_2_msg_1|在 这 个 教 程 里 面 ， 你 将 学 习 到 如 何 使 用 盾 来 保 护 你 自 己 ， 以 及 攻 击 装 备 武 装 的 对 手 。 这 一 次 ， 你 仅 仅 装 备 了 一 面 盾 。 你 的 任 务 不 是 攻 击 ， 而 是 成 功 地 保 护 自 己 。 一 名 全 副 武 装 的 对 手 在 下 一 个 房 间 里 等 着 你 。 他 会 尝 试 攻 击 并 击 倒 你 ， 而 你 则 必 须 按 紧 鼠 标 右 键 来 使 用 盾 牌 保 护 你 自 己 。 现 在 就 去 下 一 个 房 间 去 见 见 你 的 对 手 。 记 得 ， 你 可 以 在 任 何 时 候 按 下 “ Tab” 键 来 退 出 这 一 教 程 （ 或 离 开 到 另 一 场 景 ） 。 
+str_tutorial_2_msg_2|按 下 并 压 紧 鼠 标 右 键 来 使 用 盾 牌 保 护 你 自 己 。 尝 试 防 御 30秒 。 你 还 必 须 坚 持 {reg3}秒 。 
+str_tutorial_2_msg_3|干 得 好 。 你 成 功 地 在 对 手 的 攻 击 下 保 护 了 你 自 己 。 你 的 下 一 任 务 将 是 以 盾 挡 箭 。 当 你 准 备 好 面 对 弓 箭 手 的 时 候 ， 走 到 下 一 个 房 间 吧 。 
+str_tutorial_2_msg_4|尝 试 防 御 30秒 。 你 还 必 须 坚 持 {reg3}秒 。 
+str_tutorial_2_msg_5|很 好 。 你 能 在 弓 箭 的 攻 击 中 保 护 你 自 己 了 。 在 下 一 个 房 间 里 将 有 一 个 小 奖 励 等 着 你 去 拿 呢 。 
+str_tutorial_2_msg_6|键 盘 上 的 “ F” 键 是 用 来 与 目 标 物 体 以 及 人 物 进 行 互 动 的 。 要 捡 起 木 桌 上 的 剑 ， 对 准 它 ， 然 后 在 你 看 到 “ 装 备 ” 显 示 的 时 候 按 下 “ F” 键 。 
+str_tutorial_2_msg_7|行 。 现 在 就 是 你 偿 还 的 时 候 了 。 通 过 那 道 门 去 干 掉 那 个 弓 箭 手 吧 。 
+str_tutorial_2_msg_8|十 分 好 ， 在 完 成 这 个 教 程 之 前 的 最 后 一 个 任 务 ， 就 是 面 对 一 名 剑 客 。 现 在 就 通 过 那 道 门 来 展 示 你 的 武 姿 。 
+str_tutorial_2_msg_9|干 得 好 ！ 在 这 个 教 程 中 ， 你 已 学 习 到 如 何 使 用 盾 来 保 护 你 自 己 ， 以 及 攻 击 装 备 武 装 的 对 手 。 要 记 住 ： 多 练 多 得 。 在 下 一 个 教 程 中 ， 你 将 会 学 到 定 向 防 御 ， 这 也 是 骑 马 与 砍 杀 里 面 一 个 重 要 的 格 斗 因 素 。 现 在 ， 你 可 以 按 下 “ Tab” 键 回 到 教 程 菜 单 。 
+str_tutorial_3_msg_1|欢 迎 来 到 第 三 个 教 程 。 这 一 教 程 是 关 于 如 何 使 用 你 的 武 器 来 进 行 防 御 。 用 你 的 武 器 来 进 行 防 御 是 一 个 比 用 盾 防 御 更 难 的 技 巧 。 当 你 用 武 器 来 阻 挡 攻 击 ， 你 将 只 能 够 阻 挡 你 准 备 好 保 护 的 那 一 方 向 的 攻 击 。 这 就 是 说 ， 例 如 ， 你 要 阻 挡 上 方 的 攻 击 ， 你 将 阻 挡 对 手 对 你 进 行 的 当 头 砍 击 ， 却 不 能 阻 碍 他 在 你 左 、 右 方 向 的 挥 舞 — — 他 会 从 这 两 个 方 向 击 中 你 。 因 此 ， 为 了 在 没 有 盾 的 保 护 中 幸 存 下 来 ， 你 必 须 学 习 定 向 防 御 。 现 在 就 去 捡 起 那 根 铁 头 木 棒 来 练 习 定 向 防 御 。 
+str_tutorial_3_msg_2|在 默 认 中 ， 你 的 防 御 方 向 由 你 最 近 的 对 手 的 攻 击 方 向 所 决 定 的 。 这 就 是 说 ， 如 果 你 的 对 手 正 从 你 的 右 边 攻 击 ， 这 时 候 ， 你 按 下 并 压 紧 鼠 标 右 键 ， 就 能 够 挡 住 来 自 右 边 的 攻 击 。 因 此 ， 你 必 须 密 切 注 意 着 你 的 对 手 ， 然 后 在 他 的 攻 击 动 作 开 始 之 后 ， 进 行 定 向 防 御 。 只 有 在 这 个 方 法 中 ， 你 才 能 防 御 到 他 当 时 的 攻 击 。 假 如 你 在 他 会 动 之 前 就 开 始 防 御 动 作 了 ， 他 将 会 越 过 你 的 防 御 方 向 ， 从 其 他 方 向 进 行 攻 击 并 得 分 。 现 在 就 去 下 一 个 房 间 ， 然 后 尝 试 从 全 副 武 装 的 对 手 中 保 护 自 己 。 你 的 任 务 是 ， 在 30秒 内 成 功 地 保 护 自 己 。 你 的 铁 头 木 棒 的 攻 击 在 这 一 教 程 中 临 时 取 消 了 ， 因 此 ， 不 要 进 行 多 余 的 攻 击 动 作 ， 记 紧 防 守 就 好 。 当 你 准 备 好 就 到 下 一 个 房 间 吧 。 
+str_tutorial_3_msg_3|当 对 手 进 攻 时 ， 按 住 鼠 标 右 键 用 你 的 棍 子 进 行 防 守 ， 试 着 防 守 30秒 ， 还 剩 余 {reg3}秒 
+str_tutorial_3_msg_4|干 得 好 ！ 你 成 功 的 抵 御 了 一 个 全 副 武 装 的 对 手 。 你 的 下 一 个 对 手 将 更 难 对 付 。 你 准 备 好 之 后 就 进 入 下 一 个 房 间 应 战 吧 。 
+str_tutorial_3_msg_5|当 对 手 进 攻 时 ， 按 住 鼠 标 右 键 用 你 的 棍 子 进 行 防 守 ， 试 着 防 守 30秒 ， 还 剩 余 {reg3}秒 
+str_tutorial_3_msg_6|太 棒 了 ！ 你 成 功 的 战 胜 了 更 强 的 对 手 。 你 的 下 一 个 目 标 是 学 会 攻 守 并 用 。 靠 近 门 ， 当 你 看 到 “ 前 进 ” 的 提 示 时 ， 按 下 “ F” 键 进 入 。 
+str_tutorial_3_2_msg_1|干 得 好 ！ 你 现 在 学 会 了 如 何 用 你 的 棍 子 攻 击 对 手 。 你 的 第 一 个 对 手 正 在 下 一 个 房 间 等 你 。 用 你 刚 才 所 学 到 的 战 斗 技 巧 击 败 他 吧 。 
+str_tutorial_3_2_msg_2|向 你 的 对 手 展 示 一 下 你 的 棍 术 吧 。 
+str_tutorial_3_2_msg_3|太 棒 了 ！ 现 在 还 剩 下 另 一 个 对 手 。 他 就 在 下 一 个 房 间 。 进 去 打 败 他 吧 。 
+str_tutorial_3_2_msg_4|向 你 的 对 手 展 示 一 下 你 的 棍 术 吧 。 
+str_tutorial_3_2_msg_5|干 得 好 ！ 你 已 经 在 这 里 学 到 了 如 何 不 用 盾 牌 击 败 全 副 武 装 的 对 手 。 通 过 不 断 的 练 习 ， 你 的 技 巧 会 日 益 精 湛 。 下 面 你 将 要 学 习 如 何 在 马 背 上 战 斗 。 按 下 Tab键 回 到 教 学 菜 单 。 
+str_tutorial_4_msg_1|欢 迎 来 到 教 学 第 四 部 分 。 在 这 里 你 将 要 学 习 如 何 骑 马 ， 以 及 各 种 马 背 上 的 战 斗 技 巧 。 让 我 们 先 从 如 何 上 马 开 始 吧 。 靠 近 马 匹 ， 当 出 现 “ 骑 马 ” 的 提 示 时 ， 按 下 “ F” 键 。 
+str_tutorial_4_msg_2|干 得 好 ！ 骑 马 时 ， 用 WASD键 控 制 马 的 移 动 。 现 在 试 试 跟 随 跑 道 上 的 黄 色 旗 帜 骑 行 ， 当 你 到 达 一 个 旗 帜 后 ， 新 的 旗 帜 会 在 前 方 出 现 。 
+str_tutorial_4_msg_3|很 好 ！ 现 在 让 我 们 来 学 习 如 何 在 马 背 上 攻 击 。 请 移 动 到 黄 色 旗 帜 处 。 
+str_tutorial_4_msg_4|拔 出 你 的 剑 （ 使 用 鼠 标 滚 轮 ） ， 并 打 倒 四 个 目 标 。 你 可 以 试 着 挑 战 更 高 难 度 ， 在 急 驰 中 击 中 它 们 。 要 做 到 这 一 点 ， 你 必 须 学 会 在 恰 当 的 时 机 按 下 鼠 标 左 键 ， 并 在 恰 当 的 时 候 松 开 它 。 
+str_tutorial_4_msg_5|太 棒 了 ！ 下 面 ， 让 我 们 试 试 在 马 背 上 射 击 。 请 移 动 到 黄 色 旗 帜 处 。 
+str_tutorial_4_msg_6|瞄 准 跑 道 另 一 端 的 箭 靶 ， 用 你 手 中 的 弩 射 中 三 次 。 你 也 可 以 试 着 在 跑 动 中 射 击 ， 以 挑 战 更 高 难 度 。 
+str_tutorial_4_msg_7|干 得 好 ！ 你 已 经 完 成 了 第 四 部 分 的 教 学 。 当 你 准 备 离 开 时 ， 请 按 Tab键 。 
+str_tutorial_5_msg_1|跟 随 指 示 前 往 目 标 旗 帜 
+str_tutorial_5_msg_2|移 动 到 旗 帜 ， 让 你 的 手 下 留 在 原 地 
+str_tutorial_5_msg_3|移 动 到 旗 帜 ， 你 会 得 到 持 弓 手 下 
+str_tutorial_5_msg_4|移 动 弓 箭 手 到 第 一 面 旗 帜 ， 移 动 步 兵 到 第 二 面 
+str_tutorial_5_msg_5|敌 人 冲 过 来 了 。 杀 啊 ！ 
+str_tutorial_5_msg_6|战 斗 结 束 。 
+str_trainer_help_1|这 里 是 训 练 场 ， 你 可 以 在 这 里 学 习 游 戏 的 基 本 技 巧 ， 用 A, S, D, W键 移 动 ， 用 鼠 标 观 察 周 围 。 
+str_trainer_help_2|训 练 场 教 练 想 对 你 说 说 训 练 的 事 。 靠 近 他 ， 当 你 看 到 “ 交 谈 ” 出 现 时 ， 按 F键 开 始 交 谈 。 如 果 你 希 望 离 开 这 里 ， 或 者 其 他 任 何 地 方 ， 或 者 从 战 斗 中 撤 退 ， 请 按 TAB键 。 
+str_custom_battle_1|当 您 与 值 得 信 赖 的 副 手 们 一 起 沿 着 林 间 小 路 旅 行 时 ， 发 现 了 一 群 劫 匪 正 在 袭 击 驿 马 车 夫 。 你 大 声 下 达 命 令 ， 策 马 向 前 ， 带 领 你 忠 诚 的 部 下 加 入 了 激 烈 的 战 斗 。 
+str_custom_battle_2|长 期 以 来 ， 你 一 直 在 密 谋 袭 击 著 名 的 黄 金 列 车 。 原 本 分 配 给 火 车 的 骑 兵 团 正 忙 于 应 对 其 他 地 方 的 印 第 安 人 突 袭 ， 因 此 火 车 上 只 有 一 名 轻 装 警 卫 。 你 抓 住 了 这 个 机 会 并 袭 击 了 火 车 。 
+str_custom_battle_3|科 曼 切 人 来 了 ！ 快 撤 到 马 车 圈 内 ， 堵 住 入 口 ， 拿 好 你 们 的 枪 ！ 
+str_custom_battle_4|你 独 自 一 人 在 充 满 敌 意 的 小 镇 上 。 你 的 副 手 身 受 重 伤 ， 难 以 动 弹 。 现 在 救 他 的 唯 一 机 会 是 熬 过 枪 战 ， 等 待 最 终 救 援 的 到 来 。 
+str_custom_battle_5|驾 着 四 轮 马 车 的 白 皮 肤 家 伙 们 不 断 侵 占 我 们 深 爱 的 土 地 ， 他 们 贪 得 无 厌 地 抢 占 我 们 的 牧 场 ， 毫 无 节 制 地 捕 杀 我 们 的 猎 物 ， 无 休 无 止 地 砍 伐 我 们 的 森 林 ！ 这 一 切 都 不 可 饶 恕 ！ 我 们 一 定 要 给 他 们 一 个 难 忘 的 教 训 ！ 我 们 才 是 这 片 土 地 的 主 人 ！ 
+str_custom_battle_6|联 盟 军 来 了 ！ 快 躲 到 掩 体 后 面 ， 准 备 好 你 的 武 器 ！ 
+str_custom_battle_7|一 个 声 音 把 你 从 浅 睡 眠 中 唤 醒 。 “ 我 的 德 克 萨 斯 同 胞 们 ！ 十 二 天 之 后 ， 墨 西 哥 人 将 结 束 包 围 ， 转 而 全 面 进 攻 。 拿 起 你 的 武 器 ， 为 你 的 生 命 而 战 ！ 别 让 他 们 翻 进 来 ！ ” 
+str_custom_battle_8|我 想 这 是 我 生 命 的 终 点 了 。 约 翰 · 汤 斯 顿 雇 的 暴 徒 正 朝 这 边 来 。 他 们 知 道 我 没 有 他 们 的 钱 。 他 们 将 不 得 不 接 受 用 子 弹 来 结 款 了 。 
+str_custom_battle_9|当 他 们 决 定 把 这 个 小 镇 建 在 印 第 安 人 的 墓 地 上 时 ， 我 有 一 种 不 好 的 预 感 
+str_custom_battle_11|你 成 功 地 挣 脱 了 枷 锁 ！ 从 铁 链 里 逃 出 来 ！ 
+str_finished|（ 完 成 ） 
+str_delivered_damage|造 成 了 {reg60}点 伤 害 。 
+str_archery_target_hit|距 离 :{reg61}码 ， 得 分 :{reg60}
+str_use_baggage_for_inventory|在 战 斗 中 找 到 你 的 辎 重 来 打 开 你 的 物 品 栏 （ 它 在 你 的 起 始 位 置 ） 。 
+str_cant_use_inventory_now|现 在 不 能 打 开 物 品 栏 。 
+str_cant_use_inventory_arena|不 能 在 这 里 打 开 物 品 栏 。 
+str_cant_use_inventory_disguised|不 能 在 潜 入 时 打 开 物 品 栏 。 
+str_cant_use_inventory_town_hostile|不 能 在 敌 对 城 镇 打 开 物 品 栏 。 
+str_cant_use_inventory_tutorial|不 能 在 训 练 营 中 打 开 物 品 栏 。 
+str_1_denar|1美 分 
+str_reg1_denars|{reg1}美 分 
+str_january_reg1_reg2|{reg2}年 1月 {reg1}日 
+str_february_reg1_reg2|{reg2}年 2月 {reg1}日 
+str_march_reg1_reg2|{reg2}年 3月 {reg1}日 
+str_april_reg1_reg2|{reg2}年 4月 {reg1}日 
+str_may_reg1_reg2|{reg2}年 5月 {reg1}日 
+str_june_reg1_reg2|{reg2}年 6月 {reg1}日 
+str_july_reg1_reg2|{reg2}年 7月 {reg1}日 
+str_august_reg1_reg2|{reg2}年 8月 {reg1}日 
+str_september_reg1_reg2|{reg2}年 9月 {reg1}日 
+str_october_reg1_reg2|{reg2}年 10月 {reg1}日 
+str_november_reg1_reg2|{reg2}年 11月 {reg1}日 
+str_december_reg1_reg2|{reg2}年 12月 {reg1}日 
+str_town_nighttime|已 经 是 深 夜 了 ， 老 实 的 人 已 经 离 开 了 街 道 。 
+str_door_locked|门 锁 上 了 。 
+str_castle_is_abondened|营 垒 里 似 乎 没 人 。 
+str_town_is_abondened|城 镇 目 前 没 有 驻 防 。 
+str_place_is_occupied_by_player|这 里 由 你 的 队 伍 掌 控 着 。 
+str_place_is_occupied_by_enemy|这 里 被 敌 军 掌 控 着 。 
+str_place_is_occupied_by_friendly|这 里 被 友 军 掌 控 着 。 
+str_do_you_want_to_retreat|你 确 定 要 撤 退 么 ？ 
+str_give_up_fight|放 弃 战 斗 ？ 
+str_do_you_wish_to_leave_tutorial|你 想 要 离 开 教 程 吗 ？ 
+str_do_you_wish_to_surrender|你 想 投 降 吗 ？ 
+str_can_not_retreat|不 能 撤 退 ， 附 近 有 敌 人 ！ 
+str_s1_joined_battle_enemy|敌 方 {s1}加 入 战 斗 。 
+str_s1_joined_battle_friend|{s1}加 入 我 方 战 斗 
+str_entrance_to_town_forbidden|据 点 的 守 卫 正 在 搜 索 入 侵 者 ， 看 起 来 你 无 法 轻 易 的 从 大 门 溜 进 去 。 
+str_sneaking_to_town_impossible|城 镇 的 守 卫 被 惊 动 了 ， 看 起 来 你 没 法 轻 易 的 从 大 门 溜 进 去 
+str_battle_won|你 赢 得 了 战 斗 ！ 
+str_battle_lost|你 输 掉 了 战 斗 ！ 
+str_attack_walls_success|浴 血 奋 战 之 后 ， 你 勇 敢 的 战 士 们 拿 下 了 城 头 
+str_attack_walls_failure|你 的 战 士 们 在 一 波 波 如 蝗 虫 般 的 敌 人 面 前 逐 一 倒 下 ， 他 们 是 奋 战 至 死 的 ， 无 人 生 还 。 
+str_attack_walls_continue|浴 血 的 战 斗 展 现 了 双 方 的 英 勇 。 尽 管 你 的 战 士 已 经 尽 力 ， 但 城 堡 上 还 是 飘 着 敌 人 的 旗 子 
+str_order_attack_success|你 的 士 兵 奋 勇 击 退 了 敌 人 
+str_order_attack_failure|你 眼 睁 睁 的 看 着 敌 人 砍 翻 了 你 最 后 一 个 战 士 
+str_order_attack_continue|尽 管 经 历 了 几 场 小 规 模 战 斗 ， 你 的 队 伍 还 没 赢 得 决 定 性 胜 利 
+str_join_order_attack_success|你 的 士 兵 和 你 的 盟 军 合 力 打 败 了 敌 人 
+str_join_order_attack_failure|你 眼 睁 睁 的 看 着 敌 人 砍 翻 了 你 最 后 一 个 战 士 
+str_join_order_attack_continue|你 的 士 兵 和 盟 友 一 起 与 敌 厮 杀 ， 却 无 法 将 他 们 杀 光 
+str_siege_defender_order_attack_success|守 军 凭 借 勇 气 和 智 慧 守 住 城 墙 ， 打 退 了 敌 人 的 进 攻 ， 并 巧 妙 地 将 他 们 的 这 次 失 败 演 变 成 全 面 溃 败 。 
+str_siege_defender_order_attack_failure|袭 击 很 快 演 变 成 一 场 大 屠 杀 。 英 勇 的 抵 抗 已 成 顽 抗 ； 敌 众 我 寡 的 守 军 无 法 守 住 城 墙 ， 每 一 个 防 守 者 都 倒 在 了 血 泊 里 ， 城 池 已 然 归 于 敌 人 的 长 剑 之 下 
+str_siege_defender_order_attack_continue|在 城 墙 上 反 复 进 行 的 血 腥 尝 试 未 能 取 得 任 何 进 展 ， 但 仍 然 有 太 多 的 敌 人 ， 守 军 无 法 宣 称 真 正 的 胜 利 。 围 攻 仍 在 继 续 
+str_hero_taken_prisoner|{s3}的 {s1}被 {s2}俘 虏 了 
+str_hero_freed|{s3}的 {s1}被 从 {s2}的 监 禁 中 解 救 了 
+str_center_captured|{s2}从 {s3}那 里 夺 取 了 {s1}
+str_troop_relation_increased|你 与 {s1}的 关 系 从 {reg1}提 升 到 {reg2}
+str_troop_relation_detoriated|你 与 {s1}的 关 系 从 {reg1}恶 化 为 {reg2}
+str_faction_relation_increased|你 与 {s1}的 关 系 从 {reg1}提 升 到 {reg2}
+str_faction_relation_detoriated|你 与 {s1}的 关 系 从 {reg1}恶 化 为 {reg2}
+str_party_gained_morale|你 的 队 伍 获 得 {reg1}点 士 气 
+str_party_lost_morale|你 的 队 伍 失 去 {reg1}点 士 气 
+str_qst_follow_spy_noticed_you|间 谍 看 到 你 了 ！ 他 正 在 逃 跑 ！ 
+str_father|父 亲 
+str_husband|丈 夫 
+str_wife|妻 子 
+str_daughter|女 儿 
+str_mother|母 亲 
+str_son|儿 子 
+str_brother|兄 弟 
+str_sister|姐 妹 
+str_he|他 
+str_she|她 
+str_s3s_s2|{s3}的 {s2}
+str_s5_is_s51|{s5}是 {s51}
+str_s5_is_the_ruler_of_s51|{s5}是 {s51}的 统 治 者 
+str_s5_is_a_nobleman_of_s6|{s5}是 {s6}的 贵 族 
+str_relation_mnus_100|势 同 水 火 的 
+str_relation_mnus_90|势 同 水 火 的 
+str_relation_mnus_80|势 同 水 火 的 
+str_relation_mnus_70|充 满 敌 意 的 
+str_relation_mnus_60|充 满 敌 意 的 
+str_relation_mnus_50|恶 毒 的 盯 着 你 的 
+str_relation_mnus_40|非 常 讨 厌 你 的 
+str_relation_mnus_30|开 始 厌 恶 你 的 
+str_relation_mnus_20|警 惕 地 看 着 你 的 
+str_relation_mnus_10|意 味 深 长 地 看 着 你 的 
+str_relation_plus_0|面 无 表 情 的 看 着 你 的 
+str_relation_plus_10|开 始 接 受 你 的 
+str_relation_plus_20|友 善 地 看 着 你 的 
+str_relation_plus_30|亲 切 地 看 着 你 的 
+str_relation_plus_40|热 切 地 望 着 你 的 
+str_relation_plus_50|对 你 交 口 称 赞 的 
+str_relation_plus_60|非 常 支 持 你 
+str_relation_plus_70|非 常 尊 敬 你 
+str_relation_plus_80|为 你 欢 呼 
+str_relation_plus_90|对 你 忠 心 耿 耿 
+str_relation_mnus_100_ns|{s60}与 你 势 同 水 火 
+str_relation_mnus_90_ns|{s60}与 你 势 同 水 火 
+str_relation_mnus_80_ns|{s60}与 你 势 同 水 火 
+str_relation_mnus_70_ns|{s60}对 你 充 满 敌 意 
+str_relation_mnus_60_ns|{s60}对 你 充 满 敌 意 
+str_relation_mnus_50_ns|{s60}狠 狠 地 盯 着 你 
+str_relation_mnus_40_ns|{s60}非 常 讨 厌 你 
+str_relation_mnus_30_ns|{s60}开 始 厌 恶 你 
+str_relation_mnus_20_ns|{s60}警 惕 地 看 着 你 
+str_relation_mnus_10_ns|{s60}意 味 深 长 地 看 着 你 
+str_relation_plus_0_ns|{s60}面 无 表 情 的 看 着 你 
+str_relation_plus_10_ns|{s60}开 始 接 受 你 
+str_relation_plus_20_ns|{s60}友 善 地 看 着 你 
+str_relation_plus_30_ns|{s60}亲 切 地 看 着 你 
+str_relation_plus_40_ns|{s60}热 切 地 望 着 你 
+str_relation_plus_50_ns|{s60}友 好 地 望 着 你 
+str_relation_plus_60_ns|{s60}非 常 支 持 你 
+str_relation_plus_70_ns|{s60}非 常 尊 敬 你 
+str_relation_plus_80_ns|{s60}为 你 欢 呼 
+str_relation_plus_90_ns|{s60}对 你 忠 心 耿 耿 
+str_relation_reg1|关 系 ： {reg1}
+str_center_relation_mnus_100|当 地 居 民 与 你 势 同 水 火 
+str_center_relation_mnus_90|当 地 居 民 对 你 恨 之 入 骨 
+str_center_relation_mnus_80|当 地 居 民 十 分 憎 恨 你 
+str_center_relation_mnus_70|当 地 居 民 厌 恶 你 
+str_center_relation_mnus_60|当 地 居 民 憎 恨 你 
+str_center_relation_mnus_50|当 地 居 民 开 始 厌 恶 你 
+str_center_relation_mnus_40|当 地 居 民 非 常 讨 厌 你 
+str_center_relation_mnus_30|当 地 居 民 对 你 充 满 敌 意 
+str_center_relation_mnus_20|当 地 居 民 警 惕 地 看 着 你 
+str_center_relation_mnus_10|当 地 居 民 意 味 深 长 地 看 着 你 
+str_center_relation_plus_0|当 地 居 民 面 无 表 情 的 看 着 你 
+str_center_relation_plus_10|当 地 居 民 开 始 接 受 你 
+str_center_relation_plus_20|当 地 居 民 友 善 地 看 着 你 
+str_center_relation_plus_30|当 地 居 民 亲 切 地 看 着 你 
+str_center_relation_plus_40|当 地 居 民 热 切 地 望 着 你 
+str_center_relation_plus_50|当 地 居 民 对 你 交 口 称 赞 
+str_center_relation_plus_60|当 地 居 民 非 常 支 持 你 
+str_center_relation_plus_70|当 地 居 民 非 常 尊 敬 你 
+str_center_relation_plus_80|当 地 居 民 为 你 欢 呼 
+str_center_relation_plus_90|人 民 唯 你 马 首 是 瞻 
+str_town_prosperity_0|{s60}镇 的 贫 穷 到 了 不 可 忍 受 的 地 步 。 
+str_town_prosperity_10|{s60}镇 破 败 不 堪 ， 几 乎 空 无 一 人 。 
+str_town_prosperity_20|{s60}显 得 破 败 而 荒 凉 。 
+str_town_prosperity_30|{s60}镇 看 起 来 很 贫 穷 且 被 忽 视 。 
+str_town_prosperity_40|{s60}镇 看 起 来 有 点 贫 穷 且 在 奋 斗 中 。 
+str_town_prosperity_50|{s60}镇 似 乎 很 不 起 眼 。 
+str_town_prosperity_60|{s60}似 乎 正 在 蓬 勃 发 展 。 
+str_town_prosperity_70|{s60}镇 似 乎 非 常 有 活 力 。 
+str_town_prosperity_80|{s60}镇 看 起 来 很 富 有 而 且 很 气 派 。 
+str_town_prosperity_90|{s60}镇 富 丽 堂 皇 ， 商 人 、 市 民 等 络 绎 不 绝 ， 且 其 中 多 为 富 有 者 。 
+str_town_prosperity_100|{s60}镇 看 起 来 极 其 富 有 而 且 富 丽 堂 皇 。 
+str_village_prosperity_0|{s60}的 贫 穷 到 了 不 可 忍 受 的 地 步 。 
+str_village_prosperity_10|{s60}看 起 来 相 当 贫 穷 且 凄 凉 。 
+str_village_prosperity_20|{s60}看 起 来 非 常 贫 穷 且 荒 芜 。 
+str_village_prosperity_30|{s60}看 起 来 很 贫 穷 且 被 忽 视 。 
+str_village_prosperity_40|{s60}看 起 来 有 点 贫 穷 且 在 奋 斗 中 。 
+str_village_prosperity_50|{s60}似 乎 很 不 起 眼 。 
+str_village_prosperity_60|{s60}似 乎 很 繁 荣 。 
+str_village_prosperity_70|{s60}似 乎 非 常 有 活 力 。 
+str_village_prosperity_80|{s60}看 起 来 很 富 有 而 且 很 气 派 。 
+str_village_prosperity_90|{s60}看 起 来 非 常 富 有 而 且 物 质 丰 富 。 
+str_village_prosperity_100|{s60}看 起 来 极 其 富 有 而 且 物 质 丰 富 。 
+str_war_report_minus_4|我 们 几 乎 要 输 掉 这 场 战 争 了 
+str_war_report_minus_3|形 势 看 起 来 很 严 峻 
+str_war_report_minus_2|战 事 进 展 得 不 太 顺 利 
+str_war_report_minus_1|团 结 起 来 我 们 很 还 是 有 可 能 胜 利 的 
+str_war_report_0|我 们 与 敌 人 不 相 上 下 
+str_war_report_plus_1|我 们 获 胜 的 概 率 稍 高 一 点 
+str_war_report_plus_2|战 事 进 展 得 相 当 顺 利 
+str_war_report_plus_3|打 败 他 们 不 费 吹 灰 之 力 
+str_war_report_plus_4|我 们 马 上 就 要 赢 得 战 争 了 
+str_persuasion_summary_very_bad|你 尽 最 大 努 力 去 说 服 {s50}， 但 是 你 没 有 一 个 论 证 是 正 确 的 。 每 次 开 始 你 都 想 使 表 达 的 东 西 变 得 有 意 义 ， 但 你 说 的 东 西 似 乎 都 是 彻 底 错 误 的 ， 以 至 于 使 你 自 己 的 思 路 都 断 了 。 当 你 结 束 交 涉 的 时 候 ， 你 都 没 能 把 你 认 同 的 某 一 个 观 点 表 达 清 楚 ， 而 且 你 意 识 到 你 所 做 的 一 切 是 在 把 自 己 推 进 一 个 越 挖 越 深 的 大 坑 里 。 毫 不 奇 怪 ， {s50}完 全 不 为 你 动 。 
+str_persuasion_summary_bad|你 试 着 说 服 {s50}， 但 是 从 一 开 始 就 失 败 了 。 甚 至 你 最 好 的 论 据 在 你 自 己 听 来 也 毫 无 意 义 。 。 {s50}同 样 也 没 能 从 你 说 的 东 西 看 出 什 么 高 见 。 
+str_persuasion_summary_average|{s50}被 证 实 是 一 个 有 着 尖 锐 思 想 且 很 能 辩 论 的 人 ， 你 基 本 就 没 有 办 法 使 其 反 过 来 接 受 你 的 任 何 观 点 。 最 终 ， 在 这 场 辩 论 中 ， 你 们 两 人 都 没 能 使 对 方 偏 向 各 自 的 立 场 。 
+str_persuasion_summary_good|凭 借 敏 捷 的 思 维 和 流 畅 的 辩 论 ， 你 设 法 把 你 的 观 点 论 证 得 很 好 ， 迫 使 {s50}认 同 你 的 一 些 观 点 。 但 {s50}仍 然 对 你 提 出 的 要 求 表 示 犹 豫 不 决 。 
+str_persuasion_summary_very_good|你 富 有 激 情 的 演 讲 像 诗 歌 一 样 在 听 众 耳 朵 里 回 想 。 整 个 世 界 似 乎 都 安 静 下 来 以 便 更 清 楚 地 听 你 演 讲 。 这 些 激 励 人 心 的 话 语 把 {s50}深 深 打 动 了 。 
+str_secret_sign_1|大 衣 柜 在 午 夜 的 时 候 跳 起 舞 来 … … 
+str_secret_sign_2|我 正 在 卖 这 些 库 吉 特 挂 毯 。 你 想 买 一 条 吗 ？ 
+str_secret_sign_3|我 的 一 个 朋 友 的 朋 友 送 我 … … 
+str_secret_sign_4|风 猛 烈 里 从 东 面 吹 来 ， 这 条 河 的 水 变 红 了 … … 
+str_countersign_1|但 是 他 是 为 梳 妆 台 或 者 烛 台 而 跳 的 吗 ？ 
+str_countersign_2|是 的 ， 我 想 买 一 条 ， 你 有 蓝 色 的 吗 ？ 
+str_countersign_3|但 是 ， 我 的 朋 友 ， 你 朋 友 的 朋 友 没 有 一 个 朋 友 会 是 像 我 这 样 的 。 
+str_countersign_4|你 生 病 了 吗 ？ 
+str_name_1|亚 伦 
+str_name_2|亚 伯 拉 罕 
+str_name_3|艾 伦 
+str_name_4|阿 尔 伯 特 
+str_name_5|亚 历 山 大 
+str_name_6|阿 洛 佐 
+str_name_7|阿 摩 斯 
+str_name_8|安 德 鲁 
+str_name_9|奥 古 斯 都 
+str_name_10|巴 拿 帕 斯 
+str_name_11|巴 尔 特 
+str_name_12|巴 塞 洛 缪 
+str_name_13|本 杰 明 
+str_name_14|贝 内 特 警 长 
+str_name_15|贝 尼 狄 克 
+str_name_16|伯 纳 德 
+str_name_17|比 尔 
+str_name_18|比 利 
+str_name_19|鲍 勃 
+str_name_20|布 福 德 
+str_name_21|拜 伦 
+str_name_22|加 尔 文 
+str_name_23|查 理 
+str_name_24|克 莱 伦 斯 
+str_name_25|克 莱 蒙 特 
+str_name_26|克 林 特 
+str_name_27|科 尔 
+str_name_28|丹 尼 尔 
+str_name_29|
+str_name_30|艾 德 蒙 
+str_name_31|爱 德 华 
+str_name_32|埃 德 温 
+str_name_33|伊 莱 
+str_name_34|伊 莱 贾 
+str_name_35|伊 莫 特 
+str_name_36|埃 塞 基 耶 尔 
+str_name_37|佛 兰 克 
+str_name_38|弗 雷 德 里 克 
+str_name_39|加 布 里 埃 尔 
+str_name_40|加 瑞 特 
+str_name_41|吉 迪 恩 
+str_name_42|古 斯 
+str_name_43|汉 克 
+str_name_44|哈 兰 德 
+str_name_45|哈 罗 德 
+str_name_46|哈 维 
+str_name_47|亨 利 
+str_name_48|希 瑞 姆 
+str_name_49|贺 拉 斯 
+str_name_50|赫 拉 提 欧 
+str_name_51|休 
+str_name_52|以 赛 亚 
+str_name_53|艾 克 
+str_name_54|艾 萨 克 
+str_name_55|雅 各 
+str_name_56|雅 各 布 
+str_name_57|詹 姆 斯 
+str_name_58|吉 姆 
+str_name_59|约 翰 
+str_name_60|杰 克 
+str_name_61|杰 夫 
+str_name_62|杰 迪 安 
+str_name_63|杰 西 
+str_name_64|约 尔 
+str_name_65|约 翰 保 罗 
+str_name_66|约 翰 卫 斯 理 
+str_name_67|乔 纳 森 
+str_name_68|约 瑟 夫 
+str_name_69|约 瑟 法 斯 
+str_name_70|约 书 亚 
+str_name_71|朱 利 安 
+str_name_72|尤 利 乌 斯 
+str_name_73|拉 法 叶 
+str_name_74|拉 瑞 
+str_name_75|劳 伦 斯 
+str_name_76|莱 斯 特 
+str_name_77|莱 斯 
+str_name_78|路 易 斯 
+str_name_79|李 维 斯 
+str_name_80|卢 卡 斯 
+str_name_81|卢 修 斯 
+str_name_82|卢 克 
+str_name_83|卢 瑟 
+str_name_84|路 易 
+str_name_85|李 维 
+str_name_86|卢 卡 斯 
+str_name_87|卢 希 安 
+str_name_88|卢 修 斯 
+str_name_89|卢 克 
+str_name_90|卢 瑟 
+str_name_91|马 修 
+str_name_92|马 萨 路 斯 
+str_name_93|马 可 
+str_name_94|马 丁 
+str_name_95|马 谢 克 
+str_name_96|莫 里 斯 
+str_name_97|麦 克 斯 韦 尔 
+str_name_98|梅 瑞 尔 
+str_name_99|梅 瑞 维 斯 
+str_name_100|迈 克 尔 
+str_name_101|麦 克 
+str_name_102|米 卡 亚 
+str_name_103|莫 德 凯 
+str_name_104|摩 根 
+str_name_105|莫 里 斯 
+str_name_106|内 森 
+str_name_107|内 森 尼 尔 
+str_name_108|内 特 
+str_name_109|内 德 
+str_name_110|纽 特 
+str_name_111|尼 古 拉 斯 
+str_name_112|尼 克 
+str_name_113|尼 尼 安 
+str_name_114|奥 贝 迪 亚 
+str_name_115|屋 大 维 
+str_name_116|奥 拉 尔 
+str_name_117|奥 维 利 
+str_name_118|奥 斯 卡 
+str_name_119|欧 文 
+str_name_120|保 罗 
+str_name_121|帕 特 里 克 
+str_name_122|佩 特 
+str_name_123|保 尔 
+str_name_124|佩 里 
+str_name_125|皮 特 
+str_name_126|普 利 森 特 
+str_name_127|拉 斐 尔 
+str_name_128|雷 蒙 德 
+str_name_129|鲁 本 
+str_name_130|罗 伯 特 
+str_name_131|里 奇 
+str_name_132|理 查 德 
+str_name_133|罗 德 里 克 
+str_name_134|鲁 道 夫 
+str_name_135|鲁 法 斯 
+str_name_136|萨 缪 尔 
+str_name_137|赛 斯 
+str_name_138|斯 利 亚 斯 
+str_name_139|西 蒙 
+str_name_140|斯 米 诺 
+str_name_141|斯 坦 
+str_name_142|斯 坦 利 
+str_name_143|史 提 芬 
+str_name_144|萨 度 欧 斯 
+str_name_145|汤 姆 
+str_name_146|托 马 斯 
+str_name_147|希 欧 多 尔 
+str_name_148|泰 德 
+str_name_149|蒂 姆 
+str_name_150|蒂 姆 斯 
+str_name_151|尤 利 西 斯 
+str_name_152|乌 瑞 尔 
+str_name_153|维 克 多 
+str_name_154|沃 尔 特 
+str_name_155|沃 伦 
+str_name_156|华 盛 顿 
+str_name_157|威 尔 弗 雷 特 
+str_name_158|威 尔 
+str_name_159|威 廉 
+str_name_160|威 尔 利 
+str_name_161|撒 加 利 亚 
+str_name_162|西 布 伦 
+str_name_163|西 多 克 
+str_nickname_1|任 性 的 {s50}
+str_nickname_2|狡 猾 的 {s50}
+str_nickname_3|惯 犯 {s50}
+str_nickname_4|无 能 的 {s50}
+str_nickname_5|恶 名 远 扬 的 {s50}
+str_nickname_6|骗 子 {s50}
+str_nickname_7|大 块 头 {s50}
+str_nickname_8|机 警 的 {s50}
+str_nickname_9|亡 命 徒 {s50}
+str_nickname_10|冲 动 的 {s50}
+str_nickname_11|阴 险 的 {s50}
+str_nickname_12|无 惧 的 {s50}
+str_nickname_13|恶 棍 {s50}
+str_nickname_14|偷 羊 贼 {s50}
+str_nickname_15|冷 血 杀 手 {s50}
+str_nickname_16|刀 疤 脸 {s50}
+str_nickname_17|胆 小 鬼 {s50}
+str_nickname_18|采 花 贼 {s50}
+str_nickname_19|冷 血 的 {s50}
+str_nickname_20|惹 事 生 非 的 {s50}
+str_nickname_21|粗 野 的 {s50}
+str_nickname_22|疯 狂 的 {s50}
+str_nickname_23|狂 暴 的 {s50}
+str_nickname_24|圆 滑 的 {s50}
+str_nickname_25|木 头 脑 袋 {s50}
+str_nickname_26|虐 待 狂 {s50}
+str_nickname_27|{s50}医 生 
+str_nickname_28|逃 兵 {s50}
+str_nickname_29|突 沙 人 {s50}
+str_nickname_30|响 尾 蛇 {s50}
+str_nickname_31|卷 发 {s50}
+str_nickname_32|粗 暴 的 {s50}
+str_nickname_33|壮 汉 {s50}
+str_nickname_34|老 鬼 {s50}
+str_nickname_35|小 个 子 {s50}
+str_nickname_36|火 暴 脾 气 {s50}
+str_nickname_37|善 变 的 {s50}
+str_nickname_38|大 鼻 子 {s50}
+str_nickname_39|断 指 {s50}
+str_nickname_40|酒 鬼 {s50}
+str_nickname_41|可 笑 的 {s50}
+str_nickname_42|雄 鹿 {s50}
+str_nickname_43|阿 肯 色 人 {s50}
+str_nickname_44|懒 骨 头 {s50}
+str_nickname_45|绝 望 的 {s50}
+str_nickname_46|自 负 的 {s50}
+str_nickname_47|倒 霉 鬼 {s50}
+str_nickname_48|不 幸 的 {s50}
+str_nickname_49|大 脚 {s50}
+str_nickname_50|轻 率 的 {s50}
+str_nickname_51|德 克 萨 斯 人 {s50}
+str_nickname_52|堕 落 的 {s50}
+str_nickname_53|红 发 {s50}
+str_nickname_54|黑 发 {s50}
+str_nickname_55|下 流 的 {s50}
+str_nickname_56|笨 蛋 {s50}
+str_nickname_57|小 白 脸 {s50}
+str_surname_1|{s50}· 奥 瓦 多 
+str_surname_2|{s50}· 安 德 森 
+str_surname_3|{s50}· 埃 里 森 
+str_surname_4|{s50}· 巴 克 
+str_surname_5|{s50}· 巴 恩 斯 
+str_surname_6|{s50}· 博 尔 顿 
+str_surname_7|{s50}· 巴 斯 
+str_surname_8|{s50}· 本 尼 
+str_surname_9|{s50}· 比 列 
+str_surname_10|{s50}· 伯 尼 
+str_surname_11|{s50}· 伯 修 斯 
+str_surname_12|{s50}· 布 鲁 克 斯 
+str_surname_13|{s50}· 布 朗 
+str_surname_14|{s50}· 巴 克 
+str_surname_15|{s50}· 布 里 安 
+str_surname_16|{s50}· 巴 洛 
+str_surname_17|{s50}· 巴 特 斯 
+str_surname_18|{s50}· 卡 西 迪 
+str_surname_19|{s50}· 查 里 
+str_surname_20|{s50}· 克 莱 伯 恩 
+str_surname_21|{s50}· 克 利 福 德 
+str_surname_22|{s50}· 克 里 斯 蒂 
+str_surname_23|{s50}· 科 尔 博 特 
+str_surname_24|{s50}· 科 内 特 
+str_surname_25|{s50}· 科 迪 纳 
+str_surname_26|{s50}· 科 特 兹 
+str_surname_27|{s50}· 卡 瑞 
+str_surname_28|{s50}· 库 克 
+str_surname_29|{s50}· 克 利 德 
+str_surname_30|{s50}· 道 尔 顿 
+str_surname_31|{s50}· 达 利 
+str_surname_32|{s50}· 道 特 利 
+str_surname_33|{s50}· 戴 维 斯 
+str_surname_34|{s50}· 唐 纳 修 
+str_surname_35|{s50}· 道 尔 林 
+str_surname_36|{s50}· 艾 略 特 
+str_surname_37|{s50}· 伊 文 斯 
+str_surname_38|{s50}· 费 舍 
+str_surname_39|{s50}· 弗 洛 斯 
+str_surname_40|{s50}· 哈 普 尔 
+str_surname_41|{s50}· 赫 尔 姆 
+str_surname_42|{s50}· 亨 利 
+str_surname_43|{s50}· 哈 特 
+str_surname_44|{s50}· 哈 丁 
+str_surname_45|{s50}· 哈 金 斯 
+str_surname_46|{s50}· 霍 恩 
+str_surname_47|{s50}· 杰 克 逊 
+str_surname_48|{s50}· 詹 姆 斯 
+str_surname_49|{s50}· 贾 瑞 尔 
+str_surname_50|{s50}· 约 翰 逊 
+str_surname_51|{s50}· 奥 洛 克 
+str_surname_52|{s50}· 克 奇 姆 
+str_surname_53|{s50}· 莱 斯 利 
+str_surname_54|{s50}· 罗 亚 邦 
+str_surname_55|{s50}· 罗 恩 利 
+str_surname_56|{s50}· 麦 克 蒙 斯 特 
+str_surname_57|{s50}· 米 德 尔 顿 
+str_surname_58|{s50}· 米 莱 什 
+str_surname_59|{s50}· 米 勒 
+str_surname_60|{s50}· 迈 恩 
+str_surname_61|{s50}· 摩 尔 
+str_surname_62|{s50}· 莫 瑞 塔 
+str_surname_63|{s50}· 墨 菲 
+str_surname_64|{s50}· 马 斯 格 罗 夫 
+str_surname_65|{s50}· 纽 科 布 
+str_surname_66|{s50}· 奥 克 利 
+str_surname_67|{s50}· 奥 尼 尔 
+str_surname_68|{s50}· 皮 克 里 特 
+str_surname_69|{s50}· 里 德 
+str_surname_70|{s50}· 雷 诺 
+str_surname_71|{s50}· 罗 斯 贝 瑞 
+str_surname_72|{s50}· 莱 利 
+str_surname_73|{s50}· 瑞 格 
+str_surname_74|{s50}· 拉 达 布 
+str_surname_75|{s50}· 罗 格 斯 
+str_surname_76|{s50}· 绍 特 
+str_surname_77|{s50}· 斯 库 罗 克 
+str_surname_78|{s50}· 塞 尔 曼 
+str_surname_79|{s50}· 斯 齐 纳 
+str_surname_80|{s50}· 史 密 斯 
+str_surname_81|{s50}· 斯 派 克 
+str_surname_82|{s50}· 斯 塔 尔 
+str_surname_83|{s50}· 塔 格 特 
+str_surname_84|{s50}· 特 莱 斯 
+str_surname_85|{s50}· 汤 普 森 
+str_surname_86|{s50}· 沃 斯 克 兹 
+str_surname_87|{s50}· 沃 米 利 安 
+str_surname_88|{s50}· 怀 特 
+str_surname_89|{s50}· 扬 格 尔 
+str_surnames_end|surnames end
+str_crime_1|小 偷 小 摸 
+str_crime_2|肆 意 妄 为 的 丑 态 百 出 
+str_crime_3|卖 蛇 油 
+str_crime_4|向 男 人 的 靴 子 上 吐 口 水 
+str_crime_5|在 室 内 戴 帽 子 
+str_crime_6|无 证 情 况 下 给 马 钉 蹄 铁 
+str_crime_7|未 偿 还 的 赌 债 
+str_crime_8|逾 期 的 酒 吧 债 务 
+str_crime_9|排 队 嚼 口 香 糖 
+str_crime_10|叛 逃 
+str_crime_11|偷 马 
+str_crime_12|诈 骗 
+str_crime_13|牲 畜 盗 窃 
+str_crime_14|财 产 损 失 
+str_crime_15|盗 窃 罪 
+str_crime_16|放 牛 践 踏 人 
+str_crime_17|出 老 千 
+str_crime_18|破 坏 许 多 小 村 庄 的 围 栏 
+str_crime_19|吵 闹 别 人 
+str_crime_20|持 械 抢 劫 
+str_crime_21|一 级 谋 杀 
+str_crime_22|强 奸 
+str_crime_23|谋 杀 
+str_crime_24|纵 火 
+str_crime_25|掠 夺 
+str_crime_26|造 成 混 乱 
+str_crime_27|私 刑 
+str_crime_28|强 奸 、 谋 杀 、 纵 火 和 强 奸 
+str_crime_29|强 奸 妇 女 并 骑 走 马 匹 
+str_crime_30|骑 马 进 城 ， 对 每 一 个 活 着 的 动 物 进 行 殴 打 和 殴 打 ， 使 它 们 的 生 命 受 到 威 胁 
+str_crimes_end|crimes end
+str_number_of_troops_killed_reg1|杀 敌 数 ： {reg1}
+str_number_of_troops_wounded_reg1|伤 敌 数 ： {reg1}
+str_number_of_own_troops_killed_reg1|我 方 阵 亡 ： {reg1}
+str_number_of_own_troops_wounded_reg1|我 方 受 伤 ： {reg1}
+str_retreat|撤 退 ！ 
+str_siege_continues|继 续 战 斗 … … 
+str_casualty_display|我 方 伤 亡 ： {s10}^敌 方 伤 亡 ： {s11}{s12}
+str_casualty_display_hp|^你 受 到 {reg1}点 伤 害 。 
+str_quest_log_updated|任 务 日 志 更 新 … … 
+str_banner_selection_text|你 被 授 予 携 带 旗 帜 的 权 利 。 旗 帜 是 身 份 与 荣 耀 的 象 征 。 你 想 选 择 哪 种 旗 帜 ？ 
+str_retirement_text_1|当 你 意 识 到 你 将 入 不 敷 出 的 时 候 已 经 晚 了 。 即 使 精 打 细 算 你 也 很 快 花 光 了 身 上 所 有 的 钱 ， 而 你 在 窘 困 中 进 行 了 几 次 令 人 绝 望 的 努 力 企 图 重 新 开 始 自 己 的 冒 险 。 最 后 你 在 {s9}城 里 当 了 个 乞 丐 ， 靠 接 济 和 教 堂 的 施 舍 过 活 。 
+str_retirement_text_2|当 你 意 识 到 你 将 入 不 敷 出 的 时 候 已 经 晚 了 。 即 使 精 打 细 算 你 也 很 快 花 光 了 身 上 所 有 的 钱 。 当 你 的 钱 很 快 地 在 你 的 手 中 消 失 你 被 迫 开 始 了 在 {s9}城 的 后 街 小 巷 里 的 犯 罪 生 涯 ， 用 你 的 那 点 能 耐 靠 打 劫 妇 女 以 及 贫 穷 的 市 民 勉 强 维 持 生 活 。 
+str_retirement_text_3|当 你 意 识 到 你 将 入 不 敷 出 的 时 候 已 经 晚 了 。 即 使 精 打 细 算 你 也 很 快 花 光 了 身 上 所 有 的 钱 ， 最 后 作 为 一 个 身 无 分 文 的 流 浪 者 ， 从 一 个 酒 馆 漂 流 到 另 一 个 酒 馆 ， 靠 讲 些 没 人 相 信 的 战 争 故 事 来 讨 口 酒 喝 。 
+str_retirement_text_4|你 存 下 来 的 钱 并 不 能 维 持 多 久 ， 但 是 你 想 办 法 凑 了 足 够 的 钱 在 {s7}村 庄 的 附 近 买 了 一 小 片 地 。 当 上 了 自 由 农 。 很 快 你 就 吸 引 了 未 来 的 伴 侣 。 现 在 你 就 成 了 当 地 的 英 雄 。 你 时 常 在 宴 会 上 得 到 人 们 的 尊 重 ， 而 你 的 冒 险 经 历 在 酒 馆 和 客 栈 一 遍 又 一 遍 地 被 人 们 口 口 相 传 ， 所 有 孩 子 们 将 永 远 记 得 你 的 事 迹 。 
+str_retirement_text_5|你 存 下 来 的 钱 并 不 能 维 持 多 久 ， 不 过 还 是 够 用 来 在 {s9}城 买 个 小 酒 馆 。 尽 管 当 地 人 一 开 始 对 你 有 所 提 防 ， 他 们 很 快 就 接 受 容 纳 了 你 。 现 在 你 让 酒 馆 成 了 一 个 受 欢 迎 的 宴 会 和 见 面 场 所 。 人 们 从 数 英 里 以 外 赶 来 吃 饭 和 留 宿 ， 因 为 他 们 都 被 你 绝 对 的 声 望 和 你 所 说 的 那 些 冒 险 岁 月 里 眼 花 缭 乱 的 故 事 迷 住 了 。 
+str_retirement_text_6|你 在 你 的 冒 险 生 涯 中 精 明 地 存 下 钱 来 ， 而 现 在 你 的 银 子 和 你 的 聪 明 才 智 让 你 进 行 了 一 些 极 好 的 投 资 来 巩 固 你 的 未 来 。 收 购 了 {s9}城 的 几 个 铺 子 和 仓 库 之 后 ， 你 的 机 智 让 你 成 为 城 里 最 为 卓 越 的 商 人 之 一 ， 并 且 你 很 快 成 为 一 个 富 有 的 人 ， 你 的 贸 易 帝 国 就 像 你 的 战 争 事 迹 一 样 闻 名 。 
+str_retirement_text_7|作 为 一 个 有 封 地 的 贵 族 ， 不 管 封 地 有 多 小 ， 你 的 未 来 也 差 不 多 可 以 确 定 了 。 你 迁 入 了 你 的 领 地 {s7}， 主 宰 着 村 庄 和 农 田 ， 支 配 着 地 方 法 院 并 且 向 你 的 君 主 履 行 着 你 的 义 务 。 有 时 候 你 的 君 主 召 集 你 并 且 在 他 的 战 役 中 听 命 ， 但 是 这 些 日 常 工 作 还 是 简 单 的 ， 而 你 再 也 没 有 真 正 回 到 你 年 轻 时 候 的 冒 险 经 历 。 你 已 经 置 下 大 笔 财 富 。 因 为 拥 有 自 己 的 领 主 大 厅 和 领 地 ， 除 了 你 健 康 的 体 魄 和 自 己 的 领 地 所 能 给 予 给 你 的 以 外 ， 你 也 没 有 别 的 奢 求 了 。 
+str_retirement_text_8|毫 无 疑 问 ， 你 为 你 自 己 做 的 非 常 好 。 你 广 阔 的 领 地 和 积 累 的 财 富 足 够 保 证 你 在 余 下 的 日 子 里 过 着 富 足 而 省 心 的 生 活 。 退 休 在 你 的 封 地 {s8}， 你 改 变 你 的 冒 险 生 涯 而 转 向 政 治 ， 很 快 你 就 在 你 君 主 的 王 国 里 面 建 立 了 自 己 相 当 可 观 的 权 威 。 随 着 自 己 的 兴 趣 爱 好 忙 碌 ， 在 自 己 的 林 地 里 打 猎 ， 在 领 主 大 厅 里 大 摆 宴 席 ， 以 及 吹 嘘 着 上 百 个 耐 听 的 战 争 事 迹 ， 你 无 忧 无 虑 地 让 剩 余 的 每 一 年 都 过 的 有 滋 有 味 。 
+str_retirement_text_9|作 为 你 得 力 和 忠 心 服 务 的 回 报 ， 你 的 君 主 宣 布 你 被 授 予 一 个 世 袭 的 头 衔 ， 加 入 了 士 族 最 显 赫 的 贵 族 圈 。 很 快 你 完 成 了 作 为 {s7}男 爵 的 授 勋 仪 式 ， 并 且 你 成 为 了 你 君 主 的 近 臣 和 副 手 之 一 。 你 蕴 藏 的 声 望 给 予 了 你 很 多 无 形 的 影 响 力 进 而 成 为 你 公 开 的 政 治 能 力 。 现 在 你 在 权 力 游 戏 之 中 消 磨 时 光 ， 管 理 着 你 巨 大 的 封 地 ， 并 且 叙 述 着 当 年 的 冒 险 与 光 荣 。 
+str_retirement_text_10|尽 管 你 出 身 卑 微 ， 你 的 君 主 却 对 你 尊 重 有 加 ， 当 他 赐 予 你 {s9}城 的 伯 爵 世 袭 头 衔 的 时 候 在 当 地 士 族 中 引 起 了 轩 然 大 波 。 巨 大 的 封 地 和 财 富 现 在 供 你 支 配 。 你 很 快 成 为 了 你 的 君 主 最 信 任 的 谋 臣 ， 几 乎 和 他 平 起 平 坐 并 且 处 理 他 领 土 的 大 部 分 事 务 ， 而 且 作 为 狂 野 西 部 最 有 权 势 的 角 色 你 在 你 那 光 彩 夺 目 的 宫 殿 里 安 放 了 一 个 与 之 相 配 的 王 座 。 
+str_loot_village|攻 击 无 辜 的 村 民 
+str_steal_from_villagers|偷 窃 贫 穷 村 民 的 东 西 
+str_rob_caravan|抢 夺 商 队 
+str_sell_slavery|买 卖 人 口 
+str_men_hungry|部 队 缺 少 食 物 
+str_men_unpaid|不 够 支 付 薪 水 给 部 队 
+str_excessive_casualties|让 每 场 战 斗 在 我 方 来 说 只 是 用 敌 人 鲜 血 洗 澡 
+str_surrender|投 降 
+str_flee_battle|逃 跑 
+str_pay_bandits|缴 过 路 费 
+str_fail_quest|一 个 以 荣 誉 担 保 的 任 务 失 败 了 
+str_squander_money|托 管 的 钱 被 浪 费 了 
+str_murder_merchant|我 们 将 自 己 陷 于 冷 血 的 谋 杀 
+str_round_up_serfs|代 表 贵 族 围 捕 奴 隶 
+str_battle_fate_1|战 斗 最 激 烈 的 时 刻 我 们 分 散 了 
+str_battle_fate_2|我 受 了 重 伤 ， 躺 着 等 死 
+str_battle_fate_3|我 被 击 昏 了 
+str_battle_fate_4|我 被 俘 虏 并 悬 出 赎 金 
+str_battle_fate_5|我 被 俘 虏 ， 不 久 找 了 个 机 会 逃 跑 了 
+str_npc_morale_report|我 {s6}你 选 择 的 同 伴 ， {s7}你 的 领 导 风 格 ， {s8}现 在 总 体 的 情 况 
+str_happy|喜 欢 
+str_content|满 足 于 
+str_concerned|关 心 
+str_not_happy|一 点 都 不 喜 欢 
+str_miserable|特 别 害 怕 
+str_morale_reg1|士 气 ： {reg1}
+str_bar_enthusiastic|热 情 
+str_bar_content|满 足 
+str_bar_weary|厌 倦 
+str_bar_disgruntled|不 满 
+str_bar_miserable|害 怕 
+str_here_plus_space|这 里 
+str_npc1_intro|你 好 ， 先 生 。 我 们 是 不 是 在 前 不 久 遇 到 过 ？ 那 时 你 正 骑 着 一 匹 高 头 大 马 。 
+str_npc2_intro|你 好 啊 ， 看 起 来 你 能 给 我 提 供 一 份 工 作 。 
+str_npc3_intro|我 是 一 个 小 丑 。 
+str_npc4_intro|你 好 啊 伙 计 ， 我 是 奥 斯 卡 · 哈 里 森 ， 大 伙 儿 都 叫 我 哈 里 。 
+str_npc5_intro|真 是 个 好 天 气 ， 你 好 啊 ， 先 生 ， 我 是 瓦 伦 丁 医 生 。 
+str_npc6_intro|你 他 妈 想 干 什 么 ？ 
+str_npc7_intro|你 好 ， 我 是 狡 兔 ， 一 个 正 在 找 一 份 工 作 糊 口 的 老 练 斥 侯 。 
+str_npc8_intro|噢 ， 你 好 ！ 我 是 巴 塞 洛 缪 · 琼 斯 ， 有 什 么 事 吗 ？ 
+str_npc9_intro|嗨 ， 你 看 起 来 需 要 一 个 随 军 厨 师 ， 是 吗 ？ 
+str_npc10_intro|你 好 ， 兄 弟 ， 我 叫 帕 布 罗 ， 你 是 … … 
+str_npc11_intro|你 好 ， 我 是 马 赫 · 维 斯 · 安 ， 一 个 心 碎 的 女 人 ， 也 是 我 部 落 的 最 后 一 个 幸 存 者 。 
+str_npc12_intro|你 好 ， 伙 计 。 吉 姆 能 忙 你 什 么 忙 吗 ？ 
+str_npc13_intro|嘿 ， 兄 弟 ， 以 前 没 见 过 你 啊 ， 你 是 新 来 的 吗 ？ 
+str_npc14_intro|我 认 得 你 ， 你 是 我 的 一 个 远 房 兄 弟 ， 但 是 我 记 不 起 你 的 名 字 了 。 
+str_npc15_intro|欢 迎 你 ， 我 的 朋 友 。 你 可 以 叫 我 泪 眼 。 
+str_npc16_intro|你 好 啊 ， 陌 生 人 。 你 可 真 是 个 标 致 的 家 伙 。 
+str_npc17_intro|你 好 ！ 我 是 “ 美 男 子 ” 汉 克 ， 我 需 要 一 份 工 作 。 
+str_npc18_intro|嗨 ， 你 在 这 儿 干 什 么 ？ 
+str_npc1_intro_response_1|也 许 吧 ， 有 什 么 事 吗 ， 伙 计 ？ 
+str_npc2_intro_response_1|哈 ， 你 看 的 还 真 准 。 
+str_npc3_intro_response_1|喔 哦 ？ ！ 那 可 是 一 个 很 酷 的 职 业 。 
+str_npc4_intro_response_1|我 听 不 出 你 的 口 音 ， 你 是 哪 里 人 ？ 
+str_npc5_intro_response_1|一 个 医 生 ！ 你 正 是 我 一 直 以 来 需 要 的 ， 你 明 白 如 果 不 加 处 理 的 话 枪 伤 会 变 得 多 可 怕 。 
+str_npc6_intro_response_1|哎 ？ ！ 我 一 句 话 都 还 没 说 呢 。 
+str_npc7_intro_response_1|能 说 说 有 关 你 的 情 况 吗 ？ 
+str_npc8_intro_response_1|我 是 {playername}。 很 高 兴 见 到 你 ， 巴 尔 特 。 
+str_npc9_intro_response_1|呃 … … 我 仅 仅 是 在 食 物 上 撒 点 盐 ， 然 后 在 营 火 上 烤 熟 它 … … 
+str_npc10_intro_response_1|我 是 {playername}。 那 你 的 故 事 是 什 么 ？ 
+str_npc11_intro_response_1|发 生 了 什 么 事 ？ 
+str_npc12_intro_response_1|那 要 看 吉 姆 都 会 做 什 么 了 。 
+str_npc13_intro_response_1|啊 ， 是 的 ， 伙 计 。 我 是 {playername}， 你 是 ？ 
+str_npc14_intro_response_1|你 好 ， 我 是 {playername}。 
+str_npc15_intro_response_1|向 你 致 意 ， 泪 眼 ， 你 可 以 叫 我 {playername}。 
+str_npc16_intro_response_1|你 好 ， 我 是 {playername}。 很 高 兴 能 认 识 你 。 
+str_npc17_intro_response_1|我 靠 ， 真 是 好 名 字 ， 可 是 你 看 起 来 壮 得 像 头 骡 子 ！ 
+str_npc18_intro_response_1|那 要 看 你 在 这 儿 干 什 么 了 。 
+str_npc1_intro_response_2|离 我 远 点 ， 你 这 势 利 的 英 国 佬 。 
+str_npc2_intro_response_2|抱 歉 ， 中 国 人 ， 我 现 在 不 想 再 招 募 部 下 了 。 
+str_npc3_intro_response_2|我 最 恨 小 丑 了 ！ 
+str_npc4_intro_response_2|抱 歉 ， 兄 弟 。 我 现 在 还 有 事 要 忙 。 
+str_npc5_intro_response_2|啊 ， 确 实 是 个 好 天 气 ， 再 见 。 
+str_npc6_intro_response_2|没 事 。 
+str_npc7_intro_response_2|兔 子 ， 继 续 笑 吧 。 我 不 招 人 。 
+str_npc8_intro_response_2|你 问 我 是 谁 ？ 我 就 是 著 名 的 西 部 第 一 枪 手 ！ 我 现 在 很 忙 ， 滚 远 点 ！ 
+str_npc9_intro_response_2|哈 ， 我 什 么 都 缺 ， 就 是 不 缺 一 个 没 用 的 厨 子 。 
+str_npc10_intro_response_2|和 你 无 关 ， 再 见 。 
+str_npc11_intro_response_2|是 啊 ， 失 业 是 会 令 人 心 碎 的 。 
+str_npc12_intro_response_2|我 要 那 玩 意 儿 做 什 么 ？ 
+str_npc13_intro_response_2|呃 ， 你 确 实 长 的 很 丑 。 
+str_npc14_intro_response_2|太 好 了 ， 先 这 样 吧 ， 再 见 ， 兄 弟 。 
+str_npc15_intro_response_2|如 果 我 错 过 晚 餐 我 也 会 大 哭 一 场 的 ， 我 得 马 上 走 了 。 
+str_npc16_intro_response_2|神 啊 ， 我 还 以 为 你 是 个 男 人 呢 ， 你 简 直 是 个 纯 爷 们 儿 ！ 
+str_npc17_intro_response_2|很 高 兴 见 到 你 ， “ 美 男 子 ” 汉 克 ， 我 叫 “ 不 感 兴 趣 ” ， 再 见 。 
+str_npc18_intro_response_2|我 没 空 搭 理 你 。 
+str_npc1_backstory_a|啊 ， 真 是 太 好 了 ， 先 生 。 我 的 名 字 是 查 理 · 汉 丁 顿 ， 我 来 自 波 士 顿 的 汉 丁 顿 村 ， 或 许 你 曾 听 说 过 我 们 那 里 ？ 啊 ， 没 有 吗 ？ 
+str_npc2_backstory_a|你 想 听 听 我 的 故 事 吗 ？ 
+str_npc3_backstory_a|你 想 知 道 我 是 怎 么 成 为 一 个 小 丑 的 吗 ？ 
+str_npc4_backstory_a|我 是 澳 大 利 亚 人 ， 朋 友 。 我 的 老 家 在 墨 尔 本 。 
+str_npc5_backstory_a|这 真 是 太 巧 了 ！ 我 正 在 找 一 份 战 地 医 生 的 工 作 ！ 
+str_npc6_backstory_a|呃 … … 你 走 进 来 的 样 子 让 我 以 为 你 是 一 个 该 死 的 印 第 安 杂 种 。 
+str_npc7_backstory_a|我 是 奥 赛 治 部 落 的 光 荣 成 员 。 在 我 的 部 落 ， 同 胞 们 都 知 道 我 因 为 行 骗 的 习 惯 而 四 处 树 敌 ， 因 此 他 们 也 称 我 为 狡 兔 。 
+str_npc8_backstory_a|我 得 向 你 承 认 ， 我 觉 得 我 在 附 近 不 怎 么 受 欢 迎 。 
+str_npc9_backstory_a|噢 ！ 你 知 道 你 失 去 了 多 少 品 尝 美 味 的 机 会 吗 ！ 这 太 令 人 痛 心 了 ！ 
+str_npc10_backstory_a|我 不 算 是 个 正 直 的 人 ， 但 我 也 不 是 一 个 恶 棍 。 我 的 村 落 一 直 在 和 阿 帕 奇 族 作 战 ， 那 些 印 第 安 人 抢 掠 我 们 的 农 田 ， 偷 盗 我 们 的 马 匹 ， 之 后 我 们 跟 踪 他 们 ， 再 从 他 们 手 中 连 本 带 利 的 偷 回 来 。 双 方 互 有 死 伤 ， 也 互 相 俘 虏 妇 女 和 儿 童 。 
+str_npc11_backstory_a|我 的 人 民 ， 我 的 村 庄 ， 我 的 丈 夫 和 我 的 孩 子 都 变 成 了 回 忆 。 一 切 都 是 因 为 那 些 白 人 和 棕 色 皮 肤 的 家 伙 们 ！ 我 们 被 不 断 的 劫 掠 ， 一 次 又 一 次 ， 直 到 我 们 除 了 伤 痛 什 么 也 不 剩 下 。 
+str_npc12_backstory_a|啊 ， 妈 的 。 我 还 以 为 你 是 来 问 我 要 签 名 的 呢 。 当 我 出 名 之 后 ， 这 样 的 烦 恼 就 变 多 了 ， 尤 其 是 那 些 恶 心 的 小 说 也 把 我 作 为 主 人 公 之 后 。 
+str_npc13_backstory_a|我 叫 罗 米 洛 ， 可 是 人 们 都 叫 我 罗 密 欧 … … 我 知 道 我 不 是 个 英 俊 的 男 人 ， 但 是 我 不 介 意 其 他 人 拿 我 开 点 小 玩 笑 。 
+str_npc14_backstory_a|在 我 的 语 言 里 没 有 “ 你 好 ” 这 个 词 ， 所 以 我 将 用 你 们 的 语 言 问 候 你 。 你 好 ， 我 在 我 的 部 落 里 被 称 为 追 雷 。 
+str_npc15_backstory_a|多 谢 你 ， 你 让 一 个 老 人 感 受 到 了 久 违 的 温 暖 。 
+str_npc16_backstory_a|我 叫 吉 尔 ， 但 是 我 身 边 的 所 有 人 都 叫 我 灾 星 。 似 乎 我 一 直 被 坏 运 气 所 包 围 。 别 把 我 当 成 那 种 坚 强 的 乖 乖 牌 ， 我 曾 和 世 界 上 最 小 气 的 混 帐 共 事 ， 而 且 学 会 了 骑 马 和 战 斗 ， 我 也 不 会 吝 啬 对 那 些 惹 怒 我 的 杂 种 们 的 诅 咒 和 咒 骂 ， 而 且 我 很 愿 意 将 它 们 变 成 现 实 。 
+str_npc17_backstory_a|没 错 ， 我 也 这 么 认 为 ！ 附 近 的 人 们 把 我 这 样 的 人 当 成 一 个 优 秀 的 工 人 ， 同 时 也 是 一 个 潜 在 的 大 麻 烦 。 说 实 话 ， 我 都 不 太 了 解 是 什 么 意 思 。 
+str_npc18_backstory_a|我 ？ 当 然 是 在 我 跑 路 前 喝 完 最 后 一 杯 酒 。 
+str_npc1_backstory_b|啊 ， 先 生 ， 就 像 你 看 到 的 ， 我 是 一 个 冒 险 者 。 
+str_npc2_backstory_b|我 从 中 国 远 道 而 来 ， 在 这 里 修 建 铁 路 ， 希 望 赚 点 钱 寄 给 我 的 家 人 。 可 我 们 的 工 钱 实 在 是 太 少 了 ！ 而 工 作 又 是 那 么 的 繁 重 和 危 险 ！ 你 知 道 吗 ， 就 在 前 不 久 ， 我 最 好 的 朋 友 就 被 一 场 爆 炸 炸 飞 了 整 条 腿 ！ 
+str_npc3_backstory_b|哈 哈 ， 我 生 来 可 就 是 一 个 小 丑 。 也 可 能 不 是 ， 反 正 自 从 1858年 后 我 就 一 直 在 当 小 丑 并 以 此 为 生 计 活 着 。 
+str_npc4_backstory_b|就 像 你 看 到 的 ， 朋 友 。 我 本 来 过 得 非 常 好 ， 真 的 非 常 好 ， 直 到 有 一 天 我 做 出 了 错 误 的 决 定 ， 让 我 的 生 活 被 那 群 笨 蛋 搞 得 一 团 糟 。 
+str_npc5_backstory_b|我 在 大 草 原 上 行 走 和 很 长 时 间 ， 走 过 了 许 多 的 地 方 。 我 拜 访 了 每 一 个 我 遇 到 的 印 第 安 村 落 ， 从 一 些 了 不 起 的 印 第 安 药 师 身 上 学 到 了 很 多 实 用 的 技 巧 。 
+str_npc6_backstory_b|我 全 家 都 被 那 些 该 死 的 印 第 安 人 烧 死 了 ， 我 因 此 向 天 主 立 下 誓 言 ， 我 一 定 会 杀 光 他 们 所 有 人 。 
+str_npc7_backstory_b|尽 管 我 们 曾 为 白 人 工 作 ， 我 们 奥 赛 治 族 仍 然 被 送 往 了 印 第 安 人 保 留 地 ， 恐 怕 我 的 部 落 已 经 在 白 人 中 又 树 立 了 一 个 敌 人 。 我 们 整 个 部 落 都 有 很 多 很 多 的 敌 人 ， 我 们 整 个 部 落 都 和 我 一 样 ， 都 是 狡 兔 。 
+str_npc8_backstory_b|就 像 你 看 到 的 那 样 ， 在 南 方 佬 眼 里 ， 我 毫 无 疑 问 是 个 令 人 厌 恶 的 家 伙 ， 但 更 令 我 震 惊 的 是 那 些 北 方 人 的 态 度 ， 他 们 也 很 少 和 我 说 话 。 似 乎 完 全 忘 记 了 就 在 不 久 前 ， 我 还 作 为 一 位 光 荣 的 步 兵 团 志 愿 兵 和 他 们 一 起 在 战 场 上 并 肩 血 战 ！ 
+str_npc9_backstory_b|我 叫 做 萨 莉 ， 所 有 人 是 我 的 人 都 叫 我 “ 红 发 萨 莉 ” ， 也 许 是 因 为 我 风 风 火 火 的 性 格 吧 。 我 和 我 的 父 亲 是 爱 尔 兰 人 ， 我 们 为 铁 路 公 司 工 作 。 
+str_npc10_backstory_b|我 曾 经 是 个 普 通 的 农 夫 。 有 一 次 ， 我 像 平 常 一 样 赶 到 城 镇 出 售 我 的 庄 稼 ， 但 是 当 我 回 到 村 子 里 的 时 候 ， 发 现 整 个 村 子 陷 入 了 一 片 火 海 。 我 的 两 个 女 儿 被 阿 帕 奇 人 抓 走 了 ， 而 我 的 妻 子 为 了 保 护 她 们 被 杀 了 。 那 些 阿 帕 奇 人 还 偷 走 了 我 的 马 匹 ， 正 因 为 这 样 ， 他 们 留 下 了 很 容 易 辨 认 的 足 迹 让 我 得 以 追 踪 。 两 天 之 后 ， 我 终 于 找 到 了 他 们 的 营 地 。 
+str_npc11_backstory_b|不 久 以 前 ， 我 在 我 们 的 部 落 里 是 一 位 受 人 尊 敬 且 拥 有 权 力 的 女 性 ， 我 是 部 落 首 领 最 喜 爱 的 妻 子 。 在 我 和 我 的 家 人 在 一 起 的 最 后 一 段 日 子 里 ， 那 些 白 人 在 破 晓 时 分 向 我 们 发 动 了 进 攻 。 我 亲 眼 看 到 所 有 的 男 人 像 家 畜 一 样 被 屠 杀 ， 所 有 的 女 人 和 孩 子 像 羊 群 一 样 被 抓 捕 。 当 战 斗 结 束 后 ， 所 有 的 女 性 和 孩 子 都 被 交 给 了 帮 助 白 人 的 奥 赛 治 侦 察 兵 ， 那 些 被 诅 咒 的 家 伙 都 应 该 被 活 剥 掉 头 皮 ！ 
+str_npc12_backstory_b|起 初 我 是 一 个 赌 徒 ， 不 久 我 成 为 了 一 个 枪 手 。 事 实 上 ， 如 果 你 对 两 种 职 业 的 技 巧 都 很 了 解 ， 那 么 你 可 以 很 容 易 的 身 兼 两 种 身 份 。 我 很 幸 运 ， 我 在 两 方 面 都 很 擅 长 ， 可 是 问 题 是 … … 我 的 名 声 太 响 亮 了 ， 所 以 每 一 个 想 出 名 的 蠢 小 子 都 会 跑 来 找 我 ， 要 求 和 我 一 决 高 下 。 
+str_npc13_backstory_b|我 是 一 个 黑 人 和 科 曼 奇 女 性 的 儿 子 ， 我 在 科 曼 奇 人 中 长 大 ， 在 我 的 童 年 我 一 直 在 学 习 他 们 的 生 活 方 式 和 技 巧 。 更 重 要 的 是 ， 我 学 会 了 他 们 的 语 言 。 后 来 ， 我 又 学 会 了 白 人 们 的 语 言 ， 所 以 我 常 常 做 他 们 双 方 谈 判 的 翻 译 。 
+str_npc14_backstory_b|我 是 夏 安 族 的 一 名 猛 犬 斗 士 。 这 片 土 地 属 于 我 们 部 族 古 老 的 敌 人 ， 阿 帕 奇 族 和 科 曼 奇 族 。 但 是 我 并 非 为 了 与 他 们 战 斗 而 来 ， 而 是 为 了 向 他 们 示 警 ， 并 协 助 他 们 对 抗 我 们 真 正 的 ， 共 同 的 敌 人 。 
+str_npc15_backstory_b|我 是 奥 格 拉 拉 · 洛 科 塔 部 落 的 一 位 药 师 ， 或 者 说 我 曾 经 是 。 我 们 的 首 领 红 云 决 定 带 领 我 们 的 部 落 与 白 人 作 战 ， 为 此 我 和 他 以 及 部 落 里 大 部 分 希 望 开 战 的 族 人 展 开 了 辩 论 。 我 试 图 告 诉 他 们 ,唯 一 的 和 平 途 径 就 是 和 白 人 签 订 协 议 ， 战 争 只 会 为 我 们 的 人 民 带 来 更 多 的 伤 亡 。 
+str_npc16_backstory_b|当 我 还 是 个 小 兔 崽 子 的 时 候 ， 我 就 随 我 的 家 人 从 密 苏 里 迁 移 到 西 部 谋 生 。 刚 刚 抵 达 西 部 ， 我 们 遇 到 了 数 不 清 的 麻 烦 ： 不 断 死 亡 的 牛 只 ， 轮 子 断 裂 的 大 篷 车 ， 霍 乱 ， 更 多 其 他 的 传 染 病 以 及 失 败 的 狩 猎 。 而 且 该 死 的 ， 就 算 我 们 捕 获 了 到 了 猎 物 ， 也 只 能 拿 走 其 中 的 一 点 点 而 已 ！ 最 糟 糕 的 是 ， 那 一 年 我 们 没 有 及 时 播 种 谷 物 ， 之 后 我 们 不 得 不 天 天 忍 受 贫 乏 的 食 物 和 几 乎 是 碗 清 水 的 稀 粥 ！ 我 们 几 乎 可 以 预 见 到 灾 难 的 逼 近 。 
+str_npc17_backstory_b|当 我 的 马 死 掉 之 后 ， 我 不 得 不 亲 自 开 垦 土 地 。 你 应 该 知 道 那 些 人 看 到 这 一 幕 会 乐 成 什 么 样 子 ， 不 过 我 的 老 主 人 却 认 为 这 应 该 作 为 一 个 挨 鞭 子 的 原 因 ， 而 以 往 只 有 在 他 们 让 我 呆 在 奴 隶 队 伍 中 时 才 会 这 样 做 。 他 们 应 该 明 白 ， 如 果 我 变 得 聪 明 的 话 ， 那 将 意 味 着 一 些 人 生 命 的 结 束 。 呃 … … 其 实 我 还 算 是 聪 明 啦 ， 因 为 我 一 个 人 也 没 杀 。 当 战 争 接 近 尾 声 时 ， 我 飞 快 的 逃 离 了 密 苏 里 — — 在 一 颗 致 命 的 子 弹 落 到 我 的 脑 袋 上 之 前 。 
+str_npc18_backstory_b|你 应 该 看 出 来 了 ， 我 正 在 逃 亡 的 路 上 。 现 在 有 四 个 州 都 在 悬 赏 我 的 脑 袋 ， 幸 好 德 克 萨 斯 并 不 是 那 些 悬 赏 我 的 地 方 之 一 ， 呃 … … 起 码 现 在 还 不 是 。 
+str_npc1_backstory_c|我 是 一 个 雇 佣 枪 手 ， 我 想 你 也 许 需 要 一 些 额 外 的 人 手 在 旅 途 中 提 供 一 些 包 括 战 斗 在 内 的 帮 助 ？ 
+str_npc2_backstory_c|铁 路 已 经 完 工 ， 我 现 在 无 处 可 去 ， 我 很 需 要 一 份 工 作 ！ 
+str_npc3_backstory_c|我 是 一 个 需 要 一 份 工 作 的 小 丑 。 
+str_npc4_backstory_c|我 打 小 就 认 为 英 格 兰 是 一 堆 恶 心 的 老 鼠 屎 ， 根 本 不 值 得 不 远 千 里 地 坐 船 过 去 ， 所 以 我 选 择 了 一 张 到 德 克 萨 斯 的 船 票 ， 带 上 我 的 全 部 家 当 准 备 在 这 里 打 出 一 片 新 天 地 。 
+str_npc5_backstory_c|我 刚 刚 从 英 格 兰 结 束 了 我 的 医 学 院 课 程 ， 但 是 我 那 些 真 正 有 效 的 救 护 技 巧 都 是 在 我 漫 游 西 部 的 旅 途 中 学 会 的 。 
+str_npc6_backstory_c|我 拿 起 我 的 手 枪 和 斧 头 — — 在 那 些 该 死 的 野 蛮 人 烧 掉 了 我 的 房 子 和 农 田 之 后 我 只 能 找 到 这 么 个 玩 意 儿 。 
+str_npc7_backstory_c|直 到 最 近 我 都 在 合 众 国 的 远 征 队 中 担 任 侦 察 兵 的 职 务 ， 不 过 现 在 ， 我 从 我 的 职 务 中 被 解 放 出 来 了 。 
+str_npc8_backstory_c|我 从 来 没 有 想 到 过 ， 他 们 竟 然 会 唾 弃 我 无 可 指 责 的 服 役 经 历 ！ 更 糟 糕 的 是 ， 战 争 结 束 后 ， 我 的 部 队 被 解 散 了 ， 我 甚 至 没 有 什 么 东 西 能 证 明 我 的 战 斗 经 历 ， 除 了 我 内 心 对 于 将 我 的 许 多 兄 弟 姐 妹 从 奴 役 中 解 放 出 来 的 骄 傲 ， 我 一 无 所 有 。 
+str_npc9_backstory_c|我 妈 妈 可 没 有 力 气 举 起 大 锤 当 一 名 铁 路 工 人 ， 所 以 她 选 择 做 铁 路 工 人 们 的 厨 师 ， 我 从 懂 事 起 就 一 直 帮 她 工 作 ， 现 在 ， 我 已 经 学 会 了 了 她 所 有 的 本 领 。 
+str_npc10_backstory_c|夜 色 降 临 时 ， 我 偷 偷 摸 进 了 他 们 的 营 地 。 当 时 ， 他 们 的 战 士 们 正 在 庆 祝 ， 而 且 很 多 已 经 喝 得 大 醉 ， 没 有 人 注 意 到 我 。 很 快 就 找 到 了 关 押 我 女 儿 们 的 帐 篷 ， 只 有 两 个 阿 帕 奇 小 鬼 在 看 守 她 们 。 当 我 更 加 接 近 帐 篷 时 ， 他 们 发 现 了 我 ， 一 个 小 子 举 起 斧 头 冲 向 我 ， 然 后 就 被 我 的 砍 刀 开 膛 破 肚 。 可 是 ， 当 我 干 掉 他 时 ， 另 一 个 小 子 已 经 一 只 手 拿 枪 指 着 我 大 女 儿 的 脑 袋 ， 另 一 只 手 用 刀 抵 住 了 我 小 女 儿 的 喉 咙 。 
+str_npc11_backstory_c|因 为 我 的 美 貌 ， 他 们 给 了 我 特 赦 ， 但 同 时 也 把 我 送 给 了 一 个 部 队 的 指 挥 官 。 那 只 狡 猾 的 毒 蛇 自 以 为 他 能 使 我 爱 上 他 ， 之 后 ， 我 们 以 白 人 的 方 式 举 行 了 婚 礼 。 那 天 晚 上 ， 我 的 机 会 来 临 了 ， 当 他 熟 睡 后 ， 我 悄 无 声 息 地 隔 割 开 了 他 的 喉 咙 ， 偷 走 了 他 的 马 ， 趁 夜 色 逃 离 了 那 里 。 
+str_npc12_backstory_c|我 杀 了 数 不 清 的 人 ， 其 中 大 部 分 都 是 些 蛋 蛋 比 大 脑 更 会 思 考 的 蠢 孩 子 。 
+str_npc13_backstory_c|我 的 双 亲 都 因 为 疾 病 而 过 世 ， 之 后 我 不 得 不 离 开 部 落 ， 试 图 自 力 更 生 。 幸 好 ， 一 个 能 既 说 印 第 安 人 语 又 能 说 英 语 的 双 语 人 才 在 这 里 非 常 受 欢 迎 ， 我 经 常 受 雇 作 为 两 边 经 商 或 者 谈 判 的 翻 译 ， 所 以 养 活 自 己 还 是 不 成 问 题 的 。 看 起 来 你 需 要 一 个 翻 译 替 你 处 理 一 些 商 业 事 务 ， 不 是 吗 ？ 
+str_npc14_backstory_c|我 们 猛 犬 斗 士 立 下 神 圣 的 誓 言 要 与 每 一 个 踏 上 我 们 土 地 的 白 人 作 战 。 当 白 人 不 断 地 向 我 们 的 土 地 迁 移 的 时 候 ， 我 们 的 兄 弟 姐 妹 不 断 地 死 亡 — — 我 想 你 已 经 听 说 过 在 沙 河 发 生 的 大 屠 杀 了 。 
+str_npc15_backstory_c|我 的 举 止 太 过 莽 撞 ， 而 我 的 言 论 又 被 他 们 认 为 是 懦 弱 的 表 现 。 就 这 样 ， 因 为 我 的 罪 过 ， 我 被 判 处 流 放 。 我 知 道 红 云 一 定 会 带 着 我 们 的 战 士 与 白 人 交 战 ， 所 以 我 骑 马 向 南 方 行 走 了 很 远 ， 直 到 我 认 不 出 我 究 竟 身 处 何 方 。 我 的 坐 骑 载 着 我 走 过 了 漫 长 的 旅 途 ， 可 终 究 没 有 挺 过 这 一 片 不 毛 之 地 。 
+str_npc16_backstory_c|我 爸 妈 对 于 在 德 克 萨 斯 这 片 土 地 上 展 开 新 生 活 的 前 景 过 于 兴 奋 了 ， 以 至 于 根 本 没 有 发 现 他 们 已 经 把 我 们 带 进 了 那 些 该 死 的 科 曼 奇 人 的 土 地 ！ 之 后 那 帮 杂 种 杀 了 除 我 以 外 的 所 有 人 ！ 而 我 之 所 以 得 救 ， 全 靠 一 只 压 在 我 身 上 的 死 马 给 我 打 了 掩 护 。 而 且 当 地 的 警 卫 团 发 现 了 这 里 的 枪 声 赶 来 营 救 。 他 们 在 我 被 压 死 前 把 我 从 马 身 子 下 面 拽 了 出 来 。 因 为 我 在 这 种 惨 剧 下 任 然 生 存 ， 他 们 戏 称 我 为 “ 灾 星 吉 尔 ” 。 
+str_npc17_backstory_c|我 在 这 里 打 过 一 些 散 工 ， 而 现 在 我 正 要 离 开 这 里 。 至 今 为 止 我 最 喜 欢 的 工 作 就 是 在 铁 路 工 地 上 来 劲 地 挥 动 手 中 的 大 锤 ， 我 曾 见 过 一 些 好 伙 计 们 这 样 工 作 ， 我 从 他 们 身 上 学 会 了 修 筑 铁 路 的 技 术 和 一 些 非 常 棒 的 劳 动 歌 谣 。 那 是 一 段 不 错 的 日 子 ， 虽 然 工 钱 很 少 ， 但 是 总 好 过 做 一 个 出 白 工 的 奴 隶 。 
+str_npc18_backstory_c|就 像 我 刚 才 说 的 那 样 ， 我 赚 的 都 是 些 不 干 净 的 钱 。 现 在 你 应 该 知 道 为 什 么 我 这 么 着 急 要 走 人 了 吧 。 
+str_npc1_backstory_later|我 厌 倦 了 一 成 不 变 直 到 老 死 的 生 活 ， 像 我 这 样 的 绅 士 需 要 一 些 了 不 起 的 冒 险 ！ 
+str_npc2_backstory_later|我 现 在 仍 然 没 有 工 作 ， 而 其 我 身 上 剩 下 的 钱 连 吃 顿 饱 饭 都 不 够 了 ！ 拜 托 ， 我 愿 意 为 你 工 作 ， 请 雇 用 我 ！ 
+str_npc3_backstory_later|我 敢 打 赌 你 一 定 会 喜 欢 我 的 笑 话 。 
+str_npc4_backstory_later|朋 友 ， 我 想 你 应 该 能 理 解 ， 我 和 我 手 中 的 转 管 手 枪 都 快 要 发 疯 了 ！ 
+str_npc5_backstory_later|我 与 他 们 中 的 许 多 人 交 上 了 朋 友 并 从 他 们 身 上 受 益 良 多 ， 可 我 发 现 当 地 人 实 在 是 非 常 贫 穷 。 可 是 我 也 好 不 到 哪 里 去 ， 我 甚 至 没 有 足 够 的 钱 帮 他 们 买 到 一 些 迫 切 需 要 的 手 术 工 具 和 常 用 药 品 。 
+str_npc6_backstory_later|我 发 誓 我 要 杀 死 我 遇 到 的 第 一 个 印 第 安 人 ， 你 要 不 要 跟 我 一 起 来 ?
+str_npc7_backstory_later|很 高 兴 再 次 见 到 你 。 如 果 你 需 要 一 名 侦 察 兵 的 话 ， 我 随 时 乐 意 为 你 服 务 。 
+str_npc8_backstory_later|嗨 ， 我 们 又 见 面 了 。 你 看 起 来 需 要 一 个 百 发 百 中 的 神 枪 手 ， 要 听 听 我 在 另 外 一 场 仗 中 的 神 勇 表 现 吗 ？ 
+str_npc9_backstory_later|你 好 啊 先 生 ！ 想 尝 尝 我 绝 妙 的 厨 艺 吗 ？ 
+str_npc10_backstory_later|我 还 在 继 续 我 的 复 仇 ， 我 要 尽 我 所 能 ， 杀 死 尽 可 能 多 的 印 第 安 人 。 
+str_npc11_backstory_later|很 高 兴 再 次 见 到 你 。 迈 · 维 斯 · 安 感 觉 到 了 围 绕 在 你 身 边 的 死 亡 气 息 ， 看 到 了 那 些 痛 苦 的 灵 魂 ， 这 可 真 令 人 倍 加 愉 快 。 
+str_npc12_backstory_later|嗨 ， 我 们 又 见 面 了 ！ 你 看 ， 我 仍 然 在 想 办 法 离 开 这 个 地 方 。 
+str_npc13_backstory_later|嗨 ， 你 好 。 这 次 你 是 来 找 我 帮 忙 还 是 继 续 取 笑 我 的 长 相 ?
+str_npc14_backstory_later|朋 友 ， 你 考 虑 过 我 之 前 的 提 议 了 吗 ？ 
+str_npc15_backstory_later|祝 你 健 康 ， {playername}。 你 是 来 寻 求 我 的 教 导 的 吗 ？ 
+str_npc16_backstory_later|我 们 又 见 面 了 ， 伙 计 。 看 来 我 的 运 气 真 的 正 在 变 好 ,想 雇 个 帮 手 吗 ？ 
+str_npc17_backstory_later|又 见 面 啦 ， {playername}。 需 要 我 帮 忙 吗 ？ 
+str_npc18_backstory_later|你 好 ， {playername}。 没 想 到 还 能 碰 到 你 。 
+str_npc1_backstory_response_1|听 起 来 你 会 对 我 的 旅 程 有 所 帮 助 ， 好 吧 ， 只 要 你 的 枪 法 有 你 声 称 的 一 半 那 么 好 ， 你 就 被 雇 佣 了 。 
+str_npc2_backstory_response_1|我 想 我 可 以 给 你 提 供 一 份 工 作 ， 你 懂 怎 么 战 斗 吗 ？ 
+str_npc3_backstory_response_1|我 想 一 个 小 丑 大 概 可 能 也 许 应 该 会 在 战 场 的 某 方 面 会 很 有 帮 助 的 。 
+str_npc4_backstory_response_1|好 吧 ， 朋 友 。 我 不 介 意 再 雇 一 个 帮 手 ， 假 如 这 个 帮 手 有 一 手 好 枪 法 的 话 。 
+str_npc5_backstory_response_1|好 吧 ， 瓦 尔 先 生 … … 不 ， 瓦 尔 医 生 — — 我 能 叫 你 瓦 尔 吗 ？ 我 想 问 问 你 的 枪 法 是 不 是 和 你 的 医 术 一 样 棒 ？ 
+str_npc6_backstory_response_1|不 错 ， 你 这 样 的 人 可 以 在 我 的 队 伍 里 派 上 用 场 。 
+str_npc7_backstory_response_1|嗯 … … 
+str_npc8_backstory_response_1|啊 ， 一 个 理 想 主 义 者 。 
+str_npc9_backstory_response_1|嗯 … … ， 听 起 来 真 不 错 ， 不 过 除 了 爱 尔 兰 菜 你 还 会 做 别 的 吗 ？ 
+str_npc10_backstory_response_1|接 下 来 发 生 了 什 么 ？ 
+str_npc11_backstory_response_1|我 想 我 应 该 给 你 一 个 热 情 的 拥 抱 。 
+str_npc12_backstory_response_1|既 然 事 情 已 经 这 样 了 ， 你 要 怎 么 办 呢 ， 吉 姆 ？ 
+str_npc13_backstory_response_1|我 可 以 流 畅 的 的 跟 印 第 安 人 交 谈 ， 不 过 我 仍 然 乐 意 雇 一 个 有 力 的 帮 手 。 
+str_npc14_backstory_response_1|是 的 ， 我 听 说 过 。 我 感 到 很 遗 憾 ， 黑 壶 酋 长 是 夏 安 族 的 一 位 伟 大 了 领 袖 ， 很 遗 憾 你 们 失 去 了 他 。 
+str_npc15_backstory_response_1|听 起 来 你 似 乎 没 有 其 他 的 选 择 。 
+str_npc16_backstory_response_1|吉 尔 ， 你 的 故 事 真 是 太 他 妈 恐 怖 了 。 
+str_npc17_backstory_response_1|是 的 ， 我 想 你 说 的 没 错 。 
+str_npc18_backstory_response_1|再 告 诉 我 一 些 。 
+str_npc1_backstory_response_2|抱 歉 ， 大 肉 头 。 我 们 不 希 望 被 一 个 暴 饮 暴 食 的 肉 球 拖 慢 行 军 速 度 。 如 果 你 不 想 被 人 射 杀 的 话 ， 还 是 快 点 回 到 东 部 去 吧 。 
+str_npc2_backstory_response_2|抱 歉 ， 中 国 朋 友 ， 但 是 我 不 感 兴 趣 ， 再 见 。 
+str_npc3_backstory_response_2|得 了 吧 你 。 
+str_npc4_backstory_response_2|抱 歉 ， 伙 计 ， 但 我 不 感 兴 趣 。 
+str_npc5_backstory_response_2|抱 歉 ， 医 生 ， 下 次 再 说 吧 。 
+str_npc6_backstory_response_2|你 是 一 个 该 死 的 蠢 货 ！ 
+str_npc7_backstory_response_2|恩 ， 你 对 我 没 什 么 用 处 。 
+str_npc8_backstory_response_2|我 知 道 你 想 干 什 么 。 我 对 此 不 感 兴 趣 。 
+str_npc9_backstory_response_2|抱 歉 ， 我 只 要 有 马 铃 薯 泥 就 够 满 足 了 。 
+str_npc10_backstory_response_2|如 果 我 需 要 一 个 睡 前 故 事 ， 我 一 定 会 来 找 你 的 。 再 见 。 
+str_npc11_backstory_response_2|这 就 是 我 离 开 的 原 因 ！ 再 见 ！ 
+str_npc12_backstory_response_2|哦 ， 天 啊 ！ 我 想 我 看 到 又 一 个 挑 战 者 冲 你 走 了 过 来 ， 我 还 是 先 找 掩 护 吧 ！ 
+str_npc13_backstory_response_2|我 不 这 么 想 ， 罗 密 欧 ， 你 他 妈 丑 的 过 头 了 ！ 
+str_npc14_backstory_response_2|我 当 然 听 说 过 ， 那 可 是 合 众 国 部 队 的 一 次 光 荣 胜 利 ....有 缘 再 见 吧 。 
+str_npc15_backstory_response_2|我 想 是 的 ， 祝 你 好 运 吧 。 
+str_npc16_backstory_response_2|啊 … … （ 打 呵 欠  ） 
+str_npc17_backstory_response_2|你 知 道 吗 ？ 我 见 到 没 有 教 养 的 人 就 想 把 他 活 活 掐 死 ， 为 了 你 的 安 全 ， 你 还 是 离 我 远 点 好 。 
+str_npc18_backstory_response_2|我 得 走 了 ， 抱 歉 。 
+str_npc1_signup|啊 ， 先 生 ， 这 可 真 是 个 好 消 息 ！ 
+str_npc2_signup|我 以 前 用 手 斧 杀 过 人 ， 请 相 信 我 ， 我 会 干 掉 所 有 给 你 添 麻 烦 的 家 伙 ！ 
+str_npc3_signup|啊 哈 ， 你 让 我 欣 喜 若 狂 ！ 
+str_npc4_signup|太 棒 了 ， 朋 友 。 我 在 一 个 本 迪 戈 的 条 子 手 里 搞 到 了 这 把 枪 ， 只 要 有 他 在 我 会 成 为 你 非 常 有 用 的 帮 手 。 
+str_npc5_signup|当 然 ， 我 曾 经 用 我 的 武 器 猎 杀 过 野 牛 和 鹿 。 你 知 道 ， 在 西 部 越 来 越 难 搞 到 吃 的 了 ， 所 以 我 常 常 出 去 打 猎 。 
+str_npc6_signup|死 的 ， 我 现 在 做 任 何 事 情 都 没 有 动 力 ， 仅 仅 是 在 四 周 漫 无 目 的 地 闲 逛 ， 考 虑 要 不 要 在 给 自 己 的 脑 门 上 来 一 枪 。 
+str_npc7_signup|我 必 须 养 活 自 己 ， 但 是 除 了 侦 察 技 巧 外 我 就 没 有 别 的 谋 生 技 能 了 。 
+str_npc8_signup|但 是 理 想 没 法 填 饱 我 的 肚 子 。 
+str_npc9_signup|噢 ， 当 然 ！ 我 的 厨 艺 绝 对 没 的 说 ， 而 且 我 保 证 每 个 人 都 会 喜 欢 我 做 的 菜 ！ 有 什 么 能 比 一 个 世 界 著 名 的 厨 师 更 能 在 行 军 中 激 励 队 伍 的 士 气 呢 ？ 
+str_npc10_signup|那 个 阿 帕 奇 畜 生 开 枪 杀 死 了 我 的 大 女 儿 ， 我 没 有 动 一 下 ， 毕 竟 我 的 小 女 儿 的 命 还 在 他 的 手 上 。 然 后 … … 然 后 那 个 禽 兽 割 开 了 我 小 女 儿 的 喉 咙 ！ 我 发 狂 地 奔 向 他 ， 用 尽 全 身 力 量 砍 掉 了 他 肮 脏 的 脑 袋 ！ 愿 天 主 诅 咒 所 有 该 死 的 的 阿 帕 奇 人 ！ 
+str_npc11_signup|现 在 我 一 无 所 有 ， 除 了 胸 中 熊 熊 燃 烧 的 恨 意 。 在 我 的 余 生 ， 我 将 让 其 他 人 感 受 无 穷 的 痛 苦 ， 正 如 伟 大 意 志 施 加 在 我 身 上 的 那 样 。 
+str_npc12_signup|啊 ， 见 鬼 ！ 让 我 说 完 ！ 我 请 求 你 给 我 一 个 机 会 让 我 在 被 杀 前 摆 脱 这 种 空 虚 的 生 活 。 我 不 在 乎 你 要 我 做 什 么 ， 只 要 不 是 打 牌 和 杀 人 就 行 ！ 
+str_npc13_signup|太 好 了 ， 我 会 找 到 其 他 帮 助 你 的 方 法 的 ， 你 就 瞧 好 吧 。 
+str_npc14_signup|是 的 ， 除 非 我 们 现 在 就 开 始 行 动 ， 不 然 终 有 一 天 同 样 的 命 运 也 会 降 临 在 你 和 你 的 部 落 身 上 。 无 论 你 生 活 在 沙 漠 ， 平 原 ， 还 是 大 海 都 无 法 避 免 ， 那 些 白 人 的 贪 欲 永 无 止 境 。 
+str_npc15_signup|我 无 法 在 我 的 人 民 之 间 生 活 ， 我 也 无 法 在 这 里 生 存 下 来 。 这 就 是 为 什 么 我 现 在 被 称 为 泪 眼 。 
+str_npc16_signup|那 些 警 卫 团 的 巡 警 是 我 见 过 的 最 好 的 人 ， 他 们 教 会 我 怎 么 骑 马 和 放 牧 ， 还 有 怎 么 像 男 人 一 样 喝 酒 ， 打 架 和 骂 娘 。 
+str_npc17_signup|如 今 我 随 着 铁 路 的 修 筑 来 到 了 西 部 ， 但 我 还 没 有 在 这 附 近 定 居 下 来 ， 我 承 认 这 里 比 我 想 象 的 要 更 具 野 性 。 当 我 来 到 这 里 之 前 ， 我 还 以 为 人 们 称 这 里 “ 狂 野 ” 是 言 过 其 实 呢 。 
+str_npc18_signup|我 曾 经 在 北 方 的 军 队 待 过 ， 不 过 我 最 终 逃 离 了 军 队 。 无 聊 的 军 营 生 活 让 我 快 要 发 疯 了 。 
+str_npc1_signup_2|我 知 道 我 不 应 该 在 第 一 次 见 面 时 就 像 你 提 出 这 样 的 请 求 ， 但 是 我 的 钱 都 花 到 去 妓 院 找 乐 上 了 … … 
+str_npc2_signup_2|我 对 工 程 和 建 筑 了 如 指 掌 ！ 只 要 你 给 我 一 把 枪 ， 我 也 能 成 为 一 个 优 秀 的 枪 手 ！ 
+str_npc3_signup_2|我 是 个 小 丑 ， 不 过 我 的 阳 伞 就 是 把 枪 。 
+str_npc4_signup_2|那 么 你 怎 么 看 ， 朋 友 ？ 
+str_npc5_signup_2|你 仍 然 对 我 的 医 术 感 兴 趣 吗 ？ 
+str_npc6_signup_2|我 发 誓 ， 总 有 一 天 我 会 真 的 干 掉 我 自 己 。 
+str_npc7_signup_2|我 比 任 何 人 都 了 解 这 片 土 地 ， 而 且 你 会 发 现 在 战 斗 中 我 也 是 一 个 熟 练 的 战 士 。 
+str_npc8_signup_2|我 已 经 手 头 紧 张 很 久 了 ， 但 在 这 里 我 始 终 找 不 到 一 个 人 能 谈 谈 这 件 事 。 如 果 你 有 意 ， 我 可 以 为 你 工 作 。 
+str_npc9_signup_2|而 且 你 要 知 道 ， 我 不 只 在 厨 艺 一 项 技 巧 上 上 世 界 闻 名 ， 你 明 白 吗 ？ 只 要 我 陪 你 一 晚 ， 你 一 定 会 明 白 我 所 言 不 虚 … … 
+str_npc10_signup_2|村 落 里 的 阿 帕 奇 战 士 们 听 到 了 枪 声 ， 于 是 我 赶 在 他 们 追 来 我 之 前 逃 离 了 他 们 的 营 地 ， 尽 管 吃 了 追 兵 的 几 发 子 弹 和 弓 箭 ， 幸 好 都 没 有 击 中 要 害 。 最 后 ， 我 是 跳 进 了 河 水 才 得 以 逃 脱 。 我 在 沙 漠 里 行 走 了 好 几 天 ， 用 仙 人 掌 的 尖 刺 来 让 我 对 痛 苦 感 到 麻 木 ， 在 梦 中 我 听 到 有 人 对 我 说 话 ， 那 个 声 音 告 诉 我 ， 我 将 要 用 我 的 余 生 杀 死 每 一 个 被 诅 咒 的 印 第 安 人 。 
+str_npc11_signup_2|作 为 我 部 落 的 最 后 一 名 幸 存 者 ， 我 要 让 我 们 的 敌 人 感 受 到 我 们 的 愤 怒 ！ 我 是 一 个 亡 魂 ， 是 一 把 在 夜 晚 复 仇 的 毒 刃 ！ 
+str_npc12_signup_2|现 在 ， 除 了 杀 人 之 外 我 还 学 会 了 许 多 其 他 的 技 能 。 比 如 说 我 对 威 士 忌 的 丰 富 知 识 ！ 我 还 能 准 确 的 分 辨 出 20种 不 同 的 仙 人 掌 。 好 吧 ， 或 许 这 个 技 能 没 什 么 用 … … 
+str_npc13_signup_2|我 不 是 很 了 解 怎 么 使 用 步 枪 ， 但 是 我 学 得 很 快 。 因 为 我 是 一 个 体 面 的 商 人 ， 所 以 我 对 长 途 行 进 和 探 险 很 有 心 得 ， 而 且 当 需 要 时 ， 我 的 飞 刀 功 夫 是 百 发 百 中 的 。 
+str_npc14_signup_2|请 让 我 加 入 你 ， 我 对 战 斗 得 心 应 手 ， 尤 其 是 在 对 白 人 的 战 斗 中 ， 我 知 道 怎 样 才 能 用 最 小 的 损 失 取 得 最 大 的 战 果 。 
+str_npc15_signup_2|我 是 一 个 明 智 且 自 尊 的 人 ， 我 能 给 那 些 愿 意 听 我 教 导 的 人 们 提 供 很 多 有 用 的 建 议 。 
+str_npc16_signup_2|但 是 自 从 我 幼 年 的 那 次 意 外 之 后 ， 我 的 运 气 就 糟 得 像 一 堆 狗 屎 ！ 我 身 边 的 人 都 因 为 恐 怖 的 事 故 而 死 去 ， 而 我 却 总 是 毫 发 无 损 。 而 我 真 的 没 有 什 么 见 鬼 的 预 感 ， 我 保 证 。 到 了 今 天 ， 警 卫 团 所 有 的 人 因 为 我 身 上 该 死 的 诅 咒 而 死 与 各 种 事 故 。 不 过 也 正 因 为 这 样 ， 有 一 件 事 是 我 能 够 确 认 的 ， 或 许 你 不 会 相 信 ， 但 是 我 无 论 如 何 都 不 会 被 子 弹 击 中 。 这 也 是 你 雇 用 我 的 一 个 好 处 。 
+str_npc17_signup_2|我 在 找 一 件 工 钱 稳 定 且 丰 厚 的 工 作 ， 可 是 一 直 没 有 这 样 的 机 会 。 如 果 我 能 挥 舞 我 的 大 锤 ， 我 会 感 到 很 开 心 的 ， 你 有 什 么 类 似 的 工 作 给 我 吗 ？ 
+str_npc18_signup_2|现 在 我 做 的 事 和 以 前 在 谢 尔 曼 的 部 队 里 做 的 没 什 么 两 样 ， 只 不 过 换 成 用 我 自 己 的 方 式 来 解 决 罢 了 。 呃 ， 你 需 要 一 个 快 枪 手 为 你 工 作 吗 ？ 
+str_npc1_signup_response_1|哦 ， 是 吗 … … 
+str_npc2_signup_response_1|很 好 ， 你 被 雇 佣 了 。 
+str_npc3_signup_response_1|你 射 击 时 阳 伞 不 会 妨 碍 到 你 的 ， 对 吧 ？ 
+str_npc4_signup_response_1|我 会 雇 佣 你 的 。 
+str_npc5_signup_response_1|当 然 啦 ！ 
+str_npc6_signup_response_1|你 正 是 我 要 找 的 人 。 加 入 我 的 部 队 为 我 作 战 怎 么 样 ？ 
+str_npc7_signup_response_1|听 起 来 不 错 嘛 。 
+str_npc8_signup_response_1|哈 ， 你 的 肚 子 叫 得 可 真 响 ， 那 么 你 能 给 我 绑 上 什 么 忙 ？ 
+str_npc9_signup_response_1|呃 … … 你 只 要 做 好 厨 师 的 本 分 就 行 了 … … 
+str_npc10_signup_response_1|哇 哦 ， 很 好 ， 如 果 你 加 入 我 的 话 ， 印 第 安 人 要 杀 多 少 有 多 少 。 
+str_npc11_signup_response_1|嗯 … … 好 的 ， 你 可 以 加 入 我 的 部 队 ， 但 是 千 万 别 睡 在 我 旁 边 。 
+str_npc12_signup_response_1|我 不 能 保 证 在 我 的 队 伍 里 你 不 用 杀 人 ， 但 是 起 码 你 不 会 再 见 到 牌 桌 了 ， 如 何 ？ 
+str_npc13_signup_response_1|很 好 ， 罗 密 欧 ， 欢 迎 你 的 加 入 ， 你 想 要 多 少 报 酬 ？ 
+str_npc14_signup_response_1|欢 迎 你 ， 我 们 会 一 起 让 那 些 白 人 见 识 到 什 么 才 叫 做 真 正 的 大 屠 杀 ！ 
+str_npc15_signup_response_1|吧 ， 你 要 我 帮 你 做 些 什 么 。 
+str_npc16_signup_response_1|我 很 怀 疑 你 所 谓 的 刀 枪 不 入 的 真 实 性 ， 但 是 那 他 妈 的 又 有 什 么 关 系 ？ 让 事 实 告 诉 我 们 你 说 的 到 底 是 真 是 假 吧 。 
+str_npc17_signup_response_1|太 好 了 ， 你 这 样 的 大 块 头 对 我 很 有 用 。 
+str_npc18_signup_response_1|当 然 需 要 ， 欢 迎 。 
+str_npc1_signup_response_2|你 说 得 够 多 了 ， 你 这 势 利 眼 ！ 
+str_npc2_signup_response_2|抱 歉 ， 中 国 人 ， 但 是 你 的 技 能 听 起 来 对 我 一 点 用 处 都 没 有 。 
+str_npc3_signup_response_2|额 ， 我 觉 得 让 一 个 小 丑 那 枪 挺 好 笑 的 .....你 觉 得 呢 ？ 
+str_npc4_signup_response_2|我 想 还 是 以 后 再 说 吧 。 
+str_npc5_signup_response_2|我 更 需 要 一 个 真 正 的 战 地 医 生 ， 而 不 是 一 个 背 着 包 绷 带 的 猎 鹿 人 。 
+str_npc6_signup_response_2|别 给 我 阻 止 你 的 机 会 。 
+str_npc7_signup_response_2|我 不 想 再 增 加 一 个 四 处 树 敌 的 队 友 ， 我 自 己 的 敌 人 都 快 应 付 不 来 了 。 
+str_npc8_signup_response_2|不 用 了 ， 我 已 经 找 到 我 需 要 的 伙 计 了 。 
+str_npc9_signup_response_2|我 觉 得 我 对 食 物 没 什 么 要 求 ， 再 见 。 
+str_npc10_signup_response_2|你 的 精 神 有 点 混 乱 了 ， 兄 弟 ， 再 见 。 
+str_npc11_signup_response_2|我 说 ， 你 是 不 是 有 点 太 疯 狂 了 。 
+str_npc12_signup_response_2|我 帮 不 了 你 ， 伙 计 ， 继 续 享 受 你 的 威 名 吧 。 
+str_npc13_signup_response_2|我 想 在 你 说 话 的 时 候 我 在 你 的 牙 齿 上 看 到 了 一 只 甲 虫 … … 我 靠 ， 我 受 不 了 了 。 
+str_npc14_signup_response_2|我 觉 得 我 是 一 个 很 容 易 被 好 战 分 子 影 响 的 人 ， 而 我 不 想 这 样 ， 再 见 。 
+str_npc15_signup_response_2|抱 歉 ， 我 需 要 一 些 更 加 好 战 ， 更 加 勇 猛 的 人 。 
+str_npc16_signup_response_2|我 认 识 的 最 后 一 个 号 称 刀 枪 不 入 的 哥 们 儿 在 向 他 的 士 兵 展 示 他 的 救 命 灵 药 时 挂 掉 了 。 谢 谢 ， 我 不 感 兴 趣 。 
+str_npc17_signup_response_2|抱 歉 ， 老 兄 ， 你 绝 不 会 想 参 与 到 我 做 的 那 些 工 作 中 的 。 
+str_npc18_signup_response_2|不 ， 我 不 需 要 ， 再 见 。 
+str_npc1_payment|那 么 … … 能 麻 烦 您 帮 我 付 清 这 份 账 单 吗 ？ 先 生 ， 这 只 会 花 掉 您 10美 元 而 已 ， 而 且 如 果 不 是 您 无 论 从 任 何 意 义 上 来 说 都 是 一 个 真 正 的 ， 了 不 起 的 绅 士 的 话 ， 我 是 无 论 如 何 不 敢 麻 烦 您 的 。 
+str_npc2_payment|是 的 ！ 我 想 要 工 作 ！ 只 要 两 美 元 ！ 
+str_npc3_payment|你 觉 得 我 怎 么 样 才 能 不 让 血 迹 沾 到 我 的 小 丑 服 上 呢 ？ 天 哪 。 所 以 你 想 不 想 进 去 ？ 快 来 吧 ， 门 票 是 两 美 元 。 
+str_npc4_payment|还 有 最 后 一 件 事 ， 朋 友 。 我 身 上 的 钱 差 不 多 都 用 光 了 ， 你 能 在 我 的 薪 水 里 先 预 支 几 美 元 给 我 吗 ？ 
+str_npc5_payment|稍 等 一 下 ， 在 我 们 出 发 之 前 ， 我 得 告 诉 你 一 件 事 ： 我 已 经 一 文 不 名 了 ， 我 需 要 最 少 10美 元 来 补 充 足 够 的 药 品 和 手 术 工 具 。 
+str_npc6_payment|语 言 没 办 法 那 么 容 易 说 服 我 ， 不 过 有 6美 元 的 话 我 将 对 你 敞 开 我 的 心 灵 。 
+str_npc7_payment|只 要 有 6美 元 的 订 金 和 一 份 固 定 的 薪 水 ， 我 能 把 你 带 到 这 片 土 地 上 的 任 何 地 方 。 
+str_npc8_payment|只 要 拿 出 8美 元 ， 你 就 能 拿 到 一 张 见 识 北 方 联 邦 秘 密 武 器 本 事 的 贵 宾 票 ， 你 意 下 如 何 ？ 
+str_npc9_payment|哎 呀 … … 你 真 是 和 外 表 一 样 不 解 风 情 ， 不 过 我 绝 不 会 为 此 而 抱 怨 的 。 另 外 ， 要 我 加 入 你 的 队 伍 成 为 首 席 大 厨 的 话 ， 请 先 付 给 我 4美 元 当 做 我 的 第 一 份 工 资 和 购 买 必 需 的 调 味 品 的 开 销 。 
+str_npc10_payment|我 是 一 个 专 门 猎 杀 印 第 安 人 的 猎 手 ， 我 的 价 钱 可 不 便 宜 ， 不 过 ， 考 虑 到 我 渴 望 能 在 你 的 队 伍 里 得 到 杀 光 那 些 印 第 安 人 的 机 会 ， 我 会 给 你 打 个 折 — — 4美 元 订 金 怎 么 样 ？ 
+str_npc11_payment|我 不 需 要 什 么 奖 赏 ， 但 是 出 于 个 人 原 因 ， 我 还 是 希 望 你 给 我 一 美 元 作 为 我 们 契 约 的 证 明 。 不 管 有 再 多 的 钱 ， 我 仍 然 一 无 所 有 ， 灵 魂 空 虚 ， 只 有 敌 人 的 鲜 血 才 能 让 我 得 到 满 足 和 快 慰 。 
+str_npc12_payment|哇 哦 ， 这 个 消 息 真 是 太 令 人 振 奋 了 ！ 现 在 我 还 需 要 一 点 订 金 来 还 清 我 最 近 的 一 点 点 债 务 ， 只 要 4美 元 ， 我 还 会 附 赠 你 一 份 签 名 ， 不 错 吧 ， 伙 计 ？ 
+str_npc13_payment|考 虑 到 你 并 不 需 要 我 的 翻 译 本 领 ， 我 很 难 精 确 地 判 断 出 合 理 的 薪 资 水 平 … … 那 么 ， 3美 元 的 订 金 和 一 份 视 我 表 现 而 定 的 浮 动 工 资 怎 么 样 ？ 
+str_npc14_payment|就 这 么 说 定 了 ， 我 为 你 提 供 帮 助 的 报 酬 只 要 能 让 我 买 到 足 够 的 弓 箭 来 消 灭 我 们 的 敌 人 就 行 。 
+str_npc15_payment|我 需 要 食 物 和 武 器 来 保 护 我 自 己 ， 除 此 以 外 我 别 无 所 求 。 
+str_npc16_payment|哇 哦 ！ 太 棒 了 ！ 那 么 你 能 给 我 8美 元 买 点 威 士 忌 解 渴 吗 ？ 我 现 在 简 直 就 是 一 块 被 一 年 中 最 毒 辣 的 日 头 晒 得 有 石 头 那 么 硬 的 爬 虫 大 便 。 
+str_npc17_payment|好 的 ， 我 不 知 道 你 会 让 我 干 什 么 ， 但 我 会 听 你 的 命 令 的 。 那 么 3美 元 的 工 钱 怎 么 样 ,很 公 平 吧 ？ 
+str_npc18_payment|只 要 你 声 音 不 要 太 大 ， 只 要 花 几 美 元 ， 我 并 不 介 意 你 告 诉 我 该 做 什 么 。 先 给 六 美 元 怎 么 样 ？ 
+str_npc1_payment_response|当 然 没 问 题 了 ， 查 理 ， 我 马 上 帮 你 付 清 。 （ 笑 ） 
+str_npc2_payment_response|好 吧 ， 但 你 最 好 非 常 擅 长 建 造 东 西 。 
+str_npc3_payment_response|一 张 票 ， 谢 谢 。 
+str_npc4_payment_response|当 然 没 问 题 ， 我 身 上 有 大 把 的 票 子 。 
+str_npc5_payment_response|我 希 望 这 些 支 出 物 有 所 值 。 
+str_npc6_payment_response|拿 着 这 笔 钱 ， 在 我 手 下 可 别 成 天 想 着 自 杀 了 。 
+str_npc7_payment_response|你 被 雇 佣 了 ， 但 是 小 心 点 ， 别 把 我 也 变 成 你 的 敌 人 。 
+str_npc8_payment_response|既 然 你 都 这 么 说 了 ， 我 又 怎 么 能 拒 绝 呢 ？ 欢 迎 入 伙 。 
+str_npc9_payment_response|很 好 ， 就 让 我 们 见 识 一 下 你 的 手 艺 吧 。 
+str_npc10_payment_response|听 起 来 堪 称 完 美 。 欢 迎 入 伙 ， 帕 布 罗 。 
+str_npc11_payment_response|成 交 ， 现 在 磨 好 你 的 匕 首 ， 你 会 用 得 到 它 的 。 
+str_npc12_payment_response|成 交 ， 不 过 签 名 你 还 是 自 己 留 着 吧 。 
+str_npc13_payment_response|很 好 ， 很 高 兴 你 能 加 入 我 们 ， 罗 密 欧 。 
+str_npc14_payment_response|很 好 ， 我 想 2美 元 应 该 就 足 够 了 吧 ？ 去 把 你 的 箭 袋 装 满 ， 我 们 会 在 镇 子 的 出 口 等 你 的 。 
+str_npc15_payment_response|这 里 是 你 要 的 钱 ， 去 买 你 要 的 东 西 吧 ， 欢 迎 加 入 。 
+str_npc16_payment_response|烈 酒 和 子 弹 ， 不 错 嘛 。 拿 着 这 些 钱 吧 ， 但 是 不 许 喝 太 多 威 士 忌 ， 我 们 要 出 发 了 。 
+str_npc17_payment_response|非 常 公 平 ， 拿 着 你 的 钱 ， 让 我 们 瞧 瞧 你 的 本 事 吧 。 
+str_npc18_payment_response|当 然 ， 欢 迎 加 入 。 
+str_npc1_morality_speech|唉 — — 老 大 。 请 不 要 把 这 往 坏 处 想 ， 但 这 是 艰 难 时 期 而 我 们 {s21}也 过 分 了 一 点 。 以 后 三 思 一 下 ， 长 官 ， 如 果 你 不 介 意 我 所 说 的 。 
+str_npc2_morality_speech|我 一 点 也 不 喜 欢 我 们 {s21}， 请 别 再 这 样 了 ， 否 则 我 会 感 到 愤 怒 ！ 
+str_npc3_morality_speech|你 可 能 已 经 知 道 这 一 点 ， 但 是 小 丑 讨 厌 {s21}！ 
+str_npc4_morality_speech|朋 友 ， 我 真 的 不 是 一 个 喜 欢 {s21}的 人 ， 我 希 望 我 们 以 后 再 也 不 要 做 这 种 事 。 
+str_npc5_morality_speech|我 真 的 不 是 一 个 喜 欢 {s21}的 人 ， 要 我 说 的 话 ， 最 好 以 后 我 们 再 也 不 要 干 这 种 事 了 。 
+str_npc6_morality_speech|别 再 他 妈 的 {s21}了 ！ 永 远 ！ 
+str_npc7_morality_speech|伟 大 意 志 不 喜 欢 {s21}， 你 明 白 吗 ？ 
+str_npc8_morality_speech|当 我 们 {s21}时 ， 我 难 以 克 制 我 自 己 。 我 在 战 争 中 已 经 见 够 了 这 种 场 面 ， 而 我 再 也 不 想 看 到 它 了 ！ 
+str_npc9_morality_speech|我 讨 厌 {s21}， 它 甚 至 令 我 食 欲 全 消 。 
+str_npc10_morality_speech|我 讨 厌 {s21}， 我 宁 愿 去 多 杀 几 个 印 第 安 杂 碎 。 
+str_npc11_morality_speech|我 对 {s21}没 有 一 点 兴 趣 ， 它 对 我 的 部 落 来 是 不 光 彩 的 。 
+str_npc12_morality_speech|你 得 知 道 ， 我 对 {s21}没 有 一 点 兴 趣 ， 为 什 么 你 不 停 止 干 这 种 该 死 的 事 呢 ？ 
+str_npc13_morality_speech|我 很 明 确 的 告 诉 你 ， {s21}简 直 令 我 作 呕 。 
+str_npc14_morality_speech|我 们 为 什 么 要 把 我 们 的 时 间 浪 费 在 {s21}上 ？ 如 果 去 和 白 人 作 战 不 是 更 好 吗 ？ 
+str_npc15_morality_speech|我 已 经 说 过 很 多 次 {s21}并 不 是 一 个 明 智 的 选 择 ， 我 们 还 有 更 好 的 方 法 。 
+str_npc16_morality_speech|真 该 死 ， 看 在 天 主 的 蛋 蛋 的 份 上 ， 我 他 妈 恨 死 {s21}了 ！ 你 该 不 会 是 想 逼 我 发 狂 吧 ？ 
+str_npc17_morality_speech|我 在 我 的 人 生 中 已 经 见 过 很 多 恶 心 的 事 情 了 ， 但 是 你 要 知 道 ， {s21}是 我 决 不 能 忍 受 的 。 
+str_npc18_morality_speech|我 在 我 的 人 生 中 已 经 见 过 很 多 恶 心 的 事 情 了 ， 但 是 你 要 知 道 ， {s21}是 我 决 不 能 忍 受 的 。 
+str_npc1_2ary_morality_speech|老 板 — — 如 你 所 知 ， 如 果 我 们 {s21}我 一 点 问 题 都 没 有 。 为 明 天 的 战 斗 而 活 着 让 我 觉 得 很 有 意 义 。 
+str_npc2_2ary_morality_speech|我 又 开 始 干 着 我 的 新 工 作 ！ {s21}让 我 很 开 心 ！ 
+str_npc3_2ary_morality_speech|小 丑 非 常 享 受 {s21}。 
+str_npc4_2ary_morality_speech|伙 计 ， 他 妈 的 ， 我 们 得 做 更 多 {s21}！ 这 真 是 太 他 妈 爽 了 ！ 
+str_npc5_2ary_morality_speech|我 认 为 {s21}的 决 定 是 正 确 的 做 法 ， 并 且 我 支 持 你 的 判 断 。 
+str_npc6_2ary_morality_speech|别 再 他 妈 的 {s21}了 ！ 永 远 ！ 
+str_npc7_2ary_morality_speech|伟 大 意 志 不 喜 欢 {s21}， 你 明 白 吗 ？ 
+str_npc8_2ary_morality_speech|当 我 们 {s21}时 ， 我 难 以 克 制 我 自 己 。 我 在 战 争 中 已 经 见 够 了 这 种 场 面 ， 而 我 再 也 不 想 看 到 它 了 ！ 
+str_npc9_2ary_morality_speech|我 讨 厌 {s21}， 它 甚 至 令 我 食 欲 全 消 。 
+str_npc10_2ary_morality_speech|我 讨 厌 {s21}， 我 宁 愿 去 多 杀 几 个 印 第 安 杂 碎 。 
+str_npc11_2ary_morality_speech|我 对 {s21}没 有 一 点 兴 趣 ， 它 对 我 的 部 落 来 是 不 光 彩 的 。 
+str_npc12_2ary_morality_speech|你 得 知 道 ， 我 对 {s21}没 有 一 点 兴 趣 ， 为 什 么 你 不 停 止 干 这 种 该 死 的 事 呢 ？ 
+str_npc13_2ary_morality_speech|我 很 明 确 的 告 诉 你 ， {s21}简 直 令 我 作 呕 。 
+str_npc14_2ary_morality_speech|我 们 为 什 么 要 把 我 们 的 时 间 浪 费 在 {s21}上 ？ 如 果 去 和 白 人 作 战 不 是 更 好 吗 ？ 
+str_npc15_2ary_morality_speech|我 已 经 说 过 很 多 次 {s21}并 不 是 一 个 明 智 的 选 择 ， 我 们 还 有 更 好 的 方 法 。 
+str_npc16_2ary_morality_speech|真 该 死 ， 看 在 天 主 的 蛋 蛋 的 份 上 ， 我 他 妈 恨 死 {s21}了 ！ 你 该 不 会 是 想 逼 我 发 狂 吧 ？ 
+str_npc17_2ary_morality_speech|我 在 我 的 人 生 中 已 经 见 过 很 多 恶 心 的 事 情 了 ， 但 是 你 要 知 道 ， {s21}是 我 决 不 能 忍 受 的 。 
+str_npc18_2ary_morality_speech|我 在 我 的 人 生 中 已 经 见 过 很 多 恶 心 的 事 情 了 ， 但 是 你 要 知 道 ， {s21}是 我 决 不 能 忍 受 的 。 
+str_npc1_personalityclash_speech|长 官 — — 这 不 是 在 冒 犯 你 ， 但 我 确 实 有 点 厌 倦 {s11}， 她 的 态 度 令 人 不 快 。 
+str_npc2_personalityclash_speech|我 是 一 个 强 壮 的 矿 工 ， 没 有 人 能 够 激 怒 我 还 毫 发 无 伤 的 ！ 
+str_npc3_personalityclash_speech|我 只 讨 厌 这 几 件 事 。 
+str_npc4_personalityclash_speech|我 真 的 不 觉 得 {s11}有 什 么 用 处 。 这 家 伙 就 是 个 废 物 。 
+str_npc5_personalityclash_speech|这 种 行 为 有 点 过 分 了 ， 你 觉 得 呢 ？ 
+str_npc6_personalityclash_speech|好 吧 ， 该 死 的 。 其 实 根 本 没 必 要 这 样 ！ 
+str_npc7_personalityclash_speech|NA
+str_npc8_personalityclash_speech|NA
+str_npc9_personalityclash_speech|NA
+str_npc10_personalityclash_speech|NA
+str_npc11_personalityclash_speech|NA
+str_npc12_personalityclash_speech|NA
+str_npc13_personalityclash_speech|NA
+str_npc14_personalityclash_speech|NA
+str_npc15_personalityclash_speech|NA
+str_npc16_personalityclash_speech|NA
+str_npc17_personalityclash_speech|NA
+str_npc18_personalityclash_speech|NA
+str_npc1_personalityclash_speech_b|她 不 过 是 个 白 痴 ， 有 什 么 资 格 对 我 指 手 画 脚 ？ 
+str_npc2_personalityclash_speech_b|我 讨 厌 {s11}整 天 都 在 我 耳 边 说 个 不 停 ， 他 简 直 就 是 ， 不 ， 他 就 是 一 只 人 型 苍 蝇 ！ 
+str_npc3_personalityclash_speech_b|{s11} 就 是 一 只 犯 人 的 苍 蝇 ， 他 简 直 让 我 想 把 我 耳 朵 用 蜡 给 堵 起 来 。 
+str_npc4_personalityclash_speech_b|身 体 很 健 康 ， 但 是 脑 子 有 问 题 。 
+str_npc5_personalityclash_speech_b|我 可 是 个 病 人 … … 
+str_npc6_personalityclash_speech_b|我 对 这 一 切 厌 烦 透 了 。 
+str_npc7_personalityclash_speech_b|NA
+str_npc8_personalityclash_speech_b|NA
+str_npc9_personalityclash_speech_b|NA
+str_npc10_personalityclash_speech_b|NA
+str_npc11_personalityclash_speech_b|NA
+str_npc12_personalityclash_speech_b|NA
+str_npc13_personalityclash_speech_b|NA
+str_npc14_personalityclash_speech_b|NA
+str_npc15_personalityclash_speech_b|NA
+str_npc16_personalityclash_speech_b|NA
+str_npc17_personalityclash_speech_b|NA
+str_npc18_personalityclash_speech_b|NA
+str_npc1_personalityclash2_speech|哦 ， 老 大 ， 我 并 不 认 为 我 是 一 个 敏 感 的 人 ， 但 我 不 是 特 别 喜 欢 {s11}四 处 游 荡 去 切 断 受 伤 的 敌 人 的 喉 咙 。 
+str_npc2_personalityclash2_speech|{s11}让 我 觉 得 非 常 不 快 ！ 下 一 场 战 斗 请 不 要 把 我 安 排 在 他 的 附 近 ， 拜 托 ！ 
+str_npc3_personalityclash2_speech|我 想 把 {s11}放 进 一 个 爆 炸 桶 里 。 那 样 子 的 话 我 才 能 找 点 乐 子 。 
+str_npc4_personalityclash2_speech|{s11}是 个 不 折 不 扣 的 贱 货 ！ 下 一 仗 我 才 不 会 站 在 他 附 近 呢 ！ 
+str_npc5_personalityclash2_speech|{s11}简 直 就 是 一 头 蠢 驴 ！ 打 仗 的 时 候 站 在 他 身 边 简 直 就 是 自 寻 死 路 ！ 
+str_npc6_personalityclash2_speech|我 以 基 督 的 血 起 誓 ， {s11}就 是 一 段 蠢 到 家 的 烂 木 头 ！ 
+str_npc7_personalityclash2_speech|无 知 的 {s11}对 大 地 毫 无 敬 意 。 
+str_npc8_personalityclash2_speech|你 是 在 哪 儿 找 到 {s11}的 ？ 我 认 为 像 他 那 样 无 可 救 药 的 蠢 乡 巴 佬 早 就 应 该 烂 死 在 某 处 的 田 地 里 了 。 
+str_npc9_personalityclash2_speech|{s11}那 个 疯 子 竟 然 把 我 做 的 菜 称 作 马 吃 的 草 料 ！ 
+str_npc10_personalityclash2_speech|最 好 的 {s11}就 是 没 有 脑 袋 的 那 一 个 ， 为 了 你 好 ， 你 应 该 允 许 我 这 么 做 。 
+str_npc11_personalityclash2_speech|我 希 望 终 有 一 天 ， 和 我 一 样 悲 惨 的 命 运 降 临 到 {s11}那 个 混 账 身 上 ！ 
+str_npc12_personalityclash2_speech|{s11}就 是 一 个 成 事 不 足 败 事 有 余 的 废 物 ！ 
+str_npc13_personalityclash2_speech|就 连 最 恶 毒 的 科 曼 奇 人 都 无 法 用 语 言 形 容 {s11}这 个 杂 种 ！ 
+str_npc14_personalityclash2_speech|我 实 在 难 以 理 解 为 什 么 你 会 允 许 {s11}这 种 垃 圾 留 在 你 的 队 伍 里 ？ 
+str_npc15_personalityclash2_speech|我 有 很 多 经 验 可 以 教 给 别 人 ， 但 仅 仅 是 那 些 愿 意 倾 听 我 教 导 的 人 。 
+str_npc16_personalityclash2_speech|我 曾 向 基 督 那 丫 的 祈 祷 保 佑 我 们 的 平 安 ， 所 以 我 也 许 会 亲 自 用 鞋 跟 把 {s11}那 个 垃 圾 活 活 踩 死 。 
+str_npc17_personalityclash2_speech|{s11}不 知 死 活 的 说 了 他 不 该 说 的 话 ， 你 明 白 的 ， 就 算 是 他 那 么 大 的 钉 子 ， 我 也 能 活 活 敲 进 地 里 去 ！ 
+str_npc18_personalityclash2_speech|{s11}那 蠢 货 不 知 道 什 么 叫 分 寸 ， 如 果 要 干 掉 他 的 话 ， 我 不 介 意 被 第 五 个 州 悬 赏 。 
+str_npc1_personalityclash2_speech_b|她 吹 的 口 哨 让 我 的 脊 背 发 凉 。 
+str_npc2_personalityclash2_speech_b|他 真 是 一 个 该 死 的 混 蛋 ！ 他 竟 然 把 我 对 到 一 边 ， 不 屑 的 说 我 没 法 像 他 那 样 战 斗 ！ 
+str_npc3_personalityclash2_speech_b|我 会 把 我 那 双 又 大 又 软 的 鞋 子 塞 进 他 的 屁 股 里 ， 让 他 把 他 的 的 屁 股 张 开 。 这 会 让 我 皱 起 的 眉 头 消 失 。 
+str_npc4_personalityclash2_speech_b|我 更 乐 意 找 一 处 高 耸 的 悬 崖 ， 狠 狠 地 踢 他 屁 股 ， 让 他 从 悬 崖 上 摔 下 去 。 这 就 是 我 说 对 他 说 “ 你 好 ” 的 方 式 。 
+str_npc5_personalityclash2_speech_b|如 果 我 的 物 资 没 那 么 紧 缺 的 话 ， 我 会 用 绷 带 把 他 那 张 大 嘴 巴 给 粘 上 。 
+str_npc6_personalityclash2_speech_b|我 只 能 说 ， 当 枪 声 响 起 的 时 候 他 最 好 不 要 挡 在 我 前 面 。 
+str_npc7_personalityclash2_speech_b|而 大 地 不 会 忘 记 那 些 罪 行 和 过 失 。 
+str_npc8_personalityclash2_speech_b|哦 ， 好 吧 ， 总 会 有 下 次 机 会 的 。 
+str_npc9_personalityclash2_speech_b|下 次 我 一 定 会 给 他 脸 上 泼 一 堆 该 死 的 麦 渣 ！ 老 娘 就 是 给 他 马 饲 料 ， 他 能 怎 么 样 ！ 
+str_npc10_personalityclash2_speech_b|放 心 吧 ， 我 会 在 他 睡 着 的 时 候 干 掉 他 的 ， 他 甚 至 不 会 知 道 发 生 了 什 么 。 
+str_npc11_personalityclash2_speech_b|让 他 的 所 有 希 望 ， 梦 想 变 成 破 碎 的 伤 口 ， 这 将 会 是 对 他 的 罪 行 合 理 的 惩 罚 ！ 
+str_npc12_personalityclash2_speech_b|如 果 那 家 伙 还 是 那 么 不 长 进 ， 那 么 下 次 我 们 只 有 用 血 来 解 决 问 题 了 。 
+str_npc13_personalityclash2_speech_b|因 为 连 最 恶 毒 的 科 曼 奇 诅 咒 都 不 足 以 形 容 他 那 个 不 可 救 药 的 大 便 脑 袋 ！ 
+str_npc14_personalityclash2_speech_b|他 的 心 肠 是 那 样 歹 毒 ， 而 且 由 于 你 对 他 的 判 断 ， 我 不 禁 开 始 怀 疑 你 的 品 性 了 。 
+str_npc15_personalityclash2_speech_b|但 是 {s11}从 不 倾 听 我 的 教 导 ， {s11}将 永 远 无 法 学 习 古 老 的 智 慧 。 
+str_npc16_personalityclash2_speech_b|我 会 教 教 他 在 玩 那 些 变 态 游 戏 应 该 之 前 先 告 诉 别 人 一 声 ， 你 知 道 我 看 到 了 什 么 吗 ？ 那 个 恶 心 的 变 态 竟 然 一 丝 不 挂 地 用 腰 带 把 自 己 绑 在 一 颗 我 他 妈 这 辈 子 见 过 的 最 大 的 一 颗 该 死 的 仙 人 掌 上 ！ 我 操 ！ 
+str_npc17_personalityclash2_speech_b|如 果 说 这 世 界 上 还 有 一 件 事 我 无 法 忍 受 ， 就 是 那 些 改 下 地 狱 的 种 族 主 义 者 — — 哦 ， 还 有 那 些 可 恶 的 蒸 汽 大 锤 。 
+str_npc18_personalityclash2_speech_b|如 果 那 个 不 知 死 活 的 蠢 货 再 做 出 类 似 的 事 情 ， 我 发 誓 我 会 给 他 一 发 子 弹 ， 让 他 去 和 天 主 慢 慢 聊 天 。 
+str_npc1_personalitymatch_speech|头 儿 。 {s11}在 上 一 次 的 战 斗 表 现 得 很 好 ， 而 且 那 家 伙 有 一 幅 好 心 肠 。 
+str_npc2_personalitymatch_speech|{s11}并 不 是 一 个 讨 人 喜 欢 的 家 伙 ， 但 是 我 仍 然 愿 意 和 他 做 朋 友 。 
+str_npc3_personalitymatch_speech|我 喜 欢 {s11}。 他 听 了 我 的 笑 话 就 大 笑 哈 哈 哈 。 
+str_npc4_personalitymatch_speech|我 得 说 ， 伙 计 ， {s11} 真 是 个 好 混 蛋 。 
+str_npc5_personalitymatch_speech|太 令 人 吃 惊 了 ！ 
+str_npc6_personalitymatch_speech|伙 计 ， 打 得 漂 亮 
+str_npc7_personalitymatch_speech|NA
+str_npc8_personalitymatch_speech|NA
+str_npc9_personalitymatch_speech|NA
+str_npc10_personalitymatch_speech|NA
+str_npc11_personalitymatch_speech|NA
+str_npc12_personalitymatch_speech|NA
+str_npc13_personalitymatch_speech|我 享 受 与 {s11}并 肩 战 斗 。 
+str_npc14_personalitymatch_speech|{s11} 是 个 勇 猛 的 战 士 。 
+str_npc15_personalitymatch_speech|{s11}是 个 神 秘 的 家 伙 ， 但 我 能 感 觉 的 到 ， 他 是 一 个 正 直 的 人 。 
+str_npc16_personalitymatch_speech|我 很 高 兴 你 让 {s11}加 入 ， 这 让 我 在 你 手 下 的 这 帮 混 账 中 感 觉 好 多 了 。 
+str_npc17_personalitymatch_speech|我 必 须 告 诉 你 ， {playername}， 我 非 常 喜 欢 {s11}。 
+str_npc18_personalitymatch_speech|我 必 须 告 诉 你 ， {playername}， 我 非 常 喜 欢 {s11}。 
+str_npc1_personalitymatch_speech_b|如 果 没 有 像 他 这 类 诚 实 的 人 给 西 部 带 来 源 源 不 绝 的 美 钞 ， 像 我 这 样 的 恶 棍 都 要 去 喝 西 北 风 了 。 我 可 以 担 保 ， 我 很 高 兴 他 能 加 入 我 们 。 
+str_npc2_personalitymatch_speech_b|尽 管 我 还 不 是 很 信 任 他 ， 但 是 他 确 实 是 一 个 战 斗 的 行 家 里 手 ， 战 斗 起 来 技 巧 纯 熟 ， 令 人 吃 惊 ！ 
+str_npc3_personalitymatch_speech_b|多 亏 了 他 ， 我 正 在 思 考 如 何 将 幽 默 变 成 武 器 的 方 法 。 
+str_npc4_personalitymatch_speech_b|绝 对 病 的 不 轻 哈 哈 哈 ！ 
+str_npc5_personalitymatch_speech_b|那 家 伙 真 是 个 好 人 ！ 
+str_npc6_personalitymatch_speech_b|那 家 伙 真 是 个 好 人 ！ 
+str_npc7_personalitymatch_speech_b|NA
+str_npc8_personalitymatch_speech_b|NA
+str_npc9_personalitymatch_speech_b|NA
+str_npc10_personalitymatch_speech_b|NA
+str_npc11_personalitymatch_speech_b|NA
+str_npc12_personalitymatch_speech_b|NA
+str_npc13_personalitymatch_speech_b|他 的 勇 敢 激 励 了 所 有 人 ， 当 然 也 包 括 我 。 
+str_npc14_personalitymatch_speech_b|我 和 荣 幸 能 和 他 称 兄 道 弟 ， 将 他 视 为 我 的 族 人 令 我 也 感 到 十 分 骄 傲 。 
+str_npc15_personalitymatch_speech_b|他 非 常 有 礼 貌 地 和 我 交 谈 ， 加 入 有 更 多 的 白 人 像 他 这 样 的 话 ， 我 们 或 许 就 不 需 要 彼 此 争 斗 了 。 
+str_npc16_personalitymatch_speech_b|能 在 这 样 一 个 可 怕 的 地 方 和 一 个 如 此 善 良 的 灵 魂 交 谈 实 在 是 令 人 无 比 快 乐 。 
+str_npc17_personalitymatch_speech_b|她 的 厨 艺 让 我 仿 佛 回 到 了 故 乡 的 家 ， 恩 … … 我 很 久 没 有 尝 到 这 么 棒 的 一 顿 饭 了 。 
+str_npc18_personalitymatch_speech_b|我 非 常 愿 意 和 他 并 肩 作 战 。 
+str_npc1_retirement_speech|我 已 经 厌 倦 在 这 片 土 地 上 来 来 回 回 的 行 军 了 ， 尤 其 是 我 还 要 为 了 别 人 的 目 的 而 浴 血 奋 战 。 战 利 品 确 实 很 丰 厚 ， 可 是 我 想 我 已 经 赚 够 钱 了 。 现 在 我 要 回 到 我 故 乡 的 村 庄 娶 一 个 老 婆 ， 如 果 养 得 起 的 话 ， 再 加 上 一 匹 好 马 。 
+str_npc2_retirement_speech|我 已 经 无 法 忍 受 再 被 人 取 笑 了 ， 就 因 为 我 是 一 个 中 国 人 ？ 这 正 是 荒 唐 ！ 我 要 离 开 ， 寻 找 更 好 的 工 作 环 境 ！ 
+str_npc3_retirement_speech|我 离 开 的 时 候 到 了 ， 我 听 到 云 端 传 来 呼 唤 我 的 声 音 ， 这 可 真 是 太 有 趣 了 。 
+str_npc4_retirement_speech|朋 友 ！ 我 得 离 开 了 ， 再 见 ！ 
+str_npc5_retirement_speech|我 已 经 厌 倦 了 战 场 ， 我 要 收 拾 东 西 回 家 去 了 ， 再 见 。 
+str_npc6_retirement_speech|去 他 妈 的 ， 我 再 也 不 能 忍 受 ， 我 要 在 这 里 射 死 我 自 己 ！ 
+str_npc7_retirement_speech|我 听 到 了 先 祖 们 呼 唤 我 回 归 家 园 的 声 音 ， 我 必 须 离 队 了 。 
+str_npc8_retirement_speech|我 要 告 诉 你 一 生 ， 在 你 的 队 伍 里 比 没 有 一 个 人 可 以 交 谈 还 要 痛 苦 ， 我 要 离 开 并 找 一 个 地 方 一 个 人 静 一 静 。 
+str_npc9_retirement_speech|我 在 队 伍 里 没 有 得 到 一 个 厨 师 应 有 的 尊 敬 ， 我 想 现 在 是 我 向 更 遥 远 的 地 方 前 进 ， 并 好 好 为 自 己 做 些 事 的 时 候 了 。 再 见 ， 谢 谢 你 曾 经 收 留 我 。 
+str_npc10_retirement_speech|兄 弟 ， 和 你 一 起 屠 杀 那 些 印 第 安 人 已 经 无 法 满 足 我 了 ， 我 要 自 己 继 续 我 的 复 仇 之 路 ， 再 见 ， 祝 你 好 运 。 
+str_npc11_retirement_speech|伟 大 意 志 遗 弃 了 我 ！ 现 在 是 你 感 觉 被 遗 弃 的 滋 味 的 时 候 了 ， 我 现 在 就 要 离 开 了 。 
+str_npc12_retirement_speech|我 错 过 了 太 多 的 牌 局 ， 我 要 回 到 我 以 前 爽 快 的 生 活 中 去 ， 谢 谢 你 给 我 一 份 工 作 ， 但 是 我 还 是 没 法 放 弃 我 心 中 真 正 喜 爱 的 事 物 。 
+str_npc13_retirement_speech|在 你 的 队 伍 中 我 经 历 了 一 次 有 趣 的 冒 险 ， 但 是 我 没 有 机 会 做 回 一 个 翻 译 。 我 担 心 我 的 印 第 安 语 已 经 快 要 被 遗 忘 了 ， 我 必 须 离 开 ， 寻 找 另 一 份 工 作 了 。 
+str_npc14_retirement_speech|我 的 兄 弟 ， 我 必 须 离 开 你 了 。 我 的 天 职 首 先 是 一 位 猛 犬 斗 士 ， 然 后 才 是 为 你 服 务 的 士 兵 。 我 必 须 更 加 努 力 地 和 那 些 偷 盗 我 们 土 地 的 窃 贼 作 战 才 行 。 
+str_npc15_retirement_speech|我 无 法 继 续 和 你 旅 行 了 ， 伟 大 意 志 传 达 给 了 我 一 个 信 息 ， 告 诉 我 我 的 目 标 和 期 望 都 不 在 此 处 。 再 见 了 ， 谢 谢 你 当 初 的 援 手 。 
+str_npc16_retirement_speech|我 想 我 们 的 合 作 到 头 了 ， {playername}。 我 赚 了 不 少 钱 ， 现 在 我 最 需 要 的 就 是 好 好 喝 一 杯 ， 你 可 以 在 最 近 的 酒 吧 找 到 我 ， 如 果 我 不 在 酒 吧 ， 应 该 就 就 在 附 近 的 妓 院 里 赚 些 外 快 。 
+str_npc17_retirement_speech|谢 谢 你 给 我 工 作 ， {playername}。 但 是 如 果 你 仍 然 在 做 那 些 尽 是 战 斗 和 杀 戮 的 工 作 ， 我 就 必 须 离 开 了 。 对 我 而 言 ， 过 多 的 杀 戮 和 战 斗 让 我 恶 心 ， 我 希 望 的 是 一 份 虽 然 艰 苦 单 位 心 无 愧 的 工 作 ， 再 见 了 。 
+str_npc18_retirement_speech|好 吧 ， 现 在 是 我 回 家 并 和 家 乡 亲 们 好 好 享 受 我 赚 到 的 薪 水 的 时 候 了 ， 再 会 ！ 
+str_npc1_rehire_speech|啊 ， {playername}， 很 高 心 再 见 到 你 ！ 我 知 道 在 过 去 我 们 曾 经 分 开 ， 不 过 我 想 告 诉 你 的 是 ， 那 一 段 日 子 是 我 人 生 中 最 好 的 一 段 时 光 。 还 有 一 件 事 我 一 定 要 说 ， 最 近 真 的 很 难 找 到 工 作 ， 如 果 你 希 望 我 回 到 队 伍 中 去 的 话 ， 我 很 高 兴 重 新 签 约 ， 再 次 为 你 作 战 的 。 
+str_npc2_rehire_speech|{playername}！ 我 终 于 找 到 你 了 ！ 我 已 经 失 业 很 长 时 间 了 ， 一 直 没 有 找 到 工 作 。 能 拜 托 你 重 新 雇 用 我 吗 ？ 
+str_npc3_rehire_speech|真 是 的 ， 我 发 现 这 附 近 没 有 几 个 马 戏 团 ， 一 个 小 丑 很 难 再 找 到 一 份 工 作 ， 啊 ， 你 还 记 得 我 是 如 何 的 一 个 开 心 果 ， 不 是 吗 ？ 
+str_npc4_rehire_speech|伙 计 ！ 我 想 我 已 经 休 息 够 了 。 队 伍 里 还 缺 人 吗 ？ 
+str_npc5_rehire_speech|我 们 又 见 面 了 ， 还 需 要 一 个 医 生 吗 ？ 
+str_npc6_rehire_speech|啊 ， 你 好 ， 我 最 后 决 定 不 再 自 杀 了 ， 你 需 要 我 继 续 为 你 工 作 吗 ？ 
+str_npc7_rehire_speech|因 为 一 个 梦 ， 我 又 回 到 了 这 个 地 方 。 看 来 我 离 去 的 时 机 还 未 到 。 
+str_npc8_rehire_speech|我 那 该 死 的 肚 子 又 需 要 找 东 西 填 饱 它 了 。 
+str_npc9_rehire_speech|我 最 终 没 能 离 开 西 部 ， 我 输 光 了 我 之 前 的 所 有 薪 水 ， 现 在 我 又 在 找 一 份 厨 师 的 工 作 了 ， 你 需 要 吗 ？ 
+str_npc10_rehire_speech|我 的 双 手 因 为 鲜 血 而 变 得 通 红 ， 但 是 我 的 钱 包 却 变 得 空 空 如 也 ， 我 需 要 一 份 稳 定 的 工 作 ！ 
+str_npc11_rehire_speech|我 渴 望 再 一 次 给 我 的 敌 人 带 来 痛 苦 和 恐 惧 ， 但 是 我 发 现 如 果 加 入 你 的 部 队 ， 我 能 做 的 更 好 ！ 
+str_npc12_rehire_speech|自 从 我 们 上 次 分 开 后 我 又 杀 了 四 个 白 痴 。 但 我 希 望 能 从 生 活 中 等 得 到 更 多 的 刺 激 ， 怎 么 样 ， 你 的 队 伍 有 空 位 吗 ？ 
+str_npc13_rehire_speech|啊 ， 你 好 啊 ， {playername}。 最 近 翻 译 一 下 子 多 了 起 来 ， 所 以 我 没 找 到 几 份 工 作 ， 我 能 再 加 入 你 吗 ？ 
+str_npc14_rehire_speech|我 的 朋 友 ！ 白 人 的 数 量 还 在 不 断 增 加 ， 我 能 加 入 你 的 部 队 来 解 决 这 个 问 题 吗 ？ 
+str_npc15_rehire_speech|自 打 我 离 开 你 的 部 队 之 后 ， 伟 大 意 志 就 不 再 和 我 交 流 了 。 我 想 这 是 一 个 要 我 重 新 加 入 你 的 预 兆 。 
+str_npc16_rehire_speech|该 死 的 ！ 我 有 点 看 不 清 前 面 ， 你 是 {playername}吗 ？ 我 正 在 怀 念 我 再 和 你 们 一 起 的 旅 程 周 有 多 么 的 快 乐 。 
+str_npc17_rehire_speech|再 次 向 你 问 好 ， {playername}！ 在 这 片 狂 野 的 土 地 上 我 生 存 的 十 分 艰 苦 ， 看 起 来 我 又 需 要 一 份 工 作 了 ， 如 果 你 能 帮 助 我 的 话 ， 我 会 记 住 我 欠 你 一 份 人 情 的 。 
+str_npc18_rehire_speech|哦 ， 你 好 ， {playername}。 自 我 们 上 次 见 面 后 已 经 有 好 一 段 时 间 了 。 正 如 你 所 见 ， 我 仍 然 是 个 等 待 雇 佣 的 快 枪 手 。 
+str_npc1_home_intro|哦 ， 你 看 那 ， 我 又 回 到 这 个 我 碰 到 一 生 挚 爱 的 地 方 了 。 
+str_npc2_home_intro|噢 ！ 这 里 不 是 过 客 镇 吗 ？ 我 曾 在 这 里 生 活 过 一 段 时 间 呢 。 
+str_npc3_home_intro|迪 斯 奇 ？ 这 是 个 什 么 名 字 ？ ！ 
+str_npc4_home_intro|哈 哈 ， 该 死 的 ， 这 不 是 棉 白 杨 吗 ？ 我 在 这 里 可 待 了 一 段 不 短 的 时 间 呢 。 
+str_npc5_home_intro|这 里 是 罗 伯 特 斯 顿 ， 我 在 这 里 呆 过 一 阵 子 。 
+str_npc6_home_intro|我 操 ， 哥 们 儿 ， 这 里 是 绝 望 庄 ， 那 帮 该 死 的 印 第 安 人 曾 经 把 这 里 烧 成 平 地 。 
+str_npc7_home_intro|长 者 们 曾 经 说 过 ， 多 年 以 前 ， 我 们 奥 赛 治 部 落 曾 经 在 这 片 土 地 向 南 ， 直 到 塔 波 萨 库 艾 一 带 抢 掠 科 曼 奇 人 的 土 地 和 马 匹 。 
+str_npc8_home_intro|巨 岩 岭 ！ 这 里 是 我 曾 经 生 活 过 的 地 方 ！ 
+str_npc9_home_intro|啊 ！ 朽 木 村 ！ 很 久 以 前 ， 我 在 这 里 陷 入 了 爱 河 ， 并 移 居 到 这 里 和 我 爱 的 人 相 守 。 
+str_npc10_home_intro|石 堆 村 ， 这 里 是 我 人 生 所 有 幸 福 和 希 望 的 墓 地 。 
+str_npc11_home_intro|在 水 滴 村 ， 我 度 过 了 我 一 生 中 最 骄 傲 的 日 子 ， 可 是 随 着 我 部 族 的 灭 亡 ， 那 一 切 都 一 去 不 返 了 。 我 曾 在 那 里 遇 到 一 个 墨 西 哥 的 四 口 之 家 ， 虽 然 他 们 十 分 的 贫 穷 ， 可 他 们 每 个 人 都 因 为 他 们 彼 此 的 关 爱 而 笑 逐 颜 开 。 
+str_npc12_home_intro|尤 瑞 卡 ！ 我 们 到 了 我 曾 经 最 喜 欢 的 村 子 了 ！ 
+str_npc13_home_intro|啊 ， 这 不 是 阿 塔 卡 恩 吗 ？ 我 度 过 了 我 童 年 的 地 方 ！ 
+str_npc14_home_intro|我 的 故 土 距 此 有 数 百 英 里 之 远 ， 但 是 河 畔 村 这 个 地 方 我 却 很 熟 悉 。 在 一 个 古 老 的 印 第 安 故 事 中 曾 经 提 到 过 它 的 名 字 ， 我 们 曾 从 这 里 劫 走 了 数 百 匹 好 马 。 
+str_npc15_home_intro|这 片 土 地 对 我 而 言 犹 如 外 域 ， 我 恐 怕 已 经 走 得 太 远 ， 今 生 也 无 法 返 回 故 乡 了 。 
+str_npc16_home_intro|哇 哦 ， 看 见 那 些 家 畜 我 就 开 心 得 像 个 白 痴 ， 你 看 到 了 吗 ？ 那 是 大 漠 村 ！ 
+str_npc17_home_intro|哦 ， 那 里 看 起 来 像 是 一 个 铁 路 四 通 八 达 的 城 镇 ， 它 让 我 想 起 了 一 些 很 久 以 前 在 维 吉 尼 亚 度 过 的 日 子 。 
+str_npc18_home_intro|该 死 ， 我 想 起 这 个 地 方 了 。 我 在 这 里 没 有 一 点 美 好 的 回 忆 ， 一 切 都 是 狗 屎 。 
+str_npc1_home_description|悲 哀 的 是 ， 我 的 挚 爱 ， 她 只 不 过 是 一 个 平 民 和 一 个 妓 女 。 然 而 ， 她 偷 走 了 我 的 心 ， 我 无 时 无 刻 不 在 想 着 她 。 离 开 这 里 后 ， 回 到 她 怀 抱 的 渴 望 变 得 如 此 强 烈 ， 以 至 于 我 最 终 这 样 做 了 ！ 
+str_npc2_home_description|我 真 希 望 这 里 的 居 民 不 是 那 么 的 讨 厌 我 们 中 国 人 ！ 我 们 从 中 国 到 这 里 吃 了 多 少 苦 ， 受 了 多 少 累 ！ 我 们 如 此 努 力 的 工 作 ， 可 他 们 还 是 抗 拒 我 们 !
+str_npc3_home_description|我 怀 疑 那 到 底 是 不 是 一 个 词 ！ 
+str_npc4_home_description|我 常 常 不 带 钱 就 去 喝 酒 ， 直 到 老 板 气 得 发 狂 把 我 丢 出 门 外 。 
+str_npc5_home_description|这 个 地 方 死 气 沉 沉 ， 令 我 感 到 厌 烦 。 
+str_npc6_home_description|我 以 前 住 在 那 里 ， 但 那 是 在 他 们 把 这 里 烧 毁 之 前 。 那 时 候 这 比 现 在 大 得 多 ， 也 漂 亮 得 多 。 
+str_npc7_home_description|我 们 部 落 的 人 从 不 打 没 好 处 的 仗 ， 不 过 也 就 是 因 为 这 样 ， 四 周 的 人 慢 慢 都 成 了 我 们 的 敌 人 。 
+str_npc8_home_description|在 我 还 是 个 小 屁 孩 儿 的 时 候 ， 我 就 梦 阳 要 成 为 这 样 一 个 小 村 子 的 保 安 官 了 。 
+str_npc9_home_description|我 终 于 发 现 他 只 是 喜 欢 我 做 的 菜 ！ 我 每 一 天 都 不 停 地 做 美 味 的 食 物 给 他 ， 希 望 能 拉 近 我 们 的 距 离 ， 而 我 做 的 一 切 让 他 变 得 一 天 比 一 天 胖 。 
+str_npc10_home_description|因 为 急 于 追 逐 那 些 阿 帕 奇 人 ， 根 本 没 有 妥 善 的 埋 葬 我 的 妻 子 ， 当 我 结 束 失 败 的 营 救 回 到 这 里 时 ， 我 发 现 我 妻 子 和 其 他 人 的 尸 体 已 经 被 秃 鹰 和 野 狗 撕 得 粉 碎 。 
+str_npc11_home_description|我 被 他 们 激 怒 了 ， 所 以 当 晚 我 悄 悄 翻 进 了 他 们 的 屋 子 ， 向 孩 子 们 的 床 上 射 了 几 箭 ， 他 们 痛 苦 地 翻 滚 惨 叫 ， 惊 醒 了 他 们 的 父 母 。 在 他 们 的 父 母 因 为 自 己 孩 子 的 惨 状 而 发 狂 时 ， 我 冲 出 了 门 外 ， 用 准 备 好 的 木 桩 抵 住 了 房 门 。 过 了 一 会 儿 ， 在 我 听 腻 了 他 们 的 诅 咒 和 谩 骂 之 后 ， 我 点 燃 一 捆 炸 药 丢 进 了 窗 口 。 
+str_npc12_home_description|不 过 ， 我 很 快 发 现 如 果 没 有 一 间 过 的 去 的 酒 吧 这 里 就 是 一 堆 狗 屎 。 之 后 我 漫 步 到 村 子 中 心 ， 在 那 里 杀 了 三 个 向 我 挑 战 的 白 痴 和 一 头 … … 呃 ， 驴 子 。 我 确 实 干 掉 了 那 三 个 人 ， 可 我 并 没 有 对 一 头 驴 子 开 枪 ， 我 认 为 应 该 是 哪 个 紧 张 的 蠢 蛋 没 看 好 自 己 的 枪 ， 让 它 在 枪 套 里 走 火 了 ， 你 知 道 的 ， 很 多 人 都 缺 乏 自 律 和 自 控 。 
+str_npc13_home_description|那 差 不 多 是 我 人 生 中 最 快 乐 的 日 子 。 尽 管 我 是 一 个 混 血 儿 ， 村 子 里 的 人 却 完 全 接 纳 了 我 。 当 我 成 人 之 后 ， 我 获 准 参 与 所 有 的 科 曼 奇 人 活 动 。 
+str_npc14_home_description|印 第 安 人 偷 走 了 这 些 马 后 赶 着 它 们 向 南 方 出 发 ， 这 些 马 就 被 偷 了 回 去 ， 而 且 在 敌 对 的 部 落 中 这 种 事 情 一 共 发 生 了 四 次 。 最 终 ， 那 些 最 强 壮 和 最 快 的 马 都 为 我 们 夏 安 人 所 有 。 
+str_npc15_home_description|在 这 里 打 猎 很 难 有 收 获 ， 我 难 以 理 解 为 什 么 人 们 会 为 了 这 样 的 土 地 而 争 斗 不 休 。 
+str_npc16_home_description|对 我 的 家 我 能 想 到 的 最 贴 切 的 形 容 词 就 是 一 对 正 在 发 愁 的 烂 狗 屎 ， 但 我 很 高 兴 能 再 见 到 这 里 ， 尽 管 我 因 为 烧 掉 了 半 座 村 子 和 一 场 导 致 教 堂 被 冲 塌 的 洪 水 而 被 他 们 彻 底 赶 了 出 来 。 
+str_npc17_home_description|你 明 白 ， 我 是 那 里 最 好 的 铁 路 工 人 ， 那 是 ， 有 一 些 居 民 四 处 吹 嘘 他 们 的 新 式 机 器 是 多 么 的 迅 速 。 但 是 对 我 而 言 ， 我 只 相 信 机 器 在 收 割 棉 花 上 可 能 会 快 一 点 ， 我 绝 不 会 再 一 次 让 机 器 抢 走 我 的 工 作 ！ 
+str_npc18_home_description|我 在 那 里 干 掉 了 几 个 找 麻 烦 的 家 伙 ， 然 后 我 就 不 得 不 马 上 逃 离 那 里 ， 自 那 以 后 再 也 没 回 去 过 。 
+str_npc1_home_description_2|我 惊 讶 地 得 知 她 遭 遇 了 不 幸 ， 并 搬 到 了 另 一 个 城 市 ， 那 是 个 没 什 么 名 气 的 城 市 。 我 唯 一 可 能 找 到 她 的 方 法 就 是 去 拜 访 我 遇 到 过 的 每 一 家 声 名 狼 藉 的 妓 院 ， 尽 管 这 损 害 到 了 我 的 自 尊 心 ， 这 也 确 实 对 我 这 样 的 绅 士 来 说 是 一 个 不 小 的 打 击 。 遗 憾 的 是 ， 我 至 今 还 没 有 在 我 去 过 的 任 何 一 家 妓 院 里 找 到 她 美 丽 的 脸 庞 。 
+str_npc2_home_description_2|不 过 ， 尽 管 如 此 ， 过 客 镇 仍 然 是 个 相 当 不 错 的 地 方 ， 很 多 富 有 的 人 们 都 热 心 的 帮 助 过 我 ！ 
+str_npc3_home_description_2|我 的 意 思 是 ， 那 个 “ 斯 ” 后 面 跟 个 “ 奇 ” 字 的 发 音 实 在 是 太 他 妈 蠢 了 。 
+str_npc4_home_description_2|能 离 开 这 里 真 是 太 令 人 高 兴 了 ， 我 想 我 绝 不 会 受 到 欢 迎 的 。 
+str_npc5_home_description_2|能 离 开 这 里 真 是 太 令 人 高 兴 了 ， 我 一 点 也 不 想 回 到 这 里 ！ 
+str_npc6_home_description_2|我 向 天 主 发 誓 ！ 我 一 定 会 复 仇 ！ 
+str_npc7_home_description_2|现 在 我 能 看 到 那 些 不 怀 好 意 的 陷 阱 ， 我 们 部 落 的 敌 人 可 能 太 多 了 点 … … 我 以 后 还 是 不 要 谈 这 件 事 了 。 
+str_npc8_home_description_2|或 许 有 一 天 我 能 成 为 一 名 警 长 ， 恩 ， 没 错 ， 为 什 么 我 他 妈 不 行 呢 ？ ！ 你 觉 得 我 在 开 玩 笑 ？ 我 绝 不 会 拿 这 个 开 玩 笑 的 ！ 
+str_npc9_home_description_2|最 后 ， 当 我 意 识 到 如 果 没 有 我 的 帮 助 他 连 鞋 都 穿 不 上 的 时 候 ， 我 告 诉 他 不 能 在 这 么 吃 下 去 了 。 但 是 他 拒 绝 那 么 做 ， 说 再 多 美 食 都 不 嫌 多 。 直 到 有 一 天 脸 朝 下 摔 倒 在 地 上 ， 之 后 就 再 也 没 有 起 来 过 。 
+str_npc10_home_description_2|我 没 办 法 找 出 到 底 哪 些 才 是 我 妻 子 的 尸 骨 ， 我 只 有 把 所 有 散 碎 的 尸 块 收 集 起 来 并 点 上 一 把 火 。 那 堆 火 直 到 现 在 还 在 我 的 身 体 里 燃 烧 ， 我 再 也 不 想 回 到 那 个 地 方 了 … … 
+str_npc11_home_description_2|我 很 高 兴 的 看 到 倒 塌 的 房 子 没 有 立 刻 杀 死 那 家 人 ， 我 能 隐 约 听 到 他 们 求 救 的 叫 声 和 绝 望 的 哭 声 ， 不 过 无 论 是 哭 还 是 求 救 都 没 有 任 何 作 用 。 那 一 家 人 全 部 都 死 了 ， 那 座 村 庄 的 人 也 因 恐 惧 而 崩 溃 。 哦 ， 对 我 的 部 落 来 说 ， 那 是 多 么 骄 傲 的 一 天 啊 。 
+str_npc12_home_description_2|和 以 前 一 样 ， 在 尤 瑞 卡 ， 你 除 了 失 落 和 一 大 帮 脏 兮 兮 的 农 夫 之 外 找 不 到 别 的 东 西 。 
+str_npc13_home_description_2|我 之 前 说 “ 差 不 多 ” ， 是 因 为 战 争 很 快 变 得 严 酷 ， 因 为 我 黑 色 的 皮 肤 ， 我 母 亲 常 常 担 心 我 被 当 成 一 个 黑 人 士 兵 。 我 们 部 落 的 酋 长 很 信 任 我 的 母 亲 ， 因 此 他 下 令 不 许 我 接 近 战 斗 。 所 以 ， 如 果 你 想 知 道 为 什 么 我 擅 长 远 距 离 偷 袭 ， 这 就 是 原 因 。 说 实 话 ， 我 真 的 很 喜 欢 那 种 生 活 。 
+str_npc14_home_description_2|靠 那 些 马 ， 夏 安 人 比 他 们 所 有 的 敌 人 都 要 更 快 ， 这 就 是 为 什 么 夏 安 人 是 平 原 上 最 快 的 民 族 。 还 有 很 多 这 样 的 故 事 ， 年 复 一 年 的 在 我 们 部 落 中 流 传 。 
+str_npc15_home_description_2|这 片 沙 漠 让 我 越 来 越 思 念 远 方 那 片 祖 先 留 下 的 土 地 了 。 
+str_npc16_home_description_2|我 到 现 在 还 没 办 法 相 同 到 底 是 什 么 让 一 个 在 该 死 的 沙 漠 中 间 的 村 子 遭 遇 一 场 洪 水 ？ 但 是 我 知 道 我 确 实 有 这 个 能 力 … … 呃 ， 也 许 我 不 该 再 往 那 里 走 了 。 
+str_npc17_home_description_2|之 后 我 工 作 的 更 加 努 力 更 加 迅 速 ， 连 我 自 己 都 吃 了 一 惊 。 虽 然 最 后 他 们 还 是 买 了 那 些 机 器 ， 但 是 我 证 明 了 我 是 一 个 更 好 的 铁 路 工 人 ！ 我 没 有 给 那 些 蒸 汽 大 锤 一 点 机 会 ！ 如 果 你 听 说 个 这 个 故 事 却 没 有 见 过 我 的 话 ， 现 在 你 是 不 是 觉 得 我 的 形 象 更 加 高 大 了 ？ 
+str_npc18_home_description_2|和 以 前 一 样 ， 请 让 我 离 那 堆 该 死 的 狗 屎 远 一 点 。 
+str_npc1_home_recap|我 之 前 住 在 波 士 顿 的 汉 丁 顿 村 。 我 是 个 相 当 出 色 的 冒 险 家 和 射 手 。 我 现 在 只 想 着 找 到 我 在 {s21}遇 到 的 一 个 妓 女 ， 尽 管 我 可 能 永 远 都 找 不 着 她 。 
+str_npc2_home_recap|我 来 自 遥 远 的 中 国 ！ 我 坐 船 经 过 大 海 ， 然 后 就 一 直 在 修 筑 铁 路 。 为 了 故 乡 的 家 人 我 工 作 起 来 比 谁 都 努 力 。 可 谁 能 想 到 整 条 铁 路 完 工 后 我 会 被 他 们 一 脚 踹 开 ！ 我 失 业 了 ！ 
+str_npc3_home_recap|我 当 然 是 一 个 小 丑 ， 你 这 个 傻 瓜 ！ 难 道 你 还 指 望 我 能 告 诉 你 什 么 别 的 吗 ？ 
+str_npc4_home_recap|我 在 墨 尔 本 出 生 和 成 长 ， 这 让 我 和 德 克 萨 斯 的 风 俗 格 格 不 入 。 
+str_npc5_home_recap|我 的 故 乡 是 英 格 兰 ， 但 我 爱 上 了 西 部 。 在 边 境 帮 助 到 那 些 需 要 帮 助 的 人 是 最 能 叫 我 开 心 的 事 。 
+str_npc6_home_recap|在 印 第 安 人 将 它 付 之 一 炬 之 前 ， 我 在 绝 望 庄 的 生 活 还 算 过 得 去 。 
+str_npc7_home_recap|我 是 奥 赛 治 部 落 的 一 名 光 荣 成 员 ， 为 了 躲 避 我 的 敌 人 ， 我 一 直 在 整 片 土 地 上 旅 行 。 
+str_npc8_home_recap|我 在 南 北 战 争 中 为 北 方 服 务 ， 我 曾 希 望 有 朝 一 日 能 够 成 为 巨 岩 岭 的 保 安 官 ， 但 是 我 知 道 ， 他 们 不 会 愿 意 任 命 我 的 。 
+str_npc9_home_recap|我 在 铁 道 边 上 长 大 ， 在 朽 木 村 度 过 了 我 一 生 中 最 幸 福 的 日 子 。 
+str_npc10_home_recap|我 曾 经 是 一 个 幸 福 的 丈 夫 和 父 亲 ， 但 是 当 我 的 家 人 遇 害 后 ， 除 了 燃 烧 着 我 内 心 的 复 仇 火 焰 ， 我 一 无 所 有 。 
+str_npc11_home_recap|我 是 一 个 心 碎 的 女 人 ， 也 是 我 的 部 落 最 后 得 幸 存 者 。 我 唯 一 的 生 存 动 力 就 是 给 那 些 毁 掉 我 部 落 的 的 杂 种 们 一 个 悲 惨 的 死 亡 。 
+str_npc12_home_recap|我 是 一 个 赌 徒 和 枪 手 ， 酒 馆 就 是 我 永 远 的 家 。 不 过 ， 现 在 我 希 望 今 后 的 人 生 能 有 所 改 变 。 
+str_npc13_home_recap|我 是 一 个 黑 人 和 科 曼 奇 女 性 所 生 的 孩 子 ， 我 在 科 曼 奇 的 部 落 中 出 生 长 大 ， 因 此 我 成 为 了 一 名 科 曼 奇 语 翻 译 。 
+str_npc14_home_recap|我 是 夏 安 族 的 猛 犬 斗 士 。 保 护 印 第 安 人 ， 与 白 人 作 战 是 我 的 天 职 和 毕 生 的 誓 言 。 
+str_npc15_home_recap|我 是 奥 格 拉 拉 · 洛 科 塔 部 族 被 放 逐 的 药 师 ， 因 此 我 被 迫 在 这 片 远 离 我 先 祖 的 土 地 上 不 断 漫 游 。 
+str_npc16_home_recap|我 是 你 所 能 见 到 的 最 努 力 ， 最 艰 苦 的 女 性 拓 边 者 。 有 些 人 声 称 我 被 诅 咒 了 ， 但 我 觉 得 我 的 运 气 正 在 逐 渐 变 好 。 
+str_npc17_home_recap|我 在 密 苏 里 州 出 生 和 成 长 ， 我 的 童 年 过 得 无 比 艰 苦 ， 正 因 那 些 艰 苦 的 日 子 ， 我 变 得 如 此 强 壮 。 现 在 ， 我 是 一 个 自 由 的 冒 险 者 。 
+str_npc18_home_recap|就 因 为 我 百 发 百 中 的 枪 法 ， 没 有 一 个 人 在 和 我 决 斗 后 还 能 活 命 ， 而 我 也 因 此 被 四 个 州 悬 赏 。 
+str_npc1_honorific|先 生 
+str_npc2_honorific|先 生 
+str_npc3_honorific|先 生 
+str_npc4_honorific|兄 弟 
+str_npc5_honorific|先 生 
+str_npc6_honorific|伙 计 
+str_npc7_honorific|伙 计 
+str_npc8_honorific|伙 计 
+str_npc9_honorific|女 士 
+str_npc10_honorific|伙 计 
+str_npc11_honorific|女 士 
+str_npc12_honorific|先 生 
+str_npc13_honorific|伙 计 
+str_npc14_honorific|伙 计 
+str_npc15_honorific|伙 计 
+str_npc16_honorific|女 士 
+str_npc17_honorific|伙 计 
+str_npc18_honorific|伙 计 
+str_comment_intro_liege_affiliated|你 是 不 是 跟 这 边 的 某 个 不 法 分 子 有 些 关 系 ？ 我 不 喜 欢 你 们 这 种 人 。 你 想 说 什 么 ？ 
+str_comment_intro_famous_liege|你 的 名 声 来 的 比 你 快 ！ 也 许 你 该 寻 求 一 个 配 得 上 你 的 英 勇 的 领 袖 了 。 
+str_comment_intro_famous_martial|你 的 名 声 来 的 比 你 快 ！ 或 许 我 们 该 在 竞 技 场 上 ， 或 者 战 场 上 来 较 量 一 下 ， 看 看 谁 更 勇 猛 ！ 
+str_comment_intro_famous_badtempered|我 听 说 过 你 。 我 不 喜 欢 无 用 的 争 执 ， 有 什 么 话 你 就 直 说 吧 。 
+str_comment_intro_famous_pitiless|我 知 道 你 的 名 字 ， 它 让 很 多 人 从 心 里 感 到 害 怕 。 很 好 ， 或 许 我 们 该 找 个 时 间 好 好 谈 谈 。 
+str_comment_intro_famous_cunning|哈 ， 我 们 终 于 又 见 面 了 ， 伙 计 。 让 我 们 好 好 谈 谈 吧 。 
+str_comment_intro_famous_sadistic|我 知 道 你 的 名 字 ， 我 担 保 也 有 很 多 悲 伤 的 寡 妇 知 道 它 。 不 过 跟 我 没 关 系 。 
+str_comment_intro_famous_goodnatured|早 就 听 说 过 你 了 。 总 算 能 够 认 识 你 ， 还 真 不 赖 。 
+str_comment_intro_famous_upstanding|我 听 说 过 你 ， 他 们 说 你 是 最 英 勇 的 战 士 。 我 只 希 望 你 的 荣 誉 和 仁 慈 能 与 你 的 勇 猛 相 配 。 
+str_comment_intro_noble_liege|我 看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 你 该 知 道 我 总 在 寻 找 能 为 我 而 战 的 勇 士 ， 如 果 他 们 能 够 证 明 自 己 值 得 我 信 任 的 话 。 
+str_comment_intro_noble_martial|我 看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 或 许 我 们 该 在 竞 技 场 上 ， 或 者 战 场 上 来 较 量 一 下 ， 看 看 谁 更 勇 猛 ！ 
+str_comment_intro_noble_badtempered|我 不 认 得 你 旗 子 上 的 这 个 徽 标 。 一 定 又 是 个 外 乡 人 到 这 里 来 了 ， 好 像 这 里 还 不 够 多 似 的 。 
+str_comment_intro_noble_pitiless|我 看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 毫 无 疑 问 ， 又 一 只 秃 鹰 盯 上 了 战 争 的 尸 体 。 
+str_comment_intro_noble_cunning|我 看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 也 许 有 一 天 你 会 证 明 自 己 是 一 个 伟 大 的 战 士 ， 交 上 这 样 的 朋 友 总 是 很 划 算 的 。 
+str_comment_intro_noble_sadistic|我 看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 或 者 你 是 那 个 该 死 的 浑 身 浮 肿 的 偷 牛 贼 的 私 生 子 ？ 或 者 是 你 偷 了 它 ？ 
+str_comment_intro_noble_goodnatured|我 看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 原 谅 我 的 无 知 ， 朋 友 。 很 高 兴 认 识 你 。 
+str_comment_intro_noble_upstanding|看 你 带 着 面 旗 子 ， 不 过 我 不 认 得 这 个 徽 标 。 毫 无 疑 问 你 是 来 西 部 寻 找 财 富 和 荣 誉 的 。 真 是 这 样 的 话 我 只 请 求 你 对 那 些 战 争 中 无 辜 的 灵 魂 仁 慈 一 些 罢 。 
+str_comment_intro_common_liege|也 许 你 的 出 身 很 平 常 。 但 你 该 知 道 我 总 在 寻 找 能 为 我 而 战 的 勇 士 ， 如 果 他 们 能 够 证 明 自 己 值 得 我 信 任 的 话 。 
+str_comment_intro_common_martial|也 许 你 的 出 身 很 平 常 。 但 如 果 你 想 证 明 你 的 勇 敢 ， 我 很 愿 意 跟 你 在 竞 技 场 上 ， 或 者 战 场 上 来 较 量 一 下 。 
+str_comment_intro_common_badtempered|有 话 快 说 ， 我 可 不 想 浪 费 时 间 去 跟 一 个 冒 险 团 的 士 兵 争 执 什 么 。 
+str_comment_intro_common_pitiless|你 长 得 一 副 雇 佣 军 的 样 子 。 又 一 只 秃 鹰 盯 上 了 战 争 的 尸 体 。 
+str_comment_intro_common_cunning|嗯 ...我 没 有 听 说 过 你 ， 但 你 看 起 来 有 朝 一 日 可 能 会 有 所 成 就 。 
+str_comment_intro_common_sadistic|对 那 些 不 请 自 来 的 ， 没 有 礼 貌 的 人 ， 通 常 我 会 直 接 切 开 他 们 的 喉 咙 。 不 过 大 爷 我 今 天 心 情 不 错 。 
+str_comment_intro_common_goodnatured|嗯 ， 你 看 起 来 蛮 像 一 个 好 人 。 
+str_comment_intro_common_upstanding|冷 静 下 来 ， 记 住 永 远 要 在 武 勇 中 仁 慈 和 磊 落 。 
+str_comment_you_raided_my_village_enemy_benevolent|你 竟 然 在 我 保 护 下 的 {s51}村 庄 屠 杀 无 辜 的 平 民 。 现 在 ， 你 将 为 你 的 罪 行 遭 到 惩 罚 。 
+str_comment_you_raided_my_village_enemy_spiteful|你 掠 夺 了 我 的 {s51}村 庄 ， 毁 坏 我 的 产 业 并 杀 害 我 的 租 户 。 我 要 你 用 血 来 偿 还 ！ 
+str_comment_you_raided_my_village_enemy_coldblooded|你 掠 夺 了 我 的 {s51}村 庄 ， 毁 坏 我 的 产 业 并 杀 害 我 的 租 户 。 在 你 想 再 次 这 样 做 之 前 ， 我 劝 你 三 思 。 
+str_comment_you_raided_my_village_enemy|你 掠 夺 了 我 的 {s51}村 庄 ， 毁 坏 我 的 产 业 并 杀 害 我 保 护 下 的 租 户 。 你 必 须 为 自 己 的 罪 行 付 出 代 价 ！ 
+str_comment_you_raided_my_village_unfriendly_spiteful|你 掠 夺 了 我 的 {s51}村 庄 ， 如 果 你 再 这 样 我 就 像 收 拾 鱼 那 样 捏 爆 你 的 鱼 泡 ！ 
+str_comment_you_raided_my_village_friendly|你 掠 夺 了 我 的 {s51}村 庄 ， 彻 底 毁 掉 了 我 们 之 间 的 关 系 。 
+str_comment_you_raided_my_village_default|你 掠 夺 了 我 的 {s51}村 庄 ， 如 果 你 再 这 样 ， 我 们 真 的 会 打 起 来 。 
+str_comment_you_robbed_my_village_enemy_coldblooded|你 在 我 的 {s51}村 庄 抢 夺 我 的 租 户 ， 我 认 为 这 是 对 我 个 人 的 侮 辱 。 
+str_comment_you_robbed_my_village_enemy|你 竟 然 在 我 保 护 下 的 {s51}村 庄 屠 杀 无 辜 的 平 民 。 我 来 是 为 你 犯 下 的 严 重 罪 行 为 惩 罚 你 。 
+str_comment_you_robbed_my_village_friendly_spiteful|我 听 说 你 在 我 的 {s51}村 庄 ， 抢 夺 我 租 户 的 口 粮 。 我 不 在 乎 让 你 拿 走 点 东 西 ， 但 是 记 住 ， 我 也 是 那 些 村 民 的 申 诉 对 象 。 
+str_comment_you_robbed_my_village_friendly|我 听 说 你 在 我 的 {s51}村 庄 强 行 征 粮 。 我 相 信 如 果 不 是 迫 不 得 已 你 是 不 会 这 么 做 的 。 
+str_comment_you_robbed_my_village_default|你 在 我 的 {s51}村 庄 强 行 征 粮 。 如 果 你 再 这 样 ， 我 们 真 的 会 打 起 来 
+str_comment_you_accosted_my_caravan_enemy|你 竟 然 想 对 我 保 护 下 的 商 队 下 手 ， 看 来 你 的 盗 匪 生 涯 就 要 结 束 了 
+str_comment_you_accosted_my_caravan_default|你 竟 然 想 对 我 保 护 下 的 商 队 下 手 ， 这 种 行 为 必 须 结 束 了 。 
+str_comment_you_helped_villagers_benevolent|我 听 说 你 在 我 的 {s51}村 庄 行 善 。 作 为 领 主 和 保 护 者 我 却 忽 略 了 自 己 的 责 任 ， 非 常 感 激 你 为 我 做 的 这 些 。 
+str_comment_you_helped_villagers_friendly_cruel|我 听 说 你 在 我 的 {s51}村 庄 行 善 。 我 想 你 的 意 图 是 好 的 ， 但 我 不 想 你 再 这 样 随 意 损 害 我 的 威 信 。 
+str_comment_you_helped_villagers_friendly|我 听 说 你 在 我 的 {s51}村 庄 行 善 。 我 不 反 对 你 对 他 们 提 供 帮 助 。 
+str_comment_you_helped_villagers_unfriendly_spiteful|我 听 说 你 在 我 的 {s51}村 庄 行 善 。 看 你 在 我 的 附 庸 民 中 间 赚 取 好 感 真 是 有 趣 ， 不 过 我 劝 你 还 是 去 忙 你 自 己 的 事 情 吧 。 
+str_comment_you_helped_villagers_cruel|我 听 说 你 在 我 的 {s51}村 庄 行 善 。 作 为 领 主 和 保 护 者 ， 那 些 是 我 的 责 任 。 世 道 艰 难 ， 我 也 想 你 的 意 图 是 好 的 ， 但 你 这 样 还 是 在 损 害 我 的 威 信 。 我 要 谢 谢 你 ， 并 请 你 别 管 他 们 。 
+str_comment_you_helped_villagers_default|我 听 说 你 在 我 的 {s51}村 庄 行 善 。 世 道 艰 难 ， 我 也 想 你 的 意 图 是 好 的 ， 但 别 养 成 这 样 的 习 惯 。 作 为 领 主 和 保 护 者 ， 我 不 想 他 们 去 盼 望 一 个 陌 生 人 的 帮 助 。 
+str_comment_you_captured_a_castle_allied_friendly|我 听 说 你 包 围 并 攻 下 了 {s51}。 这 真 是 个 突 如 其 来 的 消 息 ， 我 很 骄 傲 能 称 你 为 我 的 朋 友 。 
+str_comment_you_captured_a_castle_allied_spiteful|我 听 说 你 包 围 并 攻 下 了 {s51}。 干 得 好 ！ 很 快 ， 我 们 就 能 去 占 他 们 的 地 盘 ， 抢 他 们 的 财 宝 ， 还 有 他 们 的 女 人 和 酒 … … 哈 哈 ！ 
+str_comment_you_captured_a_castle_allied_unfriendly_spiteful|我 听 说 你 包 围 并 攻 下 了 {s51}。 你 一 定 交 上 了 狗 屎 运 ， 这 是 他 们 说 的 。 好 好 享 受 吧 ， 在 你 被 赶 出 来 之 前 。 
+str_comment_you_captured_a_castle_allied_unfriendly|我 听 说 你 包 围 并 攻 下 了 {s51}。 不 管 我 们 以 前 有 多 少 分 歧 ， 我 还 是 要 祝 贺 你 。 
+str_comment_you_captured_a_castle_allied|我 听 说 你 包 围 并 攻 下 了 {s51}。 我 们 把 他 们 打 跑 了 ！ 
+str_comment_you_captured_my_castle_enemy_spiteful|我 听 说 你 攻 陷 了 我 的 家 乡 {s51}。 我 希 望 你 能 喜 欢 地 牢 ， 将 来 你 会 在 那 里 待 上 许 多 年 。 
+str_comment_you_captured_my_castle_enemy_chivalrous|你 占 领 了 我 的 封 地 {s51}， 希 望 你 能 给 我 机 会 赢 他 回 来 。 
+str_comment_you_captured_my_castle_enemy|你 有 些 东 西 是 属 于 我 的 --{s51}。 我 会 让 你 放 弃 它 。 
+str_comment_we_defeated_a_lord_unfriendly_spiteful|我 想 你 会 为 我 们 在 {s54}的 胜 利 干 一 杯 。 不 过 还 是 省 省 你 的 酒 吧 ---你 需 要 更 多 的 东 西 ， 才 能 雪 洗 你 之 前 的 羞 辱 。 
+str_comment_we_defeated_a_lord_unfriendly|我 不 会 忘 记 当 初 我 们 如 何 并 肩 作 战 ， 对 抗 {s54}， 但 我 也 不 会 忘 记 那 些 横 在 我 们 之 间 的 东 西 。 
+str_comment_we_defeated_a_lord_cruel|{s54}之 战 是 一 场 伟 大 的 胜 利 ， 对 吧 ？ 我 们 把 敌 人 的 部 队 变 成 了 一 场 乌 鸦 的 盛 宴 ！ 
+str_comment_we_defeated_a_lord_quarrelsome|我 不 会 忘 记 我 们 是 如 何 折 磨 {s54}的 。 我 很 享 受 这 个 。 
+str_comment_we_defeated_a_lord_upstanding|我 不 会 忘 记 我 们 对 {s54}的 胜 利 。 让 我 们 再 次 感 谢 上 帝 ， 并 且 祈 祷 我 们 不 会 变 得 太 骄 傲 。 
+str_comment_we_defeated_a_lord_default|在 {s54}的 战 斗 是 一 个 伟 大 的 胜 利 ， 不 是 吗 ？ 和 你 一 起 战 斗 我 感 到 很 荣 耀 。 
+str_comment_we_fought_in_siege_unfriendly_spiteful|我 猜 测 你 想 为 我 们 攻 下 {s51}干 杯 。 不 过 ， 省 省 你 的 酒 --让 我 们 在 你 洗 净 前 耻 之 后 再 喝 吧 。 
+str_comment_we_fought_in_siege_unfriendly|我 不 会 忘 记 我 们 紧 密 合 作 ， 如 图 暴 风 雨 般 的 席 卷 了 {s51}， 不 过 ， 我 也 不 会 忘 记 我 们 之 间 存 在 的 过 节 。 
+str_comment_we_fought_in_siege_cruel|我 不 会 忘 记 我 们 是 如 何 攻 破 {s51}的 城 墙 并 让 守 卫 者 都 倒 在 剑 下 的 。 这 是 个 美 好 的 回 忆 。 
+str_comment_we_fought_in_siege_quarrelsome|记 得 敌 人 在 我 们 攻 下 {s51}的 城 墙 的 时 候 是 怎 么 尖 叫 的 吗 ？ 他 们 以 为 很 安 全 ！ 我 们 扇 去 了 他 们 脸 上 自 鸣 得 意 的 笑 ！ 
+str_comment_we_fought_in_siege_upstanding|我 不 会 忘 记 我 们 攻 占 了 {s51}。 让 我 们 再 次 感 谢 上 帝 ， 并 且 祈 祷 我 们 不 会 变 得 太 骄 傲 。 
+str_comment_we_fought_in_siege_default|我 不 会 忘 记 我 们 紧 密 合 作 攻 占 了 {s51}。 和 你 一 起 战 斗 我 感 到 荣 耀 。 
+str_comment_we_fought_in_major_battle_unfriendly_spiteful|我 猜 测 你 想 为 我 们 在 {s51}附 近 的 伟 大 胜 利 干 杯 。 不 过 ， 省 省 你 的 酒 --让 我 们 在 你 洗 净 前 耻 之 后 再 喝 吧 。 
+str_comment_we_fought_in_major_battle_unfriendly|不 会 忘 记 我 们 在 {s51}附 近 的 伟 大 战 役 中 的 紧 密 合 作 ， 不 过 ， 我 也 不 会 忘 记 我 们 之 间 存 在 的 过 节 。 
+str_comment_we_fought_in_major_battle_cruel|我 不 会 忘 记 在 {s51}附 近 的 伟 大 战 役 ， 当 我 们 攻 破 敌 人 的 防 线 之 后 他 们 尖 叫 着 在 我 们 面 前 溃 散 。 这 是 一 个 美 好 的 回 忆 。 
+str_comment_we_fought_in_major_battle_quarrelsome|在 {s51}附 近 的 战 斗 很 棒 ， 我 们 把 那 些 混 蛋 赶 跑 了 ！ 
+str_comment_we_fought_in_major_battle_upstanding|不 会 忘 记 在 {s51}附 近 的 伟 大 战 役 中 我 们 并 肩 战 斗 。 让 我 们 再 次 感 谢 上 帝 ， 并 祈 祷 我 们 不 会 变 得 太 骄 傲 。 
+str_comment_we_fought_in_major_battle_default|我 不 会 忘 记 在 {s51}附 近 的 伟 大 战 役 中 我 们 并 肩 战 斗 。 和 你 一 起 战 斗 我 感 到 荣 耀 。 
+str_comment_you_defeated_a_lord_allied_liege|这 么 说 ， 你 和 那 个 流 氓 {s54}交 锋 并 获 得 了 胜 利 。 我 非 常 高 兴 听 到 这 个 消 息 。 
+str_comment_you_defeated_a_lord_allied_unfriendly_spiteful|我 听 说 你 击 败 了 {s54}。 我 估 计 是 走 了 狗 屎 运 。 
+str_comment_you_defeated_a_lord_allied_spiteful|我 听 说 过 你 击 败 了 狗 娘 养 的 {s54}。 阿 ， 我 要 是 能 亲 耳 听 到 他 求 饶 就 好 了 。 
+str_comment_you_defeated_a_lord_allied_unfriendly_chivalrous|我 听 说 你 击 败 了 {s54}。 我 希 望 你 没 有 使 用 卑 鄙 的 手 段 。 
+str_comment_you_defeated_a_lord_allied|我 听 说 你 击 败 了 {s54}。 我 希 望 你 对 胜 利 感 到 高 兴 。 
+str_comment_you_defeated_me_enemy_chivalrous|我 不 会 愤 恨 上 次 你 击 败 了 我 ， 但 是 我 渴 望 下 一 个 回 合 。 
+str_comment_you_defeated_me_enemy_spiteful|我 正 期 待 与 你 再 次 见 面 。 你 的 小 诡 计 不 会 再 让 我 上 当 了 ， 我 将 很 享 受 你 的 求 饶 。 
+str_comment_you_defeated_me_enemy|当 我 们 上 次 相 遇 的 时 候 ， {playername}， 你 比 我 强 。 但 是 我 保 证 再 也 不 会 出 现 那 种 事 了 ！ 
+str_comment_i_defeated_you_enemy_spiteful|还 来 ？ 我 们 再 来 一 回 合 的 话 ， 我 会 用 你 的 肠 子 喂 狗 。 
+str_comment_i_defeated_you_enemy_chivalrous|让 我 再 次 检 验 下 你 的 勇 猛 ， {playername}？ 
+str_comment_i_defeated_you_enemy_benevolent|你 又 来 了 ？ 你 在 家 练 习 了 么 ？ 
+str_comment_i_defeated_you_enemy_coldblooded|你 很 坚 持 不 懈 ， 但 是 很 讨 厌 。 
+str_comment_i_defeated_you_enemy|要 我 教 训 你 多 少 次 你 才 能 学 会 走 远 点 ？ 
+str_comment_we_were_defeated_unfriendly_spiteful|最 后 看 到 你 的 时 候 ， 你 已 经 被 {s54}的 人 打 倒 了 。 我 认 为 你 应 该 对 那 个 灾 难 负 责 。 看 到 你 还 活 着 真 是 太 遗 憾 了 。 
+str_comment_we_were_defeated_unfriendly|最 后 看 到 你 的 时 候 ， 你 已 经 被 {s54}的 人 打 倒 了 。 好 吧 ， 我 发 现 你 还 活 着 。 
+str_comment_we_were_defeated_cruel|最 后 看 到 你 的 时 候 ， 你 已 经 被 {s54}的 人 打 倒 了 。 不 用 担 心 --我 们 会 找 到 他 ， 然 后 让 他 被 自 己 的 胜 利 噎 死 。 
+str_comment_we_were_defeated_default|最 后 看 到 你 的 时 候 ， 你 已 经 被 {s54}的 人 打 倒 了 。 很 高 兴 看 到 你 还 活 得 好 好 的 。 
+str_comment_you_were_defeated_allied_friendly_spiteful|我 听 说 {s54}让 你 很 难 过 。 不 用 担 心 ， 朋 友 --我 会 为 你 找 到 他 ， 并 把 他 的 头 送 给 你 作 礼 物 。 
+str_comment_you_were_defeated_allied_unfriendly_cruel|我 听 说 {s54}嘲 笑 你 的 人 都 象 绵 羊 。 但 是 你 还 活 生 生 的 站 在 这 里 ， 真 是 让 人 失 望 ！ 
+str_comment_you_were_defeated_allied_spiteful|我 听 说 {s54}就 像 碾 碎 蚂 蚁 一 样 把 你 的 步 兵 消 灭 了 。 哈 ！ 小 孩 子 不 应 该 玩 大 人 的 游 戏 。 
+str_comment_you_were_defeated_allied_pitiless|我 听 说 {s54}打 败 了 你 ， 击 溃 了 你 的 军 队 。 真 让 人 沮 丧 … … 
+str_comment_you_were_defeated_allied_unfriendly_upstanding|我 听 说 {s54}打 败 了 你 。 也 许 你 应 该 考 虑 你 是 否 忏 悔 过 自 己 的 任 何 罪 过 ， 这 可 能 是 上 天 用 这 种 方 式 来 惩 罚 你 。 
+str_comment_you_were_defeated_allied_unfriendly|我 听 说 {s54}打 败 了 你 ， 我 说 ， 不 要 让 我 们 太 多 的 兵 被 干 掉 ， 好 不 好 ？ 
+str_comment_you_were_defeated_allied|我 听 说 你 被 {s54}打 败 了 。 但 是 放 宽 心 --很 快 就 时 来 运 转 了 ！ 
+str_comment_you_helped_my_ally_unfriendly_chivalrous|我 听 说 你 从 一 场 很 危 急 的 战 斗 中 解 救 了 {s54}。 不 管 我 怎 么 看 你 这 个 人 ， 我 至 少 很 赞 赏 你 做 到 了 这 个 。 
+str_comment_you_helped_my_ally_unfriendly|【 关 联 应 该 是 零 ， 而 且 这 条 信 息 不 应 该 出 现 】 
+str_comment_you_helped_my_ally_liege|我 听 说 你 紧 要 关 头 的 时 候 解 救 了 我 的 下 属 {s54}。 
+str_comment_you_helped_my_ally_unfriendly_spiteful|我 听 说 你 骑 马 赶 来 拯 救 我 们 可 怜 的 {s54}。 你 是 不 是 认 为 他 是 一 个 悲 惨 的 妇 女 ？ 没 关 系 --这 不 是 什 么 了 不 起 的 错 误 。 
+str_comment_you_helped_my_ally_spiteful|我 听 说 你 把 {s54}从 鞭 打 中 解 救 了 出 来 。 要 我 来 说 的 话 ， 你 本 来 应 该 让 他 得 到 教 训 。 
+str_comment_you_helped_my_ally_chivalrous|我 听 说 你 在 紧 要 关 头 把 {s54}救 了 出 来 。 这 真 是 骑 士 风 度 。 
+str_comment_you_helped_my_ally_default|我 听 说 你 在 紧 要 关 头 把 {s54}救 了 出 来 。 干 的 漂 亮 ！ 
+str_comment_you_abandoned_us_unfriendly_spiteful|你 这 个 卑 鄙 的 家 伙 ！ 你 让 我 们 单 独 抵 抗 {s54}， 是 不 是 ？ 我 唾 弃 你 。 
+str_comment_you_abandoned_us_unfriendly_pitiless|恩 … … 你 在 战 斗 中 把 我 抛 弃 给 {s54}， 是 不 是 ？ 我 将 看 到 你 的 墓 碑 上 写 着 叛 国 者 。 
+str_comment_you_abandoned_us_spiteful|你 在 和 {s54}的 战 斗 中 消 失 了 … … 我 希 望 你 有 一 个 好 的 解 释 。 是 不 是 你 的 肠 胃 有 了 情 况 ？ 是 否 因 为 抖 得 太 厉 害 拿 不 住 武 器 了 ？ 
+str_comment_you_abandoned_us_chivalrous|发 生 什 么 事 了 ？ 你 在 对 {s54}的 战 斗 中 失 踪 了 。 我 只 能 希 望 是 你 受 重 伤 倒 下 了 ， 因 为 我 会 为 和 胆 小 鬼 一 起 战 斗 而 感 到 羞 愧 。 
+str_comment_you_abandoned_us_benefitofdoubt|发 生 什 么 事 了 ？ 你 在 对 {s54}的 战 斗 中 失 踪 了 。 我 估 计 你 一 定 是 受 伤 了 ， 但 是 现 在 看 起 来 很 可 疑 。 
+str_comment_you_abandoned_us_default|发 生 什 么 事 了 ？ 刚 刚 你 还 和 我 们 一 起 与 {s54}战 斗 ， 一 会 功 夫 就 找 不 到 你 了 ？ 
+str_comment_you_ran_from_me_enemy_spiteful|我 们 最 后 一 次 遇 到 的 时 候 ， 你 象 一 条 挨 了 鞭 子 的 狗 从 我 这 里 逃 走 了 。 你 现 在 来 是 再 次 向 我 咆 哮 ， 还 是 请 求 宽 恕 ？ 
+str_comment_you_ran_from_me_enemy_chivalrous|我 们 最 后 一 次 遇 到 的 时 候 ， 你 逃 跑 了 ， 要 象 个 绅 士 一 样 不 屈 的 战 斗 ！ 
+str_comment_you_ran_from_me_enemy_benevolent|当 我 上 次 看 到 你 逃 跑 ， 我 就 希 望 不 再 与 你 决 斗 。 
+str_comment_you_ran_from_me_enemy_coldblooded|上 次 我 们 相 遇 ， 你 逃 跑 了 。 这 是 个 英 明 的 决 定 。 
+str_comment_you_ran_from_me_enemy|上 次 我 们 遇 到 的 时 候 你 能 够 逃 走 ， 但 是 下 次 我 怀 疑 你 还 能 那 么 走 运 么 。 
+str_comment_you_ran_from_foe_allied_chivalrous|他 们 说 你 从 {s54}那 里 逃 跑 了 ， 把 你 的 部 下 留 在 后 面 。 我 希 望 这 不 是 真 的 ， 因 为 这 种 行 为 让 我 们 大 家 蒙 羞 。 
+str_comment_you_ran_from_foe_allied_upstanding|他 们 说 你 从 {s54}那 里 逃 跑 了 ， 把 你 的 部 下 留 在 后 面 。 我 一 般 是 不 相 信 这 些 谣 言 的 ， 并 且 我 也 知 道 让 人 绝 望 的 困 境 产 生 让 人 绝 望 的 压 力 。 但 是 我 请 求 你 还 是 要 注 意 你 的 好 名 誉 ， 因 为 如 果 民 众 听 到 我 们 在 战 场 上 抛 弃 他 们 ， 他 们 就 不 会 为 我 军 而 战 。 
+str_comment_you_ran_from_foe_allied_spiteful|顺 便 说 一 下 ， 他 们 说 你 从 {s54}那 里 象 受 惊 的 小 兔 子 一 样 逃 走 了 ， 丢 下 你 的 部 下 被 屠 宰 。 哈 ！ 多 么 壮 观 的 场 面 ！ 
+str_comment_you_defeated_my_friend_enemy_pragmatic|你 也 许 可 以 打 败 {s54}， 但 是 你 不 可 能 打 败 我 们 所 有 人 。 
+str_comment_you_defeated_my_friend_enemy_chivalrous|我 听 说 你 打 败 了 {s54}， 从 那 时 候 起 他 就 渴 望 与 你 再 次 交 锋 。 
+str_comment_you_defeated_my_friend_enemy_spiteful|你 有 点 名 过 其 实 ， {playername}。 {s54}也 许 败 在 你 的 花 招 之 下 ， 但 是 如 果 你 跟 我 打 ， 你 将 发 现 我 是 一 个 更 加 难 对 付 的 对 手 。 
+str_comment_you_defeated_my_friend_enemy|听 说 你 打 败 了 {s54}。 而 我 将 会 真 正 测 试 你 的 能 力 。 
+str_comment_you_captured_a_lord_allied_friendly_spiteful|我 听 说 你 抓 住 {s54}了 。 我 希 望 你 能 从 他 身 上 勒 索 到 每 一 美 分 。 
+str_comment_you_captured_a_lord_allied_unfriendly_spiteful|我 听 说 你 抓 住 {s54}了 。 你 的 箱 子 里 现 在 一 定 装 满 了 赎 金 。 但 是 很 可 惜 钱 不 能 使 你 从 一 个 低 贱 的 野 狗 变 成 绅 士 的 ！ 
+str_comment_you_captured_a_lord_allied_chivalrous|我 听 说 你 抓 住 {s54}了 。 干 得 不 错 ， 当 然 我 认 为 ， 他 现 在 应 该 受 到 了 与 他 身 份 相 称 的 待 遇 。 
+str_comment_you_captured_a_lord_allied|我 听 说 你 抓 住 {s54}了 。 干 得 不 错 ， 他 的 赎 金 一 定 很 丰 厚 。 
+str_comment_you_let_go_a_lord_allied_chivalrous|我 听 说 你 抓 住 {s54}了 ， 但 是 你 把 他 放 走 了 。 这 样 的 骑 士 精 神 对 我 来 说 是 一 种 荣 誉 。 
+str_comment_you_let_go_a_lord_allied_upstanding|我 听 说 你 抓 住 {s54}了 ， 但 是 你 把 他 放 走 了 。 很 好 ， 这 是 一 个 光 荣 的 做 法 ， 但 是 同 时 也 可 能 是 一 种 危 险 的 做 法 。 
+str_comment_you_let_go_a_lord_allied_coldblooded|我 听 说 你 抓 住 {s54}了 ， 但 是 你 把 他 放 走 了 。 对 你 来 说 ， 这 是 一 件 富 有 骑 士 精 神 的 做 法 ， 但 是 骑 士 精 神 赢 不 了 战 争 。 
+str_comment_you_let_go_a_lord_allied_unfriendly_spiteful|我 听 说 你 抓 住 {s54}了 ， 但 是 你 把 他 放 走 了 。 你 是 多 么 富 有 骑 士 精 神 啊 ！ 不 用 怀 疑 他 遗 留 在 家 的 孤 儿 寡 妇 一 定 想 来 亲 自 称 赞 你 。 
+str_comment_you_let_go_a_lord_allied|我 听 说 你 抓 住 {s54}了 ， 但 是 你 把 他 放 走 了 。 我 不 会 干 涉 你 会 怎 样 处 理 你 自 己 的 俘 虏 。 
+str_comment_you_let_me_go_spiteful|我 们 上 次 相 遇 的 时 候 ， 你 对 我 很 仁 慈 ， 并 放 我 走 了 。 我 希 望 你 喜 欢 跟 我 玩 类 似 猫 捉 老 鼠 的 游 戏 ， 因 为 很 快 我 将 让 你 接 受 我 的 仁 慈 ， 杀 死 或 者 羞 辱 都 由 我 的 想 法 决 定 。 
+str_comment_you_let_me_go_enemy_chivalrous|我 们 上 次 相 遇 的 时 候 ， 你 对 我 很 仁 慈 ， 并 放 我 走 了 。 你 太 有 骑 士 精 神 了 ， 我 不 会 忘 记 你 的 。 但 是 我 同 时 也 必 须 牢 记 我 对 我 的 君 主 发 过 的 誓 言 ， 而 且 我 们 的 国 家 还 在 交 战 中 。 
+str_comment_you_let_me_go_enemy_coldblooded|我 们 上 次 相 遇 的 时 候 ， 你 对 我 很 仁 慈 ， 并 放 我 走 了 。 但 是 我 们 仍 然 使 敌 人 ， 我 不 会 以 同 样 的 方 式 对 你 仁 慈 的 。 
+str_comment_you_let_me_go_enemy|我 们 上 次 相 遇 的 时 候 ， 你 对 我 很 仁 慈 ， 并 放 我 走 了 。 你 很 仁 慈 ， 但 是 我 们 仍 然 在 交 战 中 。 
+str_comment_you_let_me_go_default|我 们 上 次 相 遇 的 时 候 ， 你 对 我 很 仁 慈 ， 并 放 我 走 了 。 你 很 仁 慈 ， 而 且 我 很 高 兴 我 们 的 国 家 不 再 交 战 了 。 
+str_comment_pledged_allegiance_allied_martial_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 统 帅 {s54}了 。 祈 祷 你 不 会 表 现 出 懦 弱 的 样 子 而 使 我 们 都 感 到 丢 脸 。 
+str_comment_pledged_allegiance_allied_martial|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 我 一 直 都 想 和 你 并 肩 对 抗 我 们 的 敌 人 。 
+str_comment_pledged_allegiance_allied_quarrelsome_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 呸 ！ 救 救 你 自 己 吧 ， 离 我 远 点 。 
+str_comment_pledged_allegiance_allied_quarrelsome|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 努 力 和 我 们 的 敌 人 战 斗 ， 尊 敬 你 的 上 司 ， 而 且 不 要 妨 碍 我 。 这 样 我 们 就 能 和 谐 相 处 了 。 
+str_comment_pledged_allegiance_allied_selfrighteous_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 如 果 我 是 他 ， 我 就 不 会 相 信 你 把 厨 房 打 扫 干 净 了 。 
+str_comment_pledged_allegiance_allied_selfrighteous|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 勇 敢 地 战 斗 ， 你 将 会 获 得 更 多 的 报 酬 。 背 叛 我 们 的 话 ， 我 们 会 一 辈 子 记 仇 的 。 
+str_comment_pledged_allegiance_allied_cunning_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 我 不 是 假 装 对 他 的 决 定 而 表 现 的 高 兴 ， 但 是 也 许 让 你 加 入 我 们 的 阵 营 比 加 入 别 的 好 多 了 。 
+str_comment_pledged_allegiance_allied_cunning|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 太 好 了 ， 在 这 个 狂 野 的 西 部 ， 你 这 样 的 能 干 的 战 士 越 多 越 好 。 我 将 看 着 你 成 长 。 
+str_comment_pledged_allegiance_allied_debauched_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 不 用 怀 疑 ， 你 很 快 就 会 背 叛 他 ， 而 我 很 乐 意 看 到 你 受 到 叛 国 者 应 该 受 到 的 下 场 。 
+str_comment_pledged_allegiance_allied_debauched|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 非 常 棒 … … 我 确 信 你 和 我 将 会 成 为 很 要 好 的 朋 友 。 但 记 住 ， 如 果 你 出 卖 我 们 ， 这 将 是 你 犯 的 最 大 的 错 误 。 
+str_comment_pledged_allegiance_allied_goodnatured_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 好 吧 ， 我 不 能 说 我 将 信 任 你 ， 但 是 也 许 在 没 有 确 实 证 据 之 前 是 这 样 。 
+str_comment_pledged_allegiance_allied_goodnatured|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 我 们 的 领 袖 是 一 个 高 尚 的 人 ， 他 会 慷 慨 仁 慈 地 奖 励 忠 心 且 英 勇 的 人 。 
+str_comment_pledged_allegiance_allied_upstanding_unfriendly|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 唉 ， 自 从 我 认 识 你 开 始 ， 我 就 担 心 你 给 我 们 丢 脸 ， 但 是 我 希 望 你 能 证 明 我 是 错 的 。 
+str_comment_pledged_allegiance_allied_upstanding|我 听 说 你 已 经 发 誓 效 忠 我 们 的 领 袖 {s54}了 。 勇 敢 地 和 我 们 的 敌 人 战 斗 ， 但 是 也 要 保 持 忠 诚 和 同 情 。 一 个 好 的 名 声 对 于 部 队 来 说 就 像 利 刃 和 千 里 马 那 样 有 价 值 。 
+str_comment_our_king_granted_you_a_fief_allied_friendly_cruel|我 听 说 {s54}把 {s51}封 给 你 了 。 不 要 忘 记 ， 不 要 鞭 打 和 搜 刮 这 些 农 民 。 
+str_comment_our_king_granted_you_a_fief_allied_friendly_cynical|我 听 说 {s54}把 {s51}封 给 你 了 。 我 很 高 兴 看 到 你 的 繁 荣 ， 但 要 当 心 。 人 心 险 恶 ， 嫉 妒 和 贪 婪 是 财 富 的 左 右 邻 居 。 多 跟 我 打 交 道 ， 我 会 照 顾 你 的 。 
+str_comment_our_king_granted_you_a_fief_allied_friendly|我 听 说 {s54}把 {s51}封 给 你 了 。 希 望 你 的 新 封 地 变 得 繁 荣 起 来 。 
+str_comment_our_king_granted_you_a_fief_allied_unfriendly_upstanding|我 听 说 {s54}把 {s51}封 给 你 了 。 但 是 要 记 得 ， 骄 兵 必 败 。 
+str_comment_our_king_granted_you_a_fief_allied_unfriendly_spiteful|我 听 说 {s54}把 {s51}封 给 你 了 。 我 怀 疑 ， 不 管 怎 么 说 ， 这 笔 巨 大 的 财 富 只 是 使 你 变 的 强 大 起 来 ， 当 他 突 然 把 你 丢 进 粪 坑 中 ， 你 的 身 份 就 越 发 显 得 低 微 。 
+str_comment_our_king_granted_you_a_fief_allied_spiteful|我 听 说 {s54}把 {s51}封 给 你 了 。 我 希 望 你 能 确 实 得 到 我 们 领 袖 的 称 赞 。 
+str_comment_our_king_granted_you_a_fief_allied|我 听 说 {s54}把 {s51}封 给 你 了 。 你 一 个 人 似 乎 干 得 挺 不 错 的 。 
+str_comment_you_renounced_your_alliegance_enemy_friendly|我 听 说 你 放 弃 了 你 对 我 们 的 领 袖 {s54}的 效 忠 。 这 令 我 很 伤 心 ， 因 为 我 们 得 在 战 场 上 兵 戎 相 见 了 。 
+str_comment_you_renounced_your_alliegance_friendly|我 听 说 你 放 弃 了 你 对 我 们 的 领 袖 {s54}的 效 忠 。 让 我 们 祈 祷 我 们 不 要 开 始 互 殴 。 
+str_comment_you_renounced_your_alliegance_unfriendly_spiteful|我 一 直 在 {s54}面 前 把 你 形 容 成 一 个 叛 国 者 ， 而 现 在 似 乎 我 的 观 点 被 证 明 是 正 确 的 。 我 希 望 你 准 备 接 受 一 个 叛 国 者 应 该 接 受 的 下 场 。 
+str_comment_you_renounced_your_alliegance_unfriendly_moralizing|我 听 说 你 放 弃 了 你 对 我 们 的 领 袖 {s54}的 效 忠 。 我 不 得 不 把 你 看 作 是 一 个 叛 国 者 。 
+str_comment_you_renounced_your_alliegance_enemy|我 听 说 你 放 弃 了 你 对 我 们 的 领 袖 {s54}的 效 忠 。 好 吧 ， 世 界 的 发 展 总 是 使 老 同 伴 变 成 敌 人 。 
+str_comment_you_renounced_your_alliegance_default|我 听 说 你 放 弃 了 你 对 我 们 的 领 袖 {s54}的 效 忠 。 好 吧 ， 那 是 你 的 事 情 ， 但 是 如 果 我 们 在 战 场 上 相 遇 ， 你 可 别 指 望 我 会 对 你 手 软 。 
+str_personality_archetypes|忠 诚 的 
+str_martial|好 战 的 
+str_quarrelsome|脾 气 不 好 的 
+str_selfrighteous|冷 酷 的 
+str_cunning|狡 诈 的 
+str_debauched|残 酷 成 性 
+str_goodnatured|温 厚 的 
+str_upstanding|正 直 的 
+str_surrender_demand_default|投 降 或 者 去 死 ！ 
+str_surrender_demand_martial|天 你 的 好 运 到 头 了 。 你 可 能 会 和 我 们 死 拼 ， 但 是 现 在 就 投 降 一 样 不 是 什 么 耻 辱 的 事 情 。 
+str_surrender_demand_quarrelsome|我 已 经 把 你 逼 到 绝 路 了 ， 放 弃 吧 。 否 则 我 会 像 碾 死 一 条 狗 一 样 把 你 碾 过 去 。 
+str_surrender_demand_pitiless|你 赢 不 了 我 的 ， 而 且 你 如 果 想 试 试 的 话 ， 我 会 好 好 教 训 你 一 顿 。 投 降 吧 ！ 
+str_surrender_demand_cunning|你 今 天 输 定 了 。 放 弃 吧 ， 不 为 自 己 着 想 ， 也 得 为 你 的 部 下 着 想 吧 ！ 
+str_surrender_demand_sadistic|投 降 ！ 不 然 我 会 把 你 当 鱼 一 样 挖 出 你 的 内 脏 ！ 
+str_surrender_demand_goodnatured|我 们 相 对 你 们 占 了 绝 对 的 优 势 。 投 降 ， 然 后 你 们 将 会 受 到 优 待 。 
+str_surrender_demand_upstanding|你 可 能 会 和 我 们 死 拼 ， 但 是 你 的 许 多 部 下 都 将 被 杀 死 ， 也 许 你 也 会 输 。 投 降 ， 尽 量 避 免 我 们 双 方 不 必 要 的 流 血 牺 牲 吧 。 
+str_surrender_offer_default|停 ！ 我 投 降 ！ 
+str_surrender_offer_martial|停 ！ 我 投 降 ！ 
+str_surrender_offer_quarrelsome|够 了 ！ 今 天 你 赢 了 ， 幸 运 儿 ！ 啊 ， 多 么 耻 辱 啊 ！ 
+str_surrender_offer_pitiless|我 投 降 ！ 你 赢 了 。 今 天 见 鬼 了 ！ 
+str_surrender_offer_cunning|我 投 降 ！ 我 向 你 投 降 ！ 
+str_surrender_offer_sadistic|我 投 降 ！ 我 投 降 ！ 叫 你 的 走 狗 停 手 吧 。 
+str_surrender_offer_goodnatured|我 投 降 ！ 祝 贺 你 ， 你 赢 了 ！ 
+str_surrender_offer_upstanding|我 投 降 ！ 给 予 我 战 争 的 荣 誉 ， 也 请 你 遵 守 信 用 ！ 
+str_prisoner_released_default|我 很 感 激 你 ， {playername}， 我 不 会 忘 记 你 的 恩 情 的 。 
+str_prisoner_released_martial|你 确 实 是 一 个 值 得 尊 敬 的 人 。 我 不 会 忘 记 你 的 恩 情 的 。 
+str_prisoner_released_quarrelsome|我 自 由 了 ？ 呃 … … 那 ， 再 见 吧 。 
+str_prisoner_released_pitiless|谢 谢 你 。 当 你 最 终 被 打 败 的 时 候 ， 我 就 让 你 死 得 痛 快 一 些 。 除 非 … … 除 非 你 愿 意 加 入 我 … … 再 见 了 。 
+str_prisoner_released_cunning|我 ？ 你 是 一 个 善 良 的 人 。 我 以 后 会 想 个 方 法 报 答 你 的 。 
+str_prisoner_released_sadistic|我 ？ 你 的 残 酷 表 现 得 多 优 雅 啊 ， 宁 愿 看 到 我 自 由 并 受 到 羞 辱 ， 也 不 愿 看 到 我 关 在 枷 锁 里 。 你 就 自 己 耀 武 扬 威 吧 ！ 
+str_prisoner_released_goodnatured|你 确 实 是 一 个 值 得 尊 敬 的 人 。 我 不 会 忘 记 你 的 恩 情 的 。 
+str_prisoner_released_upstanding|你 确 实 是 一 个 值 得 尊 敬 的 人 。 我 不 会 忘 记 你 的 恩 情 的 。 
+str_enemy_meet_default|敢 跟 我 较 量 ， 你 是 谁 啊 ？ 
+str_enemy_meet_martial|你 叫 什 么 名 字 ？ 如 果 我 们 开 战 了 ， 我 得 知 道 我 是 和 谁 在 打 仗 。 
+str_enemy_meet_quarrelsome|你 他 妈 的 是 谁 ？ 
+str_enemy_meet_pitiless|你 是 谁 ？ 快 说 ， 以 便 我 就 知 道 我 杀 的 是 谁 。 
+str_enemy_meet_cunning|告 诉 我 你 的 名 字 。 了 解 敌 人 的 名 字 总 是 有 好 处 的 。 
+str_enemy_meet_sadistic|是 谁 ？ 趁 我 还 没 有 割 掉 你 的 舌 头 之 前 快 点 说 。 
+str_enemy_meet_goodnatured|你 叫 什 么 名 字 ？ 如 果 我 们 开 战 了 ， 我 得 知 道 我 是 和 谁 在 打 仗 。 
+str_enemy_meet_upstanding|你 是 谁 ？ 我 想 知 道 是 谁 想 用 武 力 阻 止 我 们 正 义 的 事 业 。 
+str_battle_won_default|今 天 ， 你 证 明 了 你 自 己 是 一 个 可 靠 的 盟 友 。 
+str_battle_won_martial|没 有 什 么 比 在 战 场 上 展 现 个 人 的 勇 武 更 加 有 成 就 感 ！ 
+str_battle_won_quarrelsome|啊 哈 ， 我 们 好 好 教 训 了 这 些 混 蛋 了 ， 是 吧 ？ 
+str_battle_won_pitiless|我 们 只 要 联 合 起 来 ， 就 能 让 敌 人 闻 风 丧 胆 ！ 
+str_battle_won_cunning|现 在 ， 我 们 得 保 持 我 们 的 优 势 ， 那 样 我 们 今 天 的 鲜 血 就 不 算 白 流 。 
+str_battle_won_sadistic|现 在 让 我 们 剥 光 这 些 尸 体 丢 去 喂 乌 鸦 ， 好 让 他 们 知 道 对 抗 我 们 的 人 将 会 是 什 么 下 场 。 
+str_battle_won_goodnatured|这 一 仗 打 得 不 错 ！ 没 有 什 么 比 打 了 胜 仗 更 加 令 人 高 兴 ， 是 吧 ？ 
+str_battle_won_upstanding|现 在 ， 让 我 们 感 谢 上 帝 让 我 们 获 胜 ， 同 时 让 我 们 也 沉 痛 悼 念 那 些 今 天 在 战 场 上 牺 牲 的 战 友 。 
+str_battle_won_grudging_default|今 天 ， 你 在 战 场 上 帮 忙 扭 转 了 局 势 。 不 管 我 怎 么 样 看 你 ， 不 过 你 的 勇 武 是 无 可 挑 剔 的 。 
+str_battle_won_grudging_martial|{playername}--不 管 你 以 前 做 得 怎 样 ， 但 是 今 天 你 证 明 了 你 是 一 个 有 价 值 的 人 
+str_battle_won_grudging_quarrelsome|哼 ， 我 通 常 都 不 想 看 到 你 的 那 张 脸 ， 但 是 我 今 天 还 是 得 感 谢 你 的 帮 忙 。 
+str_battle_won_grudging_pitiless|你 今 天 的 帮 忙 很 受 用 。 我 完 全 没 有 想 到 你 会 这 么 好 心 地 来 帮 我 ， 但 是 我 还 是 得 谢 谢 你 。 
+str_battle_won_grudging_cunning|你 在 我 最 需 要 帮 忙 的 时 候 来 帮 了 我 ， 如 果 我 不 感 谢 你 ， 我 就 显 的 太 不 厚 道 了 。 所 以 … … 我 很 感 激 你 。 
+str_battle_won_grudging_sadistic|啊 ！ 多 么 令 人 感 动 啊 ！ {playername}居 然 来 救 我 了 。 
+str_battle_won_grudging_goodnatured|{playername}！ 我 不 想 说 过 去 我 们 相 处 得 如 何 ， 但 是 你 今 天 在 战 场 上 的 表 现 不 错 。 非 常 感 谢 你 ！ 
+str_battle_won_grudging_upstanding|也 许 过 去 我 对 你 有 些 误 解 。 你 的 到 来 非 常 及 时 。 我 很 感 激 你 。 
+str_battle_won_unfriendly_default|你 来 了 。 好 吧 ， 我 认 为 晚 点 来 总 比 不 来 的 好 。 
+str_battle_won_unfriendly_martial|我 以 前 对 你 说 了 很 多 难 听 且 尖 锐 的 话 ， 但 是 现 在 ， 现 在 就 让 我 们 享 受 胜 利 的 喜 悦 吧 。 
+str_battle_won_unfriendly_quarrelsome|如 果 你 站 在 这 里 想 等 我 来 感 谢 你 ， 你 可 以 继 续 等 下 去 。 我 们 根 本 不 需 要 你 的 帮 忙 ， 但 是 我 猜 你 除 了 帮 助 我 们 以 外 也 没 有 什 么 事 情 可 做 了 ， 是 吧 ？ 
+str_battle_won_unfriendly_pitiless|你 到 这 里 来 就 像 是 一 头 豺 狼 来 抢 狮 子 的 猎 获 物 ， 你 自 己 拿 吧 ， 我 不 会 阻 止 你 的 。 
+str_battle_won_unfriendly_cunning|{playername}… … 虽 然 我 不 打 算 装 出 一 副 我 很 喜 欢 见 到 你 的 样 子 ， 但 是 我 认 为 你 的 到 来 没 有 危 害 。 
+str_battle_won_unfriendly_sadistic|滚 开 ， 吃 腐 肉 的 禽 兽 ！ 这 是 我 个 人 的 胜 利 ， 你 竟 然 想 窃 取 我 的 胜 利 果 实 。 
+str_battle_won_unfriendly_goodnatured|哦 ， 是 你 啊 。 好 吧 ， 我 认 为 我 应 该 感 谢 你 的 帮 助 。 
+str_battle_won_unfriendly_upstanding|谢 谢 你 过 来 帮 忙 。 现 在 在 我 准 备 说 某 些 后 悔 的 话 之 前 ， 我 得 离 开 了 。 
+str_troop_train_request_default|我 需 要 像 你 这 样 的 人 把 他 们 训 练 得 像 个 样 子 。 
+str_troop_train_request_martial|他 们 需 要 有 人 向 他 们 展 示 一 下 勇 猛 的 含 义 。 
+str_troop_train_request_quarrelsome|又 肥 又 懒 的 杂 种 。 他 们 让 我 想 吐 。 
+str_troop_train_request_pitiless|他 们 怕 敌 人 胜 过 怕 我 ， 但 是 以 后 将 不 会 是 这 样 。 
+str_troop_train_request_cunning|但 是 人 就 像 剑 一 样 ， 经 过 火 的 锻 炼 才 能 变 得 坚 强 起 来 。 
+str_troop_train_request_sadistic|他 们 需 要 有 人 拿 着 铁 鞭 在 他 们 背 后 抽 打 以 激 起 他 们 的 勇 气 ， 或 者 扼 杀 他 们 的 努 力 。 
+str_troop_train_request_goodnatured|他 们 是 不 错 的 小 伙 子 ， 但 是 我 认 为 现 在 让 他 们 上 战 场 好 像 太 早 了 。 
+str_troop_train_request_upstanding|带 领 他 们 以 他 们 现 在 的 状 况 去 打 仗 的 话 等 于 是 要 我 谋 杀 他 们 。 
+str_unprovoked_attack_default|什 么 ？ 为 什 么 你 要 攻 击 我 们 ？ 
+str_unprovoked_attack_martial|我 不 反 对 使 用 武 力 解 决 问 题 ， 但 是 我 问 你 你 为 什 么 要 攻 击 我 们 ？ 
+str_unprovoked_attack_quarrelsome|你 犯 了 一 个 大 错 误 ， 小 子 。 你 以 为 你 现 在 在 干 的 是 什 么 事 ？ 
+str_unprovoked_attack_pitiless|哦 ？ 如 果 你 今 天 想 死 的 话 ， 我 将 很 高 兴 成 全 你 。 但 是 我 十 分 渴 望 了 解 你 到 底 想 实 现 什 么 目 的 。 
+str_unprovoked_attack_cunning|真 的 吗 ？ 我 认 为 你 的 做 法 很 不 明 智 。 你 想 从 中 得 到 什 么 呢 ？ 
+str_unprovoked_attack_sadistic|你 在 干 什 么 ？ 你 喜 欢 你 的 眼 睛 被 挖 出 来 吗 ？ 
+str_unprovoked_attack_goodnatured|为 什 么 你 要 这 么 做 ？ 我 们 似 乎 没 有 仇 啊 。 
+str_unprovoked_attack_upstanding|这 是 一 个 无 故 的 袭 击 ， 你 为 什 么 要 这 么 做 ？ 
+str_unnecessary_attack_default|不 是 时 间 紧 的 话 ， 我 将 毫 不 犹 豫 地 砍 翻 你 ， 但 是 我 给 你 机 会 ， 你 现 在 就 从 这 里 消 失 。 
+str_unnecessary_attack_martial|我 非 常 渴 望 接 受 你 的 挑 战 ， 然 而 我 还 是 要 给 你 一 分 钟 的 考 虑 一 下 自 己 的 所 作 所 为 。 
+str_unnecessary_attack_quarrelsome|呸 ！ 今 天 我 没 有 心 情 跟 你 胡 闹 ， 滚 开 。 
+str_unnecessary_attack_pitiless|我 今 天 心 情 很 好 ， 我 就 装 做 我 没 有 听 见 你 说 的 话 。 
+str_unnecessary_attack_cunning|我 没 有 看 出 你 与 我 为 敌 能 得 到 什 么 好 处 。 也 许 你 应 该 骑 马 走 开 。 
+str_unnecessary_attack_sadistic|我 不 想 把 时 间 浪 费 到 你 这 样 的 鼠 辈 上 ， 滚 开 。 
+str_unnecessary_attack_goodnatured|我 没 有 看 出 你 挑 起 战 争 能 得 到 什 么 好 处 ， 你 还 是 走 开 吧 。 
+str_unnecessary_attack_upstanding|如 果 你 想 打 的 话 ， 那 我 就 成 全 你 ， 但 是 我 不 会 给 你 放 弃 的 机 会 的 。 
+str_lord_challenged_default|如 你 所 愿 ， 准 备 去 死 吧 ！ 
+str_lord_challenged_martial|好 吧 ， 准 备 自 卫 吧 ！ 
+str_lord_challenged_quarrelsome|你 ， 放 肆 的 家 伙 ！ 我 要 你 将 你 碎 尸 万 段 ！ 
+str_lord_challenged_pitiless|如 果 你 想 死 的 话 ， 那 我 就 成 全 你 。 
+str_lord_challenged_cunning|好 吧 ， 如 果 你 不 给 我 机 会 的 话 … … 
+str_lord_challenged_sadistic|你 ， 肮 脏 的 家 伙 ！ 我 会 叫 你 后 悔 出 生 在 这 个 世 界 上 ！ ！ 
+str_lord_challenged_goodnatured|很 好 。 我 本 希 望 我 们 可 以 避 免 战 斗 ， 但 是 我 明 白 那 是 不 可 能 的 了 。 
+str_lord_challenged_upstanding|就 这 样 啊 。 你 不 去 了 解 原 因 令 我 感 到 悲 哀 。 
+str_lord_mission_failed_default|我 很 失 望 ， 但 是 我 确 信 你 以 后 会 有 更 多 的 机 会 去 弥 补 你 的 过 失 。 
+str_lord_mission_failed_martial|试 图 为 你 的 任 务 失 败 找 理 由 是 不 光 荣 的 ， 但 是 我 接 受 你 说 的 。 
+str_lord_mission_failed_quarrelsome|你 失 败 ？ 呸 ！ 我 早 就 该 猜 到 会 是 这 样 的 。 
+str_lord_mission_failed_pitiless|你 失 败 了 ？ 嗯 ， 你 令 我 感 到 很 失 望 。 你 做 事 太 欠 考 虑 了 。 
+str_lord_mission_failed_cunning|呃 ， 我 很 失 望 ， 但 是 没 有 人 保 证 幸 运 的 风 总 是 吹 向 他 们 走 的 路 。 
+str_lord_mission_failed_sadistic|这 是 真 的 吗 ？ 那 些 使 我 失 望 的 人 ， 我 通 常 都 不 会 让 他 们 活 着 为 此 事 反 悔 的 。 
+str_lord_mission_failed_goodnatured|哦 ， 好 吧 。 不 管 怎 么 说 ， 那 件 事 成 功 的 希 望 不 大 。 谢 谢 你 付 出 的 努 力 。 
+str_lord_mission_failed_upstanding|很 好 ， 我 确 定 你 已 经 尽 全 力 了 。 
+str_lord_follow_refusal_default|跟 随 你 ？ 你 忘 了 你 的 身 份 了 吧 。 
+str_lord_follow_refusal_martial|也 许 有 一 天 你 能 成 为 一 个 勇 敢 且 值 得 尊 敬 的 战 士 ， 那 时 候 我 将 跟 随 你 。 但 是 不 是 今 天 。 
+str_lord_follow_refusal_quarrelsome|跟 随 像 你 这 样 的 人 ？ 我 可 不 想 这 么 做 。 
+str_lord_follow_refusal_pitiless|像 我 这 样 的 领 袖 不 会 跟 随 像 你 这 样 的 人 。 
+str_lord_follow_refusal_cunning|首 先 你 要 向 我 证 明 一 下 你 不 是 那 种 把 我 带 进 灾 难 的 人 ， 然 后 我 也 许 会 跟 随 你 。 
+str_lord_follow_refusal_sadistic|不 行 ！ 你 得 跟 着 我 就 像 条 被 调 教 的 恶 狗 跟 着 它 主 人 一 样 。 
+str_lord_follow_refusal_goodnatured|呃 ， 我 现 在 正 好 有 任 务 在 身 。 以 后 再 说 吧 。 
+str_lord_follow_refusal_upstanding|你 得 先 证 明 你 是 个 好 的 领 导 者 ， 然 后 我 才 会 跟 着 你 。 
+str_lord_insult_default|低 级 混 混 
+str_lord_insult_martial|不 光 彩 的 流 氓 
+str_lord_insult_quarrelsome|道 德 败 坏 的 杂 种 
+str_lord_insult_pitiless|出 身 低 微 的 小 人 物 
+str_lord_insult_cunning|粗 心 的 白 痴 
+str_lord_insult_sadistic|流 鼻 涕 的 坏 蛋 
+str_lord_insult_goodnatured|讨 厌 的 家 伙 
+str_lord_insult_upstanding|可 耻 的 恶 棍 
+str_rebellion_dilemma_default|【 领 袖 】 
+str_rebellion_dilemma_martial|{s45} 显 然 受 到 了 不 公 正 的 对 待 。 尽 管 我 曾 向 {s46} 宣 誓 ， 但 如 果 他 是 非 法 篡 夺 到 现 在 的 位 置 的 话 ， 我 也 没 有 义 务 支 持 他 。 
+str_rebellion_dilemma_quarrelsome|嗯 。 {s46}从 来 没 有 给 我 我 应 得 的 东 西 ， 所 以 我 并 不 认 为 我 欠 他 很 多 。 无 论 如 何 ， 也 许 {s45}不 是 更 好 ， 而 {s46}至 少 人 们 都 知 道 。 
+str_rebellion_dilemma_pitiless|嗯 。 {s45}说 他 是 真 正 应 该 领 导 我 们 的 人 。 这 很 好 — — 这 让 我 对 {s46}不 再 忠 诚 。 但 我 还 是 得 仔 细 掂 量 我 的 决 定 。 
+str_rebellion_dilemma_cunning|嗯 。 我 向 {s46}宣 誓 效 忠 ， 我 们 的 平 民 们 的 力 量 还 没 有 随 着 效 忠 给 他 。 我 们 的 责 任 是 用 我 们 自 己 的 才 能 管 理 ， 不 折 不 扣 执 行 命 令 ， 以 及 防 止 所 有 可 能 的 战 争 。 
+str_rebellion_dilemma_sadistic|嗯 。 在 这 个 坏 透 了 的 世 界 ， 一 个 贤 人 必 须 要 为 他 自 己 考 虑 ， 就 和 其 他 人 一 样 。 那 么 — — 从 这 里 面 我 能 得 到 什 么 ？ 
+str_rebellion_dilemma_goodnatured|我 不 知 道 该 说 什 么 。 我 向 {s46}宣 誓 认 可 他 为 合 法 的 统 治 者 ， 但 如 果 他 不 是 法 定 的 统 治 者 ， 我 不 知 道 我 是 否 还 受 誓 言 的 限 制 。 
+str_rebellion_dilemma_upstanding|很 麻 烦 。 直 接 宣 告 我 不 再 效 忠 于 {s46}是 件 很 严 重 的 事 情 ， 而 解 除 联 盟 会 让 我 们 的 领 地 从 没 落 转 成 为 无 政 府 状 态 。 我 还 是 保 证 会 支 持 现 在 的 合 法 政 府 ， 而 {s45}还 是 拥 有 这 个 国 家 的 领 导 权 。 
+str_rebellion_dilemma_2_default|【 领 袖 】 
+str_rebellion_dilemma_2_martial|另 一 方 面 ， {s46}曾 经 领 导 着 我 们 ， 而 我 讨 厌 断 绝 我 的 效 忠 。 
+str_rebellion_dilemma_2_quarrelsome|那 么 告 诉 我 ， 为 什 么 我 要 抛 弃 我 认 识 的 人 ， 而 去 选 择 我 个 不 认 识 的 {reg3?人 :那 杂 种 }？ 
+str_rebellion_dilemma_2_pitiless|被 询 问 我 将 立 谁 为 这 片 大 地 的 {reg3?统 治 者 :领 袖 }， 会 让 我 处 于 一 种 非 常 危 险 的 境 地 。 然 而 那 时 也 将 成 为 大 好 的 时 机 ， 对 我 来 说 获 取 回 报 也 是 我 的 权 益 ！ 
+str_rebellion_dilemma_2_cunning|{s46}已 被 质 疑 ， 因 此 他 将 不 能 像 那 些 统 治 权 没 有 被 质 疑 的 人 那 样 政 权 稳 定 。 然 而 如 果 {s45}用 武 力 取 得 领 导 权 ， {reg3?她 :他 }将 不 会 像 那 些 和 平 取 得 领 导 权 的 人 那 样 政 权 稳 定 。 
+str_rebellion_dilemma_2_sadistic|也 许 如 果 我 加 入 {s45}， 我 会 得 到 回 报 。 但 也 许 如 果 我 把 你 的 头 带 给 {s46}， 他 会 给 我 更 大 的 回 报 。 
+str_rebellion_dilemma_2_goodnatured|{s46}待 我 不 薄 ， 然 而 他 的 确 对 {s45}做 的 不 对 。 我 在 犹 豫 断 绝 我 对 {s46}的 效 忠 ， 然 而 我 还 是 不 认 为 支 持 非 正 义 的 一 方 是 正 确 的 。 
+str_rebellion_dilemma_2_upstanding|我 觉 得 我 必 须 为 了 领 地 尽 力 做 任 何 事 情 ， 来 避 免 它 因 为 内 战 而 被 敌 人 掠 夺 后 荒 废 掉 。 
+str_rebellion_prior_argument_very_favorable|我 已 经 听 到 了 一 些 支 持 你 的 候 选 人 获 得 领 导 权 的 意 见 ， 而 我 有 意 倾 向 这 些 意 见 。 
+str_rebellion_prior_argument_favorable|我 已 经 听 到 了 一 些 支 持 你 的 候 选 人 获 得 领 导 权 的 意 见 ， 而 我 有 意 倾 向 这 些 意 见 。 
+str_rebellion_prior_argument_unfavorable|我 已 经 听 到 了 一 些 支 持 你 的 候 选 人 获 得 领 导 权 的 意 见 ， 而 我 并 不 认 可 这 些 意 见 。 
+str_rebellion_prior_argument_very_unfavorable|我 已 经 听 到 了 一 些 支 持 你 的 候 选 人 获 得 领 导 权 的 意 见 ， 但 是 我 不 同 意 其 中 大 部 分 的 意 见 。 
+str_rebellion_rival_default|【 领 袖 】 
+str_rebellion_rival_martial|{s49}你 的 盟 友 {s44}曾 经 怀 疑 我 的 荣 耀 与 勇 气 。 我 好 不 容 易 得 到 了 在 战 场 上 和 他 面 对 面 的 机 会 ， 并 让 他 收 回 他 说 的 话 。 
+str_rebellion_rival_quarrelsome|{s49}你 在 帮 {s44}工 作 。 他 是 个 狡 猾 的 狐 狸 ， 我 一 点 也 不 相 信 他 。 
+str_rebellion_rival_pitiless|{s49}你 似 乎 在 谋 求 {s44}的 帮 助 — — 那 个 人 很 软 弱 ， 并 且 一 点 也 不 适 合 管 理 领 土 ， 而 且 我 一 直 很 讨 厌 那 个 人 。 
+str_rebellion_rival_cunning|{s49}{s44}， 那 个 人 已 经 加 入 了 你 ， 是 个 既 不 听 命 令 又 爱 吵 架 ， 而 且 没 有 责 任 心 的 人 。 
+str_rebellion_rival_sadistic|{s49}我 不 想 和 你 的 盟 友 {s44}一 起 作 战 ， 那 个 人 的 道 德 观 令 人 恶 心 。 
+str_rebellion_rival_goodnatured|{s49}我 不 想 勉 强 和 {s44}在 同 一 方 ， 那 个 人 声 名 狼 藉 。 
+str_rebellion_rival_upstanding|{s49}你 的 盟 友 {s44}在 我 看 来 是 个 危 险 ， 不 可 靠 ， 而 且 非 常 不 道 德 的 人 。 
+str_rebellion_argument_favorable|我 尊 重 你 的 一 系 列 意 见 
+str_rebellion_argument_neutral|我 认 为 你 的 那 些 意 见 不 足 以 说 服 人 
+str_rebellion_argument_unfavorable|我 觉 得 你 的 论 点 不 具 说 服 力 
+str_rebellion_persuasion_favorable|那 样 的 话 是 能 说 服 我 点 
+str_rebellion_persuasion_neutral|你 说 的 很 有 道 理 
+str_rebellion_persuasion_unfavorable|我 不 相 信 你 说 的 话 
+str_rebellion_relation_very_favorable|我 非 常 尊 敬 你 本 人 。 
+str_rebellion_relation_favorable|我 了 解 并 且 尊 敬 你 本 人 。 
+str_rebellion_relation_neutral|我 不 了 解 也 不 想 了 解 你 。 
+str_rebellion_relation_unfavorable|我 不 信 任 你 。 
+str_and_comma_3|此 外 ， 
+str_but_comma_3|可 是 ， 
+str_and_comma_1|， 并 且 
+str_but_comma_1|， 但 是 
+str_and_comma_2|。 而 且 ， 
+str_but_comma_2|。 虽 然 如 此 ， 
+str_rebellion_agree_default|【 领 袖 】 
+str_rebellion_agree_martial|我 已 经 决 定 。 我 要 支 持 {s45}作 为 合 法 的 领 袖 。 
+str_rebellion_agree_quarrelsome|啊 哈 ， 我 已 经 考 虑 了 很 久 。 我 不 是 很 喜 欢 {s46}。 让 我 们 把 他 赶 下 台 。 
+str_rebellion_agree_pitiless|你 很 幸 运 。 我 决 定 加 入 你 们 。 请 不 要 让 我 后 悔 这 个 决 定 。 
+str_rebellion_agree_cunning|这 是 一 个 极 其 危 险 的 决 定 ， 但 经 过 我 的 深 思 熟 虑 ， 我 决 定 加 入 你 们 。 希 望 这 我 选 择 对 了 。 
+str_rebellion_agree_sadistic|我 已 经 决 定 了 。 我 会 支 持 你 的 候 选 人 {s45}。 但 你 最 好 确 保 我 得 到 丰 厚 的 回 报 ！ 
+str_rebellion_agree_goodnatured|好 吧 。 我 认 为 {s45} 会 成 为 一 名 优 秀 的 的 统 领 。 我 会 加 入 你 们 的 。 
+str_rebellion_agree_upstanding|就 这 样 吧 。 我 的 首 先 要 对 这 个 国 家 负 责 ， 为 了 维 护 法 律 ， 我 将 背 弃 {s45}并 放 弃 对 {s46}的 效 忠 。 如 果 我 做 错 了 ， 愿 上 天 原 谅 我 。 
+str_rebellion_refuse_default|【 领 袖 】 
+str_rebellion_refuse_martial|对 不 起 。 {s45}有 一 个 很 好 的 主 张 ， 但 这 不 足 以 让 我 背 弃 {s46}。 我 将 依 然 忠 于 我 的 统 领 。 
+str_rebellion_refuse_quarrelsome|不 。 你 拥 护 的 {s45}太 嫩 了 ， 没 有 能 力 管 理 这 个 国 家 。 我 还 是 追 随 {s46}。 
+str_rebellion_refuse_pitiless|不 。 我 不 会 加 入 你 们 的 谋 反 。 我 认 为 这 就 像 是 一 个 孩 子 发 脾 气 ， 因 为 被 没 收 了 一 个 玩 具 一 样 。 我 会 坚 持 支 持 {s46}， 他 的 能 力 是 经 过 考 验 的 。 
+str_rebellion_refuse_cunning|对 不 起 。 你 没 有 给 我 相 信 你 会 胜 利 的 理 由 。 许 多 人 会 死 ， 我 可 不 想 那 样 。 我 还 是 会 继 续 支 持 {s46}。 
+str_rebellion_refuse_sadistic|不 。 我 不 再 参 与 你 的 小 游 戏 。 你 想 夺 取 领 袖 的 位 置 ， 但 我 想 你 只 会 得 到 一 个 断 头 台 的 位 置 ， 而 我 会 站 在 {s46}的 旁 边 看 着 刽 子 手 的 斧 头 落 下 。 
+str_rebellion_refuse_goodnatured|对 不 起 。 我 不 认 为 背 叛 {s46}是 对 的 。 不 久 我 们 就 会 在 战 场 上 相 遇 。 
+str_rebellion_refuse_upstanding|对 不 起 。 {s45}的 主 张 并 不 足 以 让 我 发 动 这 片 领 土 上 可 怜 的 穷 人 进 行 全 民 骚 乱 。 我 还 是 会 继 续 支 持 {s46}。 就 算 我 做 错 了 上 天 也 会 原 谅 我 。 
+str_talk_later_default|【 领 袖 】 
+str_talk_later_martial|现 在 不 是 谈 政 治 的 时 候 ！ 我 今 天 带 着 许 多 追 随 我 的 将 领 而 来 ， 他 们 都 全 副 武 装 准 备 战 斗 。 你 最 好 做 好 准 备 开 始 作 战 。 
+str_talk_later_quarrelsome|周 围 现 在 全 是 人 。 你 还 指 望 我 和 你 讨 论 要 不 要 谋 反 ？ 你 当 我 是 什 么 ？ 一 个 地 道 的 白 痴 ？ 
+str_talk_later_pitiless|闭 嘴 ！ 无 论 我 对 这 件 事 有 什 么 要 说 的 ， 我 都 不 会 在 在 这 说 ， 我 们 周 围 现 在 全 是 人 ！ 
+str_talk_later_cunning|这 个 时 间 或 者 地 点 都 完 全 不 适 合 进 行 这 样 的 一 场 谈 话 。 也 许 我 们 可 以 过 一 会 或 者 在 其 他 地 方 再 谈 ， 但 现 在 我 们 依 然 是 敌 人 。 
+str_talk_later_sadistic|你 应 该 闭 上 你 的 鸟 嘴 ！ 你 能 想 像 如 果 其 他 的 将 领 听 到 我 们 讨 论 叛 国 的 事 情 ， 那 个 后 果 有 多 严 重 吗 ？ 
+str_talk_later_goodnatured|你 想 和 我 谈 叛 国 的 事 情 是 吧 ？ 还 是 等 我 们 周 围 没 什 么 人 的 时 候 再 谈 吧 ， 到 那 时 我 再 听 听 你 要 说 什 么 。 
+str_talk_later_upstanding|无 论 我 对 现 任 领 导 的 合 法 性 有 何 看 法 ， 我 也 不 会 在 这 里 且 这 个 地 点 拿 出 来 讨 论 的 。 如 果 我 们 下 次 能 私 下 见 面 的 话 ， 我 将 好 好 听 听 你 的 想 法 。 但 是 现 在 ， 请 把 我 当 作 是 你 的 敌 人 
+str_gossip_about_character_default|据 说 {s6}是 个 无 趣 的 家 伙 。 
+str_gossip_about_character_martial|据 说 {s6}是 个 战 争 狂 。 
+str_gossip_about_character_quarrelsome|据 说 {s6}很 快 就 要 和 另 一 个 领 主 开 战 ， 因 为 那 个 人 拿 他 的 鼻 子 开 玩 笑 。 
+str_gossip_about_character_selfrighteous|我 听 说 {s6}处 死 了 一 名 随 从 因 为 那 个 不 幸 的 家 伙 在 他 的 猎 场 里 杀 死 了 一 头 鹿 。 
+str_gossip_about_character_cunning|据 说 {s6}是 个 狡 猾 的 对 手 。 
+str_gossip_about_character_sadistic|据 说 {s6}喜 欢 拷 打 他 的 敌 人 。 我 不 想 跟 这 种 人 有 什 么 矛 盾 。 
+str_gossip_about_character_goodnatured|据 说 {s6}是 个 好 人 ， 很 善 待 他 领 地 上 的 人 民 。 所 作 所 为 比 大 多 数 贵 族 都 好 。 
+str_gossip_about_character_upstanding|人 们 都 说 替 {s6}工 作 是 件 不 错 的 事 。 他 对 他 的 属 下 很 好 ， 如 果 他 们 干 的 好 还 会 有 回 报 。 
+str_latest_rumor|你 听 到 关 于 {s6}最 近 一 次 的 传 闻 是 ： 
+str_swadian_rebellion_pretender_intro|我 是 艾 索 娜 ， 芮 尔 典 的 合 法 王 后 。 
+str_vaegir_rebellion_pretender_intro|我 叫 维 迪 姆 。 有 人 叫 我 “ 杂 种 ” 。 我 是 维 吉 亚 的 一 名 王 子 ， 但 是 根 据 我 的 权 利 我 应 该 做 他 们 的 领 袖 ， 而 不 是 我 的 堂 兄 弟 亚 罗 格 尔 克 。 
+str_khergit_rebellion_pretender_intro|我 是 达 斯 塔 姆 可 汗 ， 是 杰 拉 克 可 汗 的 儿 子 ， 也 是 库 吉 特 的 合 法 可 汗 。 
+str_nord_rebellion_pretender_intro|我 是 先 知 勒 斯 汶 ， 卡 拉 迪 亚 诺 德 人 合 法 领 袖 老 哈 克 瑞 姆 的 儿 子 。 
+str_rhodok_rebellion_pretender_intro|我 是 凯 斯 托 领 主 ， 罗 多 克 的 合 法 领 袖 ， 我 将 推 翻 暴 君 ， 带 给 罗 多 克 人 民 自 由 。 
+str_swadian_rebellion_pretender_story_1|我 是 伊 斯 特 瑞 奇 领 袖 唯 一 的 孩 子 。 虽 然 我 是 女 性 ， 但 他 像 对 待 儿 子 一 样 爱 我 ， 父 亲 多 次 在 显 贵 们 面 前 宣 称 我 是 他 的 继 承 人 ， 没 人 怀 疑 他 的 决 定 。 没 有 法 律 禁 止 一 个 女 人 作 为 统 治 者 ， 是 的 ， 我 们 芮 尔 典 人 一 直 在 传 颂 着 那 些 在 遥 远 过 去 统 治 我 们 的 女 勇 士 。 
+str_vaegir_rebellion_pretender_story_1|在 我 小 时 候 父 亲 就 去 世 了 ， 他 的 兄 弟 贝 尔 勒 克 作 为 摄 政 王 照 顾 我 。 这 个 篡 位 者 并 没 有 打 算 将 王 冠 给 我 ， 他 利 用 权 力 指 控 我 母 亲 通 奸 ， 同 时 声 称 我 不 是 父 亲 所 生 ， 母 亲 被 以 叛 国 罪 处 决 ， 而 我 被 宣 布 为 私 生 子 。 
+str_khergit_rebellion_pretender_story_1|塞 加 可 汗 和 我 是 老 可 汗 杰 拉 克 同 父 异 母 的 兄 弟 。 我 是 幼 子 ， 但 所 有 认 识 老 可 汗 的 人 都 会 证 明 父 亲 最 器 重 我 ， 因 为 我 对 国 家 有 强 烈 的 责 任 感 。 而 塞 加 整 天 忙 于 狩 猎 和 宴 会 ， 借 此 笼 络 了 大 部 分 父 亲 手 下 那 些 自 甘 堕 落 的 将 军 。 
+str_nord_rebellion_pretender_story_1|我 被 称 为 先 知 ， 是 因 为 我 旅 行 了 漫 长 的 路 途 ， 甚 至 像 诺 德 人 一 样 生 活 ， 就 是 为 了 寻 求 知 识 。 在 我 年 轻 的 时 候 ， 父 亲 将 我 送 到 海 外 旅 行 ， 在 很 多 法 庭 和 大 学 里 学 习 。 你 需 要 明 白 ， 一 旦 诺 德 人 将 自 己 称 为 卡 拉 迪 亚 帝 国 的 后 人 ， 那 么 他 们 一 定 会 行 动 起 来 ， 他 们 懂 得 法 律 和 文 书 工 作 ， 不 要 认 为 他 们 只 满 足 于 战 斗 、 掠 夺 和 美 酒 。 
+str_rhodok_rebellion_pretender_story_1|罗 多 克 人 是 自 由 之 民 ， 不 是 任 何 世 袭 君 主 的 奴 隶 。 领 袖 是 从 主 要 的 几 个 贵 族 家 族 中 产 生 ， 杰 尔 喀 拉 ， 维 鲁 加 和 亚 伦 的 大 部 分 贵 族 组 成 议 会 负 责 选 出 领 袖 。 议 会 在 杰 尔 喀 拉 附 近 的 一 块 平 原 召 开 ， 评 议 期 间 禁 止 一 切 人 携 带 武 器 ， 否 则 将 会 处 死 。 
+str_swadian_rebellion_pretender_story_2|当 父 亲 驾 崩 后 ， 他 的 表 亲 哈 劳 斯 对 贵 族 进 行 了 劝 说 ， 认 为 没 有 一 个 芮 尔 典 领 袖 会 指 定 女 人 作 为 继 承 人 ， 他 指 责 父 亲 是 因 为 疯 了 才 任 命 我 为 领 袖 ， 也 因 此 我 的 权 力 并 不 合 法 ， 在 这 样 的 情 况 下 ， 他 是 我 父 亲 最 亲 近 的 男 性 亲 戚 ， 理 应 继 承 王 位 。 
+str_vaegir_rebellion_pretender_story_2|我 被 一 个 忠 诚 的 仆 人 偷 偷 带 到 了 国 外 ， 现 在 我 长 大 了 ， 我 回 来 夺 回 我 应 有 的 权 力 。 贝 尔 勒 克 在 他 背 叛 不 久 后 就 死 了 ， 毫 无 疑 问 ， 这 是 天 意 ！ 他 的 儿 子 亚 罗 格 尔 克 现 在 自 封 为 领 袖 ， 但 他 的 声 明 充 满 了 恶 臭 ， 他 和 他 父 亲 一 样 是 篡 位 者 ， 而 我 将 推 翻 他 的 统 治 。 
+str_khergit_rebellion_pretender_story_2|根 据 库 吉 特 的 传 统 ， 当 一 个 男 人 去 世 后 ， 他 的 遗 产 将 平 均 分 给 他 的 所 有 儿 子 ， 可 汗 也 是 如 此 。 但 我 得 知 父 亲 驾 崩 的 消 息 时 ， 我 正 在 巡 视 边 境 ， 这 时 我 立 即 返 回 了 图 尔 加 ， 准 备 给 予 塞 加 他 应 得 的 部 分 ， 并 和 他 平 分 汗 国 。 但 当 我 到 达 时 ， 我 得 知 他 已 经 带 领 支 持 者 冲 进 了 法 庭 ， 宣 称 他 为 唯 一 的 可 汗 。 
+str_nord_rebellion_pretender_story_2|父 亲 驾 崩 时 我 已 经 完 成 了 学 业 ， 但 我 赶 回 去 继 承 王 位 时 ， 我 的 船 遭 遇 了 风 暴 。 父 亲 手 下 一 个 叫 拉 格 纳 的 领 主 抓 住 了 这 个 机 会 ， 传 播 我 遇 难 的 谣 言 。 他 招 集 了 自 己 的 支 持 者 ， 宣 称 自 己 为 领 袖 ， 在 过 去 几 年 时 间 不 断 强 化 自 己 的 权 力 。 
+str_rhodok_rebellion_pretender_story_2|在 最 后 的 选 择 中 有 两 个 候 选 人 ， 我 和 葛 瑞 福 斯 领 主 。 在 议 会 评 议 时 ， 葛 瑞 福 斯 手 持 武 器 闯 了 进 来 ， 告 诉 贵 族 们 一 队 芮 尔 典 部 队 正 冲 向 议 会 所 在 地 ， 老 实 说 ， 这 是 事 实 ， 葛 瑞 福 斯 告 诉 贵 族 ， 如 果 自 己 不 能 当 领 袖 ， 那 么 就 将 率 领 部 队 离 开 ， 留 下 贵 族 们 面 对 敌 人 。 
+str_swadian_rebellion_pretender_story_3|我 得 承 认 ， 诅 咒 哈 劳 斯 和 听 命 于 他 的 叛 国 者 不 会 起 任 何 作 用 ， 但 我 同 样 相 信 ， 任 由 他 操 纵 的 地 方 官 是 被 收 买 了 的 。 这 都 无 所 谓 ， 我 将 召 集 一 支 忠 诚 的 军 队 ， 以 对 老 领 袖 的 怀 念 和 意 志 为 荣 的 军 队 。 如 果 任 何 人 怀 疑 女 人 能 行 使 权 力 ， 那 我 将 会 以 推 翻 哈 劳 斯 的 非 法 王 位 作 为 证 明 。 
+str_vaegir_rebellion_pretender_story_3|我 将 忍 受 “ 私 生 子 ” 的 污 名 ， 直 到 在 所 有 维 吉 亚 人 面 前 恢 复 我 权 力 ， 以 此 提 醒 自 己 必 须 坚 持 下 去 。 
+str_khergit_rebellion_pretender_story_3|我 的 兄 弟 认 为 库 吉 特 人 将 只 会 听 命 于 强 者 ： 一 个 领 袖 将 得 到 他 想 要 的 ， 只 要 他 想 。 但 是 我 想 他 曲 解 了 我 的 人 民 的 意 图 。 — — 我 们 钦 佩 一 个 坚 定 的 领 袖 ， 但 是 我 们 更 需 要 一 个 正 确 的 领 袖 ， 并 且 我 们 知 道 一 个 不 尊 重 他 兄 弟 的 权 利 的 人 是 不 会 尊 重 他 的 追 随 者 的 权 利 的 。 
+str_nord_rebellion_pretender_story_3|所 以 我 仍 被 放 逐 中 — — 只 是 现 在 我 不 再 寻 找 贤 人 在 遥 远 的 智 慧 大 陆 来 指 导 我 ， 而 是 战 士 ， 来 和 我 一 起 回 到 诺 德 的 领 地 夺 回 我 的 王 位 。 如 果 拉 格 纳 怀 疑 我 管 理 的 才 能 ， 那 么 让 他 面 对 面 地 和 我 说 ， 我 们 将 会 在 战 场 上 对 话 。 作 为 一 个 战 士 能 成 为 一 个 学 者 ， 学 者 亦 能 成 为 战 士 ， 而 我 认 为 ， 只 有 能 将 二 者 合 二 为 一 的 人 才 是 真 正 的 王 者 ！ 
+str_rhodok_rebellion_pretender_story_3|很 好 ， 葛 瑞 福 斯 打 败 了 芮 尔 典 人 ， 作 为 一 个 罗 多 克 人 ， 我 很 高 兴 。 但 我 是 领 袖 时 ， 我 会 将 胜 利 花 环 戴 在 他 的 头 上 ， 之 后 ， 我 会 将 他 的 头 从 他 肩 膀 上 扭 下 来 ， 作 为 他 背 叛 罗 多 克 联 邦 和 神 圣 法 规 的 代 价 。 
+str_swadian_rebellion_monarch_response_1|艾 索 娜 认 为 她 应 该 是 芮 尔 典 的 领 袖 ？ 伊 斯 特 瑞 奇 领 袖 太 溺 爱 他 的 女 儿 了 ， 但 一 个 善 良 的 领 袖 对 人 民 来 说 是 一 种 灾 难 。 艾 索 娜 也 许 告 诉 你 什 么 古 代 女 勇 士 的 故 事 ， 但 你 也 许 能 想 起 ， 所 有 的 传 说 都 只 有 一 种 结 局 — — 芮 尔 典 被 卡 拉 德 帝 国 的 军 队 蹂 躏 。 
+str_vaegir_rebellion_monarch_response_1|如 果 维 迪 姆 带 着 和 平 而 来 ， 我 会 给 他 爵 位 和 荣 誉 ， 他 会 成 为 我 最 大 的 诸 侯 ， 而 如 果 他 带 着 军 队 而 来 ， 我 会 用 铁 链 绑 住 他 ， 让 他 在 我 面 前 承 认 我 是 合 法 的 君 主 ， 然 后 割 掉 他 的 舌 头 ， 让 他 不 能 反 悔 。 
+str_khergit_rebellion_monarch_response_1|我 的 兄 弟 达 斯 塔 姆 也 许 告 诉 过 你 他 那 套 将 汗 国 分 割 的 主 张 ， 他 以 为 这 是 羊 群 ？ 让 我 告 诉 你 一 些 事 ， 自 从 库 吉 特 人 在 这 片 土 地 上 定 居 下 来 ， 所 有 可 汗 去 世 后 只 会 有 一 种 结 果 — — 土 地 被 分 割 ， 可 汗 的 儿 子 们 互 相 残 杀 ， 最 后 由 最 强 大 的 那 一 个 取 得 所 有 一 切 。 我 这 样 做 是 为 了 避 免 内 战 。 
+str_nord_rebellion_monarch_response_1|勒 斯 汶 先 知 ？ 作 家 勒 斯 汶 还 差 不 多 。 也 许 你 听 说 过 这 句 话 ： “ 领 袖 是 小 孩 ， 人 民 则 不 幸 。 ” 更 不 幸 的 是 领 袖 是 个 学 生 。 你 想 让 统 治 诺 德 人 的 是 个 嘴 上 无 毛 的 小 子 ？ 一 个 连 剑 把 都 握 不 紧 的 小 子 ？ 一 个 还 从 来 都 没 站 在 盾 牌 之 后 的 小 子 ？ 如 果 勒 斯 汶 当 了 领 袖 ， 他 领 主 们 还 会 嘲 笑 他 那 张 娃 娃 脸 ！ 
+str_rhodok_rebellion_monarch_response_1|毫 无 疑 问 ， 凯 斯 托 领 主 告 诉 了 你 一 些 事 ， 比 如 我 干 扰 了 领 袖 选 举 ， 破 坏 了 神 圣 的 罗 多 克 法 规 之 类 。 很 好 ， 让 我 告 诉 你 城 镇 的 候 选 人 都 干 了 些 什 么 ， 他 们 拖 着 慢 长 的 语 气 谈 论 我 们 古 老 的 自 由 传 统 ， 然 后 ， 选 一 个 呆 在 庄 园 ， 品 着 好 酒 ， 答 应 帮 贵 族 们 收 税 的 领 袖 ！ 
+str_swadian_rebellion_monarch_response_2|那 个 哭 述 着 被 王 位 拒 绝 的 芮 尔 典 公 主 应 该 有 这 么 一 个 下 场 ， 她 应 该 去 做 一 个 牧 羊 女 ， 然 后 被 一 队 维 吉 亚 骑 兵 抓 住 ， 卖 到 禅 达 的 奴 隶 市 场 。 当 我 们 好 战 的 邻 居 挂 了 的 时 候 ， 你 给 我 讲 讲 女 王 的 往 事 ， 然 后 我 们 就 和 平 了 。 
+str_vaegir_rebellion_monarch_response_2|不 管 我 父 亲 怎 么 获 得 权 力 都 无 所 谓 ， 现 在 我 继 承 了 王 位 就 足 够 了 。 如 果 所 有 过 去 的 事 都 要 翻 出 来 ， 所 有 继 承 权 在 任 何 时 候 都 有 问 题 ， 王 位 制 度 也 就 终 结 了 ， 我 们 面 临 的 将 会 是 一 场 内 战 。 
+str_khergit_rebellion_monarch_response_2|达 斯 塔 姆 可 以 当 一 个 很 不 错 的 牧 群 推 事 ， 也 可 以 当 一 个 土 地 纠 纷 的 仲 裁 者 ， 但 你 能 想 象 这 样 的 人 能 成 为 一 个 可 汗 ？ 照 他 那 样 ， 我 们 只 会 被 邻 国 攻 占 土 地 ， 回 到 以 前 在 草 原 上 受 冻 挨 饿 的 日 子 。 
+str_nord_rebellion_monarch_response_2|老 哈 克 瑞 姆 也 许 有 些 处 理 王 国 的 幻 想 ， 但 成 为 诺 德 人 领 袖 不 仅 仅 是 靠 血 脉 。 诸 侯 们 都 欢 呼 我 成 为 领 袖 ， 也 最 有 实 力 当 这 个 领 袖 。 这 些 伯 爵 比 血 脉 更 重 要 ， 否 则 人 们 只 能 处 于 痛 苦 之 中 。 
+str_rhodok_rebellion_monarch_response_2|这 些 家 伙 所 关 心 的 自 由 只 有 他 们 长 胖 的 自 由 。 同 时 ， 我 的 人 睡 在 大 草 原 上 ， 吃 着 干 面 包 和 腌 鱼 ， 搜 索 着 地 平 线 ， 烧 几 个 村 庄 ， 流 血 ， 只 是 为 了 让 商 路 畅 通 。 我 给 你 出 个 主 意 — — 如 果 我 遇 到 一 个 瘸 子 ， 被 库 吉 特 人 射 伤 或 被 芮 尔 典 砍 伤 那 种 ， 我 会 对 他 说 ： “ 老 兄 ， 这 边 有 个 家 伙 可 以 为 你 的 伤 打 打 官 司 。 ” 
+str_credits_1|1866 Western Remastered 移 植 并 由 Madsci 修 复 错 误 ^^^Mount&Blade 版 权 所 有 2001-2008 Taleworlds Entertainment
+str_credits_2|Game design:^Armagan Yavuz^Steve Negus^Cem Cimenbicer
+str_credits_3|Programming:^Armagan Yavuz^Cem Cimenbicer
+str_credits_4|CG Artists:^Ipek Yavuz^Ozgur Saral^Mustafa Ozturk
+str_credits_8|Animation:^Pinar Cekic^Umit Singil
+str_credits_5|Concept Artist:^Ganbat Badamkhand
+str_credits_6|Writing:^Steve Negus^Ryan A. Span^Armagan Yavuz
+str_credits_9|Original Music:^Jesse Hopkins
+str_credits_7|Additional Modeling:^Hilmi Aric^Ahmet Sarisakal^Katie Beedham^^^Additional Writing:^Michael Buhler^Patrick Desjardins^^^Voice Talents:^Tassilo Egloffstein^Jade E Henderson^^^Original Music Composed by:^Jesse Hopkins^Violin Solos Performed by:^Zoriy Zinger^Main Theme and Scherzo Performed by:^The Russian State Symphony Cinema Orchestra, Conducted by Sergei Skripka^^^Sound Samples:^Audiosparx.com^^^Mount&Blade Map Editor:^Matt Stentiford^^^Taleworlds Forum Programming:^Brett Flannigan www.fenrisoft.com^^^Mount&Blade Tutorial written by:^Edward Spoerl^^^Gameplay Videos:^Jemes Muia^^^Motion Capture System:^NaturalPoint-Optitrack Arena^^^Horse Motion Capture Animation Supplied by:^Richard Widgery & Kinetic Impulse^^^Ragdoll Physics:^Newton Game Dynamics^^^Sound and Music Program Library:^FMOD Sound System by Firelight Technologies^^^Copy Protection:^Themida by Oreans Technologies^^^Skybox Textures:^Jay Weston www.hyperfocaldesign.com^^^Third Party Art Libraries Used:^Texturemonk^Mayang Textures^cgtextures.com^3d.sk^^Unofficial Mount&Blade Editor:^Josh Dahlby^^^Many thanks to Marco Tarini for the Mountain shader idea!^^^Special Thanks to:^Ibrahim Dogan^Nova Language Works^Selim Kurtulus and UPS Turkey^^^Taleworlds.com Forum Administrators and Moderators:^Janus^Archonsod^Narcissus^Nairagorn^Lost Lamb^Deus Ex^Merentha^Volkier^Okin^Instag0^Deniz^ego^Guspav^Hallequin^Invictus^okiN^Raz^rejenorst^Skyrage^ThVaz^^^Spanish Translation^^Translators:^Anabel 'Rhaenys' Diaz^Analia 'Immortality' Dobarro^Anoik^^Medieval Consultant:^Enric 'Palafoxx' Clave^^Language Tester:^Theo de Moree^^^Mount&Blade Community Suggestions and Feedback:^13 Chain Bloody Spider^Aenarion^AgentSword^Ahadhran^Albino^Allegro^allthesedamnnamesare^Amman de Stazia^Ancientwanker^Anrea 'Skree' Giongiani^Aqtai^Art Falmingaid^bryce777^Bugman^Buxton^Calandale^Cartread^Chel^Chilly5^Cirdan^Cleaning agent^Cymro^DaBlade^DaLagga^Damien^danover^Dearahn^Deathblow^Destichado^Dryvus^dunnno^D'Sparil^ealabor^Ealdormann Hussey^EasyCo506^El Duke^Elias Maluco^Eogan^ex ottoyuhr^Fisheye^Fossi^fujiwara^Fuzzpilz^GandalfTheGrey^Gerif^Grocat^Guspav^Halden The Borch shooter^Hallequin^Handel^Hardcode^Haupper^Hellequin^Highelf^Highlander^Ibrahim Turgut^Iesu^Ilex^Ingolifs^Invictus^Itchrelief^Jlgx50^JHermes^Jik^john259^JonathanStrange^jpgray^kamov23^Kayback^Khalid Ibn Walid^KON Air^Lady Tanith^Larry Knight^LavaLampMaster^Leprechaun^Lhorkan^Llew2^Maelstorm^Manitas^Maw^MAXHARDMAN^Merentha^Merlkir^Michael Elijah 'ironpants' Bell-Rao^mihoshi^Mirathei^mkeller^Momaw^Morgoth2005^MrCrotch^mtarini^n00854180t^Naridill^Nicholas AltamanokiN^oksir^Oldtimer^Ollieh^oRGy^Oubliette^Patrick 'nox' Gallaty^Pavlov^Rando^Raz^rejenorst^Rjii^Ron Losey^Rorthic^RR raptor^Scion^Seff^shenzay^Shadowmoses^shikamaru 1993^Silver^silverkatana^Sir Prince^Sirgigor^Skyrage^Smoson^sneakey pete^Stefano^Stella^Stonewall382^Talak^Tankai^TG^thelast^The Phoenix^The Pope^The Yogi^Thingy Master^Thormac^Thus Spake Nosferatu^ThVaz^Toygar Birinci^Tuckles^Tul^Ursca^Vaerraent^Vilhjalmr^Volkier^vuk^Wanderer^WhoCares^Winter^Worbah^Yoshiboy^...and many many other wonderful Mount&Blade players!^^(This is only a small sample of all the players who have contributed to the game by providing suggestions and feedback.^This list has been compiled by sampling only a few threads in the Taleworlds Forums.^Unfortunately compiling an exhaustive list is almost impossible.^We apologize sincerely if you contributed your suggestions and feedback but were not listed here, and please know that we are grateful to you all the same...)
+str_credits_10|Paradox Interactive^^President and CEO:^Theodore Bergqvist^^Executive Vice President:^Fredrik Wester^^Chief Financial Officer:^Lena Eriksson^^Finance & Accounting:^Annlouise Larsson^^VP Sales & Marketing US:^Reena M. Miranda^^VP Sales & Marketing EU:^Martin Sirc^^Distribution Manager Nordic:^Erik Helmfridsson^^Director of PR & Marketing:^Susana Meza^^PR & Marketing:^Sofia Forsgren^^Product Manager:^Boel Bermann
+str_credits_11|Logotype:^Jason Brown^^Cover Art:^Piotr Fox Wysocki^^Layout:^Christian Sabe^Melina Grundel^^Poster:^Piotr Fox Wysocki^^Map & Concept Art:^Ganbat Badamkhand^^Manual Editing:^Digital Wordsmithing: Ryan Newman, Nick Stewart^^Web:^Martin Ericsson^^Marketing Assets:^2Coats^^Localization:^S&H Entertainment Localization^^GamersGate:^Ulf Hedblom^Andreas Pousette^Martin Ericson^Christoffer Lindberg
+str_credits_12|Thanks to all of our partners worldwide, in particular long-term partners:^Koch Media (Germany & UK)^Blue Label (Italy & France)^Friendware (Spain)^New Era Interactive Media Co. Ltd. (Asia)^Snowball (Russia)^Pinnacle (UK)^Porto Editora (Portugal)^Hell-Tech (Greece)^CD Projekt (Poland, Czech Republic, Slovakia & Hungary)^Paradox Scandinavian Distribution (Scandinavia)

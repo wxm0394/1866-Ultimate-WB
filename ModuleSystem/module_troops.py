@@ -2074,6 +2074,11 @@ troops = [
    [itm_steel_toed_boots, itm_leather_gloves, itm_m1862_sabre, itm_quarter_bay, itm_mustang_black_1, itm_csa_virginia_cavalry_uniform, itm_bowler, itm_hat_brown],
    str_7|agi_5|int_4|cha_4|level(15), wp(120), knows_riding_4|knows_power_strike_3|knows_ironflesh_3, 0],
 
+
+  ["temp_array_a","temp_array_a","temp_array_a",tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["temp_array_b","temp_array_b","temp_array_b",tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["temp_array_c","temp_array_c","temp_array_c",tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+
 ]
 upgrade2(troops,"recruit","infantry_recruit","cavalry_recruit")
 upgrade2(troops,"cavalry_recruit","light_scout","dragoon")

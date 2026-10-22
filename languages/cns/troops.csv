@@ -1,0 +1,1264 @@
+﻿trp_multiplayer_profile_troop_male|联 机 男 性 玩 家 角 色 
+trp_multiplayer_profile_troop_male_pl|联 机 男 性 玩 家 角 色 
+trp_multiplayer_profile_troop_female|联 机 女 性 玩 家 角 色 
+trp_multiplayer_profile_troop_female_pl|联 机 女 性 玩 家 角 色 
+trp_temp_troop|临 时 部 队 
+trp_temp_troop_pl|临 时 部 队 
+trp_game|游 戏 
+trp_game_pl|游 戏 
+trp_unarmed_troop|徒 手 斗 士 
+trp_unarmed_troop_pl|徒 手 斗 士 
+trp_random_town_sequence|随 机 城 镇 序 列 
+trp_random_town_sequence_pl|随 机 城 镇 序 列 
+trp_tournament_participants|竞 技 场 选 手 
+trp_tournament_participants_pl|竞 技 场 选 手 
+trp_tutorial_maceman|钉 锤 手 
+trp_tutorial_maceman_pl|钉 锤 手 
+trp_tutorial_archer|弓 箭 手 
+trp_tutorial_archer_pl|弓 箭 手 
+trp_tutorial_swordsman|剑 士 
+trp_tutorial_swordsman_pl|剑 士 
+trp_novice_fighter|初 级 斗 士 
+trp_novice_fighter_pl|初 级 斗 士 
+trp_regular_fighter|正 规 斗 士 
+trp_regular_fighter_pl|正 规 斗 士 
+trp_veteran_fighter|资 深 斗 士 
+trp_veteran_fighter_pl|资 深 斗 士 
+trp_champion_fighter|格 斗 冠 军 
+trp_champion_fighter_pl|格 斗 冠 军 
+trp_arena_training_fighter_1|初 级 斗 士 
+trp_arena_training_fighter_1_pl|初 级 斗 士 
+trp_arena_training_fighter_2|初 级 斗 士 
+trp_arena_training_fighter_2_pl|初 级 斗 士 
+trp_arena_training_fighter_3|正 规 斗 士 
+trp_arena_training_fighter_3_pl|正 规 斗 士 
+trp_arena_training_fighter_4|正 规 斗 士 
+trp_arena_training_fighter_4_pl|正 规 斗 士 
+trp_arena_training_fighter_5|正 规 斗 士 
+trp_arena_training_fighter_5_pl|正 规 斗 士 
+trp_arena_training_fighter_6|资 深 斗 士 
+trp_arena_training_fighter_6_pl|资 深 斗 士 
+trp_arena_training_fighter_7|资 深 斗 士 
+trp_arena_training_fighter_7_pl|资 深 斗 士 
+trp_arena_training_fighter_8|资 深 斗 士 
+trp_arena_training_fighter_8_pl|资 深 斗 士 
+trp_arena_training_fighter_9|格 斗 冠 军 
+trp_arena_training_fighter_9_pl|格 斗 冠 军 
+trp_arena_training_fighter_10|格 斗 冠 军 
+trp_arena_training_fighter_10_pl|格 斗 冠 军 
+trp_cattle|牛 
+trp_cattle_pl|牛 
+trp_horses|马 匹 
+trp_horses_pl|马 匹 
+trp_recruit|美 军 新 兵 
+trp_recruit_pl|美 军 新 兵 
+trp_cavalry_recruit|美 军 新 募 骑 兵 
+trp_cavalry_recruit_pl|美 军 新 募 骑 兵 
+trp_light_scout|美 军 轻 装 斥 候 
+trp_light_scout_pl|美 军 轻 装 斥 候 
+trp_light_dragoon|美 军 轻 装 龙 骑 兵 
+trp_light_dragoon_pl|美 军 轻 装 龙 骑 兵 
+trp_cavalry_officer|美 军 骑 兵 军 官 
+trp_cavalry_officer_pl|美 军 骑 兵 军 官 
+trp_dragoon|美 军 龙 骑 兵 
+trp_dragoon_pl|美 军 龙 骑 兵 
+trp_veteran_cavalry|美 军 资 深 骑 兵 
+trp_veteran_cavalry_pl|美 军 资 深 骑 兵 
+trp_elite_cavalry|美 军 精 锐 骑 兵 
+trp_elite_cavalry_pl|美 军 精 锐 骑 兵 
+trp_infantry_recruit|美 军 新 募 步 兵 
+trp_infantry_recruit_pl|美 军 新 募 步 兵 
+trp_volunteer|美 军 志 愿 兵 
+trp_volunteer_pl|美 军 志 愿 兵 
+trp_veteran_volunteer|美 军 志 愿 老 兵 
+trp_veteran_volunteer_pl|美 军 志 愿 老 兵 
+trp_zouhave|美 军 祖 阿 夫 军 团 步 兵 
+trp_zouhave_pl|美 军 祖 阿 夫 军 团 步 兵 
+trp_regular|美 军 正 规 军 步 兵 
+trp_regular_pl|美 军 正 规 军 步 兵 
+trp_veteran_regular|美 军 正 规 军 老 兵 
+trp_veteran_regular_pl|美 军 正 规 军 老 兵 
+trp_infantry_sergeant|美 军 步 兵 士 官 
+trp_infantry_sergeant_pl|美 军 步 兵 士 官 
+trp_recluta|墨 西 哥 民 兵 
+trp_recluta_pl|墨 西 哥 民 兵 
+trp_soldado|墨 西 哥 步 兵 
+trp_soldado_pl|墨 西 哥 步 兵 
+trp_cabo|墨 西 哥 步 兵 军 士 
+trp_cabo_pl|墨 西 哥 步 兵 军 士 
+trp_sargento|墨 西 哥 步 兵 军 士 长 
+trp_sargento_pl|墨 西 哥 步 兵 军 士 长 
+trp_supremos_poderes_riflelero|共 和 军 “ 至 高 力 量 ” 营 卫 队 
+trp_supremos_poderes_riflelero_pl|共 和 军 “ 至 高 力 量 ” 营 卫 队 
+trp_dragon|墨 西 哥 龙 骑 兵 
+trp_dragon_pl|墨 西 哥 龙 骑 兵 
+trp_husar|墨 西 哥 轻 骑 兵 
+trp_husar_pl|墨 西 哥 轻 骑 兵 
+trp_lancero_ligero|墨 西 哥 轻 装 矛 骑 兵 
+trp_lancero_ligero_pl|墨 西 哥 轻 装 枪 骑 兵 
+trp_lancero_pesado|墨 西 哥 重 装 枪 骑 兵 
+trp_lancero_pesado_pl|墨 西 哥 重 装 枪 骑 兵 
+trp_carabinero|墨 西 哥 卡 宾 枪 骑 兵 
+trp_carabinero_pl|墨 西 哥 卡 宾 枪 骑 兵 
+trp_oficial_de_los_dragones|共 和 军 骑 兵 军 官 
+trp_oficial_de_los_dragones_pl|共 和 军 骑 兵 军 官 
+trp_supremos_poderes_caballero|共 和 军 骑 兵 卫 队 
+trp_supremos_poderes_caballero_pl|共 和 军 骑 兵 卫 队 
+trp_comanche_buffalo_hunter|科 曼 切 野 牛 猎 手 
+trp_comanche_buffalo_hunter_pl|科 曼 切 野 牛 猎 手 
+trp_comanche_vision_seeker|科 曼 切 异 象 追 寻 者 
+trp_comanche_vision_seeker_pl|科 曼 切 异 象 追 寻 者 
+trp_comanche_raider|科 曼 切 掠 夺 者 
+trp_comanche_raider_pl|科 曼 切 掠 夺 者 
+trp_comanche_horse_archer|科 曼 切 骑 射 手 
+trp_comanche_horse_archer_pl|科 曼 切 骑 射 手 
+trp_comanche_wind_rider|科 曼 切 驭 风 掠 夺 者 
+trp_comanche_wind_rider_pl|科 曼 切 驭 风 掠 夺 者 
+trp_comanche_warrior_legend|科 曼 切 传 奇 战 士 
+trp_comanche_warrior_legend_pl|科 曼 切 传 奇 战 士 
+trp_comanche_horse_gunner|科 曼 切 卡 宾 枪 骑 手 
+trp_comanche_horse_gunner_pl|科 曼 切 卡 宾 枪 骑 手 
+trp_comanche_fire_rider|科 曼 切 浴 火 骑 士 
+trp_comanche_fire_rider_pl|科 曼 切 浴 火 骑 士 
+trp_comanche_medicine_man|科 曼 切 神 巫 祝 
+trp_comanche_medicine_man_pl|科 曼 切 巫 祝 
+trp_comanche_shaman|科 曼 切 萨 满 
+trp_comanche_shaman_pl|科 曼 切 萨 满 
+trp_comanche_war_chief|科 曼 切 战 斗 酋 长 
+trp_comanche_war_chief_pl|科 曼 切 战 斗 酋 长 
+trp_apache_rabbit_hunter|阿 帕 奇 猎 兔 者 
+trp_apache_rabbit_hunter_pl|阿 帕 奇 猎 兔 者 
+trp_apache_scout|阿 帕 奇 部 落 哨 兵 
+trp_apache_scout_pl|阿 帕 奇 部 落 哨 兵 
+trp_apache_brave|阿 帕 奇 部 落 勇 士 
+trp_apache_brave_pl|阿 帕 奇 部 落 勇 士 
+trp_apache_warrior|阿 帕 奇 部 落 武 士 
+trp_apache_warrior_pl|阿 帕 奇 部 落 武 士 
+trp_apache_sun_dance_spirit|阿 帕 奇 日 舞 勇 士 
+trp_apache_sun_dance_spirit_pl|阿 帕 奇 日 舞 勇 士 
+trp_apache_thunder_brave|阿 帕 奇 雷 霆 战 士 
+trp_apache_thunder_brave_pl|阿 帕 奇 雷 霆 战 士 
+trp_apache_thunder_warrior|阿 帕 奇 雷 霆 武 士 
+trp_apache_thunder_warrior_pl|阿 帕 奇 雷 霆 武 士 
+trp_apache_thunder_spirit|阿 帕 奇 雷 霆 勇 士 
+trp_apache_thunder_spirit_pl|阿 帕 奇 雷 霆 勇 士 
+trp_apache_raider|阿 帕 奇 部 落 掠 袭 者 
+trp_apache_raider_pl|阿 帕 奇 部 落 掠 袭 者 
+trp_apache_mounted_brave|阿 帕 奇 骑 马 勇 士 
+trp_apache_mounted_brave_pl|阿 帕 奇 骑 马 勇 士 
+trp_apache_mounted_warrior|阿 帕 奇 骑 马 武 士 
+trp_apache_mounted_warrior_pl|阿 帕 奇 骑 马 武 士 
+trp_apache_mounted_thunder_brave|阿 帕 奇 骑 马 雷 霆 勇 士 
+trp_apache_mounted_thunder_brave_pl|阿 帕 奇 骑 马 雷 霆 勇 士 
+trp_apache_mounted_thunder_warrior|阿 帕 奇 雷 霆 骑 武 士 
+trp_apache_mounted_thunder_warrior_pl|阿 帕 奇 雷 霆 骑 武 士 
+trp_vagabond|流 浪 者 
+trp_vagabond_pl|流 浪 者 
+trp_guacho|恰 罗 骑 手 
+trp_guacho_pl|恰 罗 骑 手 
+trp_rustler|偷 牛 贼 
+trp_rustler_pl|偷 牛 贼 
+trp_bandito|墨 西 哥 强 盗 
+trp_bandito_pl|墨 西 哥 强 盗 
+trp_desperado|亡 命 牛 仔 
+trp_desperado_pl|亡 命 牛 仔 
+trp_marauder|掳 掠 者 
+trp_marauder_pl|掳 掠 者 
+trp_cut_throat|割 喉 者 
+trp_cut_throat_pl|割 喉 者 
+trp_pistolero|雇 佣 手 枪 手 
+trp_pistolero_pl|雇 佣 手 枪 手 
+trp_assassin|职 业 杀 手 
+trp_assassin_pl|职 业 杀 手 
+trp_local_militia|当 地 民 兵 
+trp_local_militia_pl|当 地 民 兵 
+trp_posseman|义 警 队 员 
+trp_posseman_pl|义 警 队 员 
+trp_deputy_sheriff|代 理 治 安 官 
+trp_deputy_sheriff_pl|代 理 治 安 官 
+trp_deputy_marshal|警 局 代 理 长 官 
+trp_deputy_marshal_pl|警 局 代 理 长 官 
+trp_ranger|巡 警 队 员 
+trp_ranger_pl|巡 警 队 员 
+trp_county_militia|县 民 兵 
+trp_county_militia_pl|县 民 兵 
+trp_state_militia|州 民 兵 
+trp_state_militia_pl|州 民 兵 
+trp_pinkerton_agent|平 克 顿 侦 探 
+trp_pinkerton_agent_pl|平 克 顿 侦 探 
+trp_gambler|赌 徒 
+trp_gambler_pl|赌 徒 
+trp_horse_thief|马 贼 
+trp_horse_thief_pl|马 贼 
+trp_stagecoach_robber|驿 马 车 劫 匪 
+trp_stagecoach_robber_pl|驿 马 车 劫 匪 
+trp_train_robber|列 车 强 盗 
+trp_train_robber_pl|列 车 强 盗 
+trp_bank_robber|银 行 劫 匪 
+trp_bank_robber_pl|银 行 劫 匪 
+trp_thief|盗 贼 
+trp_thief_pl|盗 贼 
+trp_burglar|窃 贼 
+trp_burglar_pl|窃 贼 
+trp_thug|暴 徒 
+trp_thug_pl|暴 徒 
+trp_gunslinger|快 枪 手 
+trp_gunslinger_pl|快 枪 手 
+trp_faction_troops_end|派 系 部 队 结 束 
+trp_faction_troops_end_pl|派 系 部 队 结 束 
+trp_dynamite_thrower|炸 弹 客 
+trp_dynamite_thrower_pl|炸 弹 客 
+trp_trainstation_guard|车 站 守 卫 
+trp_trainstation_guard_pl|车 站 守 卫 
+trp_prison_guard|监 狱 守 卫 
+trp_prison_guard_pl|监 狱 守 卫 
+trp_undead_farmer|活 死 人 
+trp_undead_farmer_pl|活 死 人 
+trp_looter_1|劫 匪 
+trp_looter_1_pl|劫 匪 
+trp_looter_2|拦 路 强 盗 
+trp_looter_2_pl|拦 路 强 盗 
+trp_looter_3|路 匪 
+trp_looter_3_pl|路 匪 
+trp_mountain_bandit|山 谷 强 盗 
+trp_mountain_bandit_pl|山 谷 强 盗 
+trp_forest_bandit|平 原 强 盗 
+trp_forest_bandit_pl|平 原 强 盗 
+trp_indian_raider_1|印 第 安 袭 击 者 
+trp_indian_raider_1_pl|印 第 安 袭 击 者 
+trp_indian_raider_2|印 第 安 埋 伏 手 
+trp_indian_raider_2_pl|印 第 安 埋 伏 手 
+trp_indian_raider_3|印 第 安 劫 掠 者 
+trp_indian_raider_3_pl|印 第 安 劫 掠 者 
+trp_imperial_rural|墨 西 哥 保 皇 党 民 兵 
+trp_imperial_rural_pl|墨 西 哥 保 皇 党 民 兵 
+trp_imperial_cazadore|墨 西 哥 保 皇 党 猎 兵 
+trp_imperial_cazadore_pl|墨 西 哥 保 皇 党 猎 兵 
+trp_imperial_contra_guerilla|保 皇 党 游 击 队 缉 捕 军 
+trp_imperial_contra_guerilla_pl|保 皇 党 游 击 队 缉 捕 军 
+trp_former_csa_volunteer|前 南 方 邦 联 志 愿 兵 
+trp_former_csa_volunteer_pl|前 南 方 邦 联 志 愿 兵 
+trp_former_csa_regular|前 南 方 邦 联 士 兵 
+trp_former_csa_regular_pl|前 南 方 邦 联 士 兵 
+trp_former_csa_sergeant|前 南 方 邦 联 士 官 
+trp_former_csa_sergeant_pl|前 南 方 邦 联 士 官 
+trp_former_csa_scout|前 南 方 邦 联 侦 察 兵 
+trp_former_csa_scout_pl|前 南 方 邦 联 侦 察 兵 
+trp_settler_1|居 民 
+trp_settler_1_pl|居 民 
+trp_settler_2|能 干 的 居 民 
+trp_settler_2_pl|能 干 的 居 民 
+trp_settler_3|经 验 丰 富 的 居 民 
+trp_settler_3_pl|经 验 丰 富 的 居 民 
+trp_trapper_1|捕 猎 者 
+trp_trapper_1_pl|捕 猎 者 
+trp_trapper_2|龌 龊 的 捕 猎 者 
+trp_trapper_2_pl|龌 龊 的 捕 猎 者 
+trp_trapper_3|老 练 的 捕 猎 者 
+trp_trapper_3_pl|老 练 的 捕 猎 者 
+trp_miner_1|矿 工 
+trp_miner_1_pl|矿 工 
+trp_miner_2|龌 龊 的 矿 工 
+trp_miner_2_pl|龌 龊 的 矿 工 
+trp_miner_3|老 练 的 矿 工 
+trp_miner_3_pl|老 练 的 矿 工 
+trp_manhunter|治 安 队 员 
+trp_manhunter_pl|治 安 队 员 
+trp_settler_woman|女 居 民 
+trp_settler_woman_pl|女 居 民 
+trp_follower_woman|随 营 妇 女 
+trp_follower_woman_pl|随 营 妇 女 
+trp_hunter_woman|营 地 看 守 
+trp_hunter_woman_pl|营 地 看 守 
+trp_fighter_woman|女 猎 手 
+trp_fighter_woman_pl|女 猎 手 
+trp_sword_sister|姐 妹 神 射 手 
+trp_sword_sister_pl|姐 妹 神 射 手 
+trp_caravan_master|商 队 头 领 
+trp_caravan_master_pl|商 队 头 领 
+trp_bounty_hunter|赏 金 猎 人 
+trp_bounty_hunter_pl|赏 金 猎 人 
+trp_osage_scout|奥 萨 奇 侦 察 兵 
+trp_osage_scout_pl|奥 萨 奇 侦 察 兵 
+trp_osage_scout_veteran|奥 萨 奇 资 深 侦 察 兵 
+trp_osage_scout_veteran_pl|奥 萨 奇 资 深 侦 察 兵 
+trp_hired_rifleman|雇 佣 步 枪 手 
+trp_hired_rifleman_pl|雇 佣 步 枪 手 
+trp_hired_pistolier|雇 佣 手 枪 客 
+trp_hired_pistolier_pl|雇 佣 手 枪 客 
+trp_hired_sharpshooter|雇 佣 神 枪 手 
+trp_hired_sharpshooter_pl|雇 佣 神 枪 手 
+trp_town_walker_1|镇 民 
+trp_town_walker_1_pl|镇 民 
+trp_town_walker_2|牛 仔 
+trp_town_walker_2_pl|牛 仔 
+trp_town_walker_3|西 部 枪 手 
+trp_town_walker_3_pl|西 部 枪 手 
+trp_town_walker_4|女 士 
+trp_town_walker_4_pl|女 士 
+trp_town_walker_5|妓 女 
+trp_town_walker_5_pl|妓 女 
+trp_town_walker_6|印 第 安 人 
+trp_town_walker_6_pl|印 第 安 人 
+trp_village_walker_1|牛 仔 
+trp_village_walker_1_pl|牛 仔 
+trp_village_walker_2|村 民 
+trp_village_walker_2_pl|村 民 
+trp_spy_walker_1|镇 民 
+trp_spy_walker_1_pl|镇 民 
+trp_spy_walker_2|女 镇 民 
+trp_spy_walker_2_pl|女 镇 民 
+trp_benjamin_cooper|本 杰 明 · 库 珀 
+trp_benjamin_cooper_pl|本 杰 明 · 库 珀 
+trp_alice_saunders|爱 丽 丝 · 桑 德 斯 
+trp_alice_saunders_pl|爱 丽 丝 · 桑 德 斯 
+trp_village_walker_3|印 第 安 人 
+trp_village_walker_3_pl|印 第 安 人 
+trp_village_walker_4|墨 西 哥 人 
+trp_village_walker_4_pl|墨 西 哥 人 
+trp_saloon_walker_1|赌 徒 
+trp_saloon_walker_1_pl|赌 徒 
+trp_saloon_walker_2|酒 鬼 
+trp_saloon_walker_2_pl|酒 鬼 
+trp_saloon_walker_3|妓 女 
+trp_saloon_walker_3_pl|妓 女 
+trp_tournament_master|决 斗 场 老 板 
+trp_tournament_master_pl|决 斗 场 老 板 
+trp_trainer|教 练 
+trp_trainer_pl|教 练 
+trp_constable_hareck|治 安 官 哈 瑞 克 
+trp_constable_hareck_pl|治 安 官 哈 瑞 克 
+trp_ramun_the_slave_trader|西 部 圣 杯 黑 手 党 
+trp_ramun_the_slave_trader_pl|西 部 圣 杯 黑 手 党 
+trp_guide|机 灵 鬼 吉 米 
+trp_guide_pl|机 灵 鬼 吉 米 
+trp_xerina|谢 瑞 娜 
+trp_xerina_pl|谢 瑞 娜 
+trp_dranton|德 雷 顿 
+trp_dranton_pl|德 雷 顿 
+trp_kradus|喀 拉 杜 斯 
+trp_kradus_pl|喀 拉 杜 斯 
+trp_linda|琳 达 · 斯 诺 克 林 
+trp_linda_pl|琳 达 · 斯 诺 克 林 
+trp_tutorial_trainer|训 练 场 教 练 
+trp_tutorial_trainer_pl|训 练 场 教 练 
+trp_galeas|盖 里 阿 斯 
+trp_galeas_pl|盖 里 阿 斯 
+trp_farmer_from_bandit_village|农 民 
+trp_farmer_from_bandit_village_pl|农 民 
+trp_trainer_1|混 战 教 练 
+trp_trainer_1_pl|混 战 教 练 
+trp_trainer_2|混 战 教 练 
+trp_trainer_2_pl|混 战 教 练 
+trp_trainer_3|混 战 教 练 
+trp_trainer_3_pl|混 战 教 练 
+trp_trainer_4|混 战 教 练 
+trp_trainer_4_pl|混 战 教 练 
+trp_trainer_5|混 战 教 练 
+trp_trainer_5_pl|混 战 教 练 
+trp_ransom_broker_1|奴 隶 贩 子 
+trp_ransom_broker_1_pl|奴 隶 贩 子 
+trp_ransom_broker_2|奴 隶 贩 子 
+trp_ransom_broker_2_pl|奴 隶 贩 子 
+trp_ransom_broker_3|奴 隶 贩 子 
+trp_ransom_broker_3_pl|奴 隶 贩 子 
+trp_ransom_broker_4|奴 隶 贩 子 
+trp_ransom_broker_4_pl|奴 隶 贩 子 
+trp_ransom_broker_5|奴 隶 贩 子 
+trp_ransom_broker_5_pl|奴 隶 贩 子 
+trp_ransom_broker_6|奴 隶 贩 子 
+trp_ransom_broker_6_pl|奴 隶 贩 子 
+trp_ransom_broker_7|奴 隶 贩 子 
+trp_ransom_broker_7_pl|奴 隶 贩 子 
+trp_ransom_broker_8|奴 隶 贩 子 
+trp_ransom_broker_8_pl|奴 隶 贩 子 
+trp_ransom_broker_9|奴 隶 贩 子 
+trp_ransom_broker_9_pl|奴 隶 贩 子 
+trp_ransom_broker_10|奴 隶 贩 子 
+trp_ransom_broker_10_pl|奴 隶 贩 子 
+trp_tavern_traveler_1|西 部 旅 行 者 
+trp_tavern_traveler_1_pl|西 部 旅 行 者 
+trp_tavern_traveler_2|西 部 旅 行 者 
+trp_tavern_traveler_2_pl|西 部 旅 行 者 
+trp_tavern_traveler_3|旅 行 者 
+trp_tavern_traveler_3_pl|旅 行 者 
+trp_tavern_traveler_4|旅 行 者 
+trp_tavern_traveler_4_pl|旅 行 者 
+trp_tavern_traveler_5|旅 行 者 
+trp_tavern_traveler_5_pl|旅 行 者 
+trp_tavern_traveler_6|旅 行 者 
+trp_tavern_traveler_6_pl|旅 行 者 
+trp_tavern_traveler_7|旅 行 者 
+trp_tavern_traveler_7_pl|旅 行 者 
+trp_tavern_traveler_8|旅 行 者 
+trp_tavern_traveler_8_pl|旅 行 者 
+trp_tavern_traveler_9|旅 行 者 
+trp_tavern_traveler_9_pl|旅 行 者 
+trp_tavern_traveler_10|旅 行 者 
+trp_tavern_traveler_10_pl|旅 行 者 
+trp_tavern_bookseller_1|书 籍 商 人 
+trp_tavern_bookseller_1_pl|书 籍 商 人 
+trp_tavern_bookseller_2|书 籍 商 人 
+trp_tavern_bookseller_2_pl|书 籍 商 人 
+trp_tavern_minstrel_1|游 方 艺 人 
+trp_tavern_minstrel_1_pl|游 方 艺 人 
+trp_npc1|查 尔 斯 · 亨 廷 顿 
+trp_npc1_pl|查 尔 斯 · 亨 廷 顿 
+trp_npc2|梁 杰 基 
+trp_npc2_pl|梁 杰 基 
+trp_npc3|小 丑 
+trp_npc3_pl|小 丑 
+trp_npc4|奥 斯 卡 · 哈 里 森 
+trp_npc4_pl|奥 斯 卡 · 哈 里 森 
+trp_npc5|瓦 伦 丁 博 士 
+trp_npc5_pl|瓦 伦 丁 博 士 
+trp_npc6|卡 尔 · 比 内 
+trp_npc6_pl|卡 尔 · 比 内 
+trp_npc7|笑 脸 兔 
+trp_npc7_pl|笑 脸 兔 
+trp_npc8|巴 塞 洛 缪 · 琼 斯 
+trp_npc8_pl|巴 塞 洛 缪 · 琼 斯 
+trp_npc9|“ 红 发 ” 萨 利 
+trp_npc9_pl|“ 红 发 ” 萨 利 
+trp_npc10|“ 乌 羽 玉 ” 巴 勃 罗 
+trp_npc10_pl|“ 乌 羽 玉 ” 巴 勃 罗 
+trp_npc11|马 赫 · 维 斯 · 安 
+trp_npc11_pl|马 赫 · 维 斯 · 安 
+trp_npc12|“ 胡 桃 木 ” 吉 姆 
+trp_npc12_pl|“ 胡 桃 木 ” 吉 姆 
+trp_npc13|罗 密 欧 
+trp_npc13_pl|罗 密 欧 
+trp_npc14|风 暴 追 寻 者 
+trp_npc14_pl|风 暴 追 寻 者 
+trp_npc15|热 泪 盈 眶 的 绅 士 
+trp_npc15_pl|热 泪 盈 眶 的 绅 士 
+trp_npc16|“ 灾 星 ” 吉 尔 
+trp_npc16_pl|“ 灾 星 ” 吉 尔 
+trp_npc17|“ 美 男 子 ” 汉 克 
+trp_npc17_pl|“ 美 男 子 ” 汉 克 
+trp_npc18|“ 典 范 ” 芬 克 尔 顿 
+trp_npc18_pl|“ 典 范 ” 芬 克 尔 顿 
+trp_kingdom_heroes_including_player_begin|从 包 括 玩 家 在 内 的 王 国 英 雄 开 始 
+trp_kingdom_heroes_including_player_begin_pl|从 包 括 玩 家 在 内 的 王 国 英 雄 开 始 
+trp_kingdom_1_lord|尤 利 西 斯 · 辛 普 森 · 格 兰 特 上 将 
+trp_kingdom_1_lord_pl|尤 利 西 斯 · 辛 普 森 · 格 兰 特 上 将 
+trp_kingdom_2_lord|贝 尼 托 · 胡 雷 亚 斯 总 统 
+trp_kingdom_2_lord_pl|贝 尼 托 · 胡 雷 亚 斯 总 统 
+trp_kingdom_3_lord|科 奇 斯 大 酋 长 
+trp_kingdom_3_lord_pl|科 奇 斯 大 酋 长 
+trp_kingdom_4_lord|夸 纳 · 帕 克 大 酋 长 
+trp_kingdom_4_lord_pl|夸 纳 · 帕 克 大 酋 长 
+trp_knight_1_1|威 廉 · 特 库 赛 · 谢 尔 曼 中 将 
+trp_knight_1_1_pl|威 廉 · 特 库 赛 · 谢 尔 曼 中 将 
+trp_knight_1_2|克 里 斯 托 弗 · 奥 古 少 将 
+trp_knight_1_2_pl|克 里 斯 托 弗 · 奥 古 少 将 
+trp_knight_1_3|阿 尔 弗 雷 德 · 特 里 少 将 
+trp_knight_1_3_pl|阿 尔 弗 雷 德 · 特 里 少 将 
+trp_knight_1_4|菲 利 普 · 谢 里 丹 少 将 
+trp_knight_1_4_pl|菲 利 普 · 谢 里 丹 少 将 
+trp_knight_1_5|温 菲 尔 德 · 汉 考 克 少 将 
+trp_knight_1_5_pl|温 菲 尔 德 · 汉 考 克 少 将 
+trp_knight_1_6|威 廉 · 哈 森 上 校 
+trp_knight_1_6_pl|威 廉 · 哈 森 上 校 
+trp_knight_1_7|乔 治 · 卡 斯 特 中 校 
+trp_knight_1_7_pl|乔 治 · 卡 斯 特 中 校 
+trp_knight_1_8|乔 治 · 克 鲁 克 中 校 
+trp_knight_1_8_pl|乔 治 · 克 鲁 克 中 校 
+trp_knight_1_9|安 德 鲁 · 华 莱 士 · 埃 文 斯 少 校 
+trp_knight_1_9_pl|安 德 鲁 · 华 莱 士 · 埃 文 斯 少 校 
+trp_knight_1_10|迈 尔 斯 · 沃 尔 特 · 科 夫 上 尉 
+trp_knight_1_10_pl|迈 尔 斯 · 沃 尔 特 · 科 夫 上 尉 
+trp_knight_2_1|波 菲 里 奥 · 迪 亚 斯 将 军 
+trp_knight_2_1_pl|波 菲 里 奥 · 迪 亚 斯 将 军 
+trp_knight_2_2|雷 蒙 · 科 罗 纳 将 军 
+trp_knight_2_2_pl|雷 蒙 · 科 罗 纳 将 军 
+trp_knight_2_3|耶 稣 · 冈 萨 雷 斯 · 奥 尔 特 加 将 军 
+trp_knight_2_3_pl|耶 稣 · 冈 萨 雷 斯 · 奥 尔 特 加 将 军 
+trp_knight_2_4|马 里 亚 诺 · 埃 斯 科 韦 多 将 军 
+trp_knight_2_4_pl|马 里 亚 诺 · 埃 斯 科 韦 多 将 军 
+trp_knight_2_5|何 塞 · 吉 列 尔 莫 · 卡 尔 博 将 军 
+trp_knight_2_5_pl|何 塞 · 吉 列 尔 莫 · 卡 尔 博 将 军 
+trp_knight_2_6|弗 朗 西 斯 科 · 阿 吉 雷 校 官 
+trp_knight_2_6_pl|弗 朗 西 斯 科 · 阿 吉 雷 校 官 
+trp_knight_2_7|圣 地 亚 哥 · 塔 皮 亚 校 官 
+trp_knight_2_7_pl|圣 地 亚 哥 · 塔 皮 亚 校 官 
+trp_knight_2_8|尼 古 拉 斯 · 瑞 格 莱 斯 校 官 
+trp_knight_2_8_pl|尼 古 拉 斯 · 瑞 格 莱 斯 校 官 
+trp_knight_2_9|胡 安 · 阿 尔 瓦 雷 斯 校 官 
+trp_knight_2_9_pl|胡 安 · 阿 尔 瓦 雷 斯 校 官 
+trp_knight_2_10|哈 维 尔 · 卡 斯 蒂 略 · 内 格 雷 特 队 长 
+trp_knight_2_10_pl|哈 维 尔 · 卡 斯 蒂 略 · 内 格 雷 特 队 长 
+trp_knight_3_1|纳 拿 大 酋 长 
+trp_knight_3_1_pl|纳 拿 大 酋 长 
+trp_knight_3_2|塔 查 酋 长 
+trp_knight_3_2_pl|塔 查 酋 长 
+trp_knight_3_3|杰 罗 尼 莫 酋 长 
+trp_knight_3_3_pl|杰 罗 尼 莫 酋 长 
+trp_knight_3_4|维 多 利 奥 酋 长 
+trp_knight_3_4_pl|维 多 利 奥 酋 长 
+trp_knight_3_5|洛 克 酋 长 
+trp_knight_3_5_pl|洛 克 酋 长 
+trp_knight_3_6|嘉 哈 酋 长 
+trp_knight_3_6_pl|嘉 哈 酋 长 
+trp_knight_3_7|“ 鲣 鱼 ” 波 尼 托 酋 长 
+trp_knight_3_7_pl|“ 鲣 鱼 ” 波 尼 托 酋 长 
+trp_knight_3_8|桑 切 斯 酋 长 
+trp_knight_3_8_pl|桑 切 斯 酋 长 
+trp_knight_3_9|“ 红 树 林 ” 蒙 嘎 酋 长 
+trp_knight_3_9_pl|“ 红 树 林 ” 蒙 嘎 酋 长 
+trp_knight_3_10|埃 斯 基 敏 津 酋 长 
+trp_knight_3_10_pl|埃 斯 基 敏 津 酋 长 
+trp_knight_4_1|“ 群 熊 ” 大 酋 长 
+trp_knight_4_1_pl|“ 群 熊 ” 大 酋 长 
+trp_knight_4_2|“ 彩 唇 ” 酋 长 
+trp_knight_4_2_pl|“ 彩 唇 ” 酋 长 
+trp_knight_4_3|“ 银 刃 ” 酋 长 
+trp_knight_4_3_pl|“ 银 刃 ” 酋 长 
+trp_knight_4_4|“ 立 羽 ” 酋 长 
+trp_knight_4_4_pl|“ 立 羽 ” 酋 长 
+trp_knight_4_5|“ 深 林 ” 酋 长 
+trp_knight_4_5_pl|“ 深 林 ” 酋 长 
+trp_knight_4_6|“ 马 背 ” 酋 长 
+trp_knight_4_6_pl|“ 马 背 ” 酋 长 
+trp_knight_4_7|“ 恶 狼 ” 酋 长 
+trp_knight_4_7_pl|“ 恶 狼 ” 酋 长 
+trp_knight_4_8|“ 小 号 ” 酋 长 
+trp_knight_4_8_pl|“ 小 号 ” 酋 长 
+trp_knight_4_9|“ 铁 丘 ” 酋 长 
+trp_knight_4_9_pl|“ 铁 丘 ” 酋 长 
+trp_knight_4_10|“ 壮 犬 ” 酋 长 
+trp_knight_4_10_pl|“ 壮 犬 ” 酋 长 
+trp_knight_5_1|摩 根 头 领 
+trp_knight_5_1_pl|摩 根 头 领 
+trp_knight_5_2|亚 历 山 大 
+trp_knight_5_2_pl|亚 历 山 大 
+trp_knight_5_3|格 雷 厄 姆 
+trp_knight_5_3_pl|格 雷 厄 姆 
+trp_knight_5_4|特 纳 
+trp_knight_5_4_pl|特 纳 
+trp_knight_5_5|罗 斯 头 领 
+trp_knight_5_5_pl|罗 斯 头 领 
+trp_knight_5_6|艾 伦 
+trp_knight_5_6_pl|艾 伦 
+trp_knight_5_7|布 朗 
+trp_knight_5_7_pl|布 朗 
+trp_knight_5_8|戈 登 
+trp_knight_5_8_pl|戈 登 
+trp_knight_5_9|哈 尔 头 领 
+trp_knight_5_9_pl|哈 尔 头 领 
+trp_knight_5_10|戴 维 森 头 领 
+trp_knight_5_10_pl|戴 维 森 头 领 
+trp_knight_5_11|普 莱 斯 警 长 
+trp_knight_5_11_pl|摩 根 头 领 
+trp_knight_5_12|贝 内 特 警 长 
+trp_knight_5_12_pl|亚 历 山 大 
+trp_knight_5_13|莫 里 斯 
+trp_knight_5_13_pl|格 雷 厄 姆 
+trp_knight_5_14|米 莱 什 头 领 
+trp_knight_5_14_pl|特 纳 
+trp_knight_5_15|柯 林 斯 
+trp_knight_5_15_pl|罗 斯 头 领 
+trp_knight_5_16|霍 夫 曼 头 领 
+trp_knight_5_16_pl|艾 伦 
+trp_duvalle_1|詹 姆 斯 · 杜 瓦 勒 
+trp_duvalle_1_pl|简 森 先 生 
+trp_robert|雷 明 顿 · 罗 伯 特 
+trp_robert_pl|雷 明 顿 · 罗 伯 特 
+trp_hamilton|比 尔 · 汉 密 尔 顿 
+trp_hamilton_pl|比 尔 · 汉 密 尔 顿 
+trp_el_puerco|普 尔 科 
+trp_el_puerco_pl|普 尔 科 
+trp_knight_1_1_wife|阿 比 盖 尔 夫 人 
+trp_knight_1_1_wife_pl|南 希 夫 人 
+trp_knight_2_1_wife|桃 乐 茜 夫 人 
+trp_knight_2_1_wife_pl|桃 乐 茜 夫 人 
+trp_knight_3_1_wife|碧 翠 丝 夫 人 
+trp_knight_3_1_wife_pl|碧 翠 丝 夫 人 
+trp_knight_4_1_wife|海 伦 夫 人 
+trp_knight_4_1_wife_pl|海 伦 夫 人 
+trp_knight_5_1_wife|凯 瑟 琳 夫 人 
+trp_knight_5_1_wife_pl|艾 格 尼 丝 夫 人 
+trp_knight_1_2_wife|南 希 夫 人 
+trp_knight_1_2_wife_pl|南 希 夫 人 
+trp_knight_2_2_wife|玛 莎 夫 人 
+trp_knight_2_2_wife_pl|桃 乐 茜 夫 人 
+trp_knight_3_2_wife|斯 黛 拉 夫 人 
+trp_knight_3_2_wife_pl|碧 翠 丝 夫 人 
+trp_knight_4_2_wife|米 尔 德 夫 人 
+trp_knight_4_2_wife_pl|海 伦 夫 人 
+trp_knight_5_2_wife|艾 格 妮 丝 夫 人 
+trp_knight_5_2_wife_pl|艾 格 尼 丝 夫 人 
+trp_knight_1_1_daughter|安 妮 小 姐 
+trp_knight_1_1_daughter_pl|安 妮 小 姐 
+trp_knight_2_1_daughter|萨 莉 小 姐 
+trp_knight_2_1_daughter_pl|萨 莉 小 姐 
+trp_knight_3_1_daughter|克 莱 尔 小 姐 
+trp_knight_3_1_daughter_pl|克 莱 尔 小 姐 
+trp_knight_4_1_daughter|珍 妮 小 姐 
+trp_knight_4_1_daughter_pl|珍 妮 小 姐 
+trp_knight_5_1_daughter|约 瑟 芬 小 姐 
+trp_knight_5_1_daughter_pl|约 瑟 芬 小 姐 
+trp_knight_1_2_daughter|艾 玛 小 姐 
+trp_knight_1_2_daughter_pl|艾 玛 小 姐 
+trp_knight_2_2_daughter|贝 特 茜 小 姐 
+trp_knight_2_2_daughter_pl|贝 特 茜 小 姐 
+trp_knight_3_2_daughter|萨 凡 纳 小 姐 
+trp_knight_3_2_daughter_pl|萨 凡 纳 小 姐 
+trp_knight_4_2_daughter|玛 丽 · 伊 丽 莎 白 小 姐 
+trp_knight_4_2_daughter_pl|玛 丽 · 伊 丽 莎 白 小 姐 
+trp_knight_5_2_daughter|瑞 秋 小 姐 
+trp_knight_5_2_daughter_pl|瑞 秋 小 姐 
+trp_heroes_end|英 雄 们 的 结 局 
+trp_heroes_end_pl|英 雄 们 的 结 局 
+trp_town_1_seneschal|军 需 官 
+trp_town_1_seneschal_pl|军 需 官 
+trp_town_2_seneschal|军 需 官 
+trp_town_2_seneschal_pl|军 需 官 
+trp_town_3_seneschal|军 需 官 
+trp_town_3_seneschal_pl|军 需 官 
+trp_town_4_seneschal|军 需 官 
+trp_town_4_seneschal_pl|军 需 官 
+trp_town_5_seneschal|军 需 官 
+trp_town_5_seneschal_pl|军 需 官 
+trp_town_6_seneschal|军 需 官 
+trp_town_6_seneschal_pl|军 需 官 
+trp_town_7_seneschal|军 需 官 
+trp_town_7_seneschal_pl|军 需 官 
+trp_town_8_seneschal|军 需 官 
+trp_town_8_seneschal_pl|军 需 官 
+trp_town_9_seneschal|军 需 官 
+trp_town_9_seneschal_pl|军 需 官 
+trp_town_10_seneschal|军 需 官 
+trp_town_10_seneschal_pl|军 需 官 
+trp_town_11_seneschal|军 需 官 
+trp_town_11_seneschal_pl|军 需 官 
+trp_town_12_seneschal|军 需 官 
+trp_town_12_seneschal_pl|军 需 官 
+trp_town_13_seneschal|军 需 官 
+trp_town_13_seneschal_pl|军 需 官 
+trp_town_14_seneschal|军 需 官 
+trp_town_14_seneschal_pl|军 需 官 
+trp_town_15_seneschal|军 需 官 
+trp_town_15_seneschal_pl|军 需 官 
+trp_town_16_seneschal|军 需 官 
+trp_town_16_seneschal_pl|军 需 官 
+trp_town_17_seneschal|军 需 官 
+trp_town_17_seneschal_pl|军 需 官 
+trp_castle_1_seneschal|军 需 官 
+trp_castle_1_seneschal_pl|军 需 官 
+trp_castle_2_seneschal|军 需 官 
+trp_castle_2_seneschal_pl|军 需 官 
+trp_castle_3_seneschal|军 需 官 
+trp_castle_3_seneschal_pl|军 需 官 
+trp_castle_4_seneschal|军 需 官 
+trp_castle_4_seneschal_pl|军 需 官 
+trp_castle_5_seneschal|军 需 官 
+trp_castle_5_seneschal_pl|军 需 官 
+trp_castle_6_seneschal|军 需 官 
+trp_castle_6_seneschal_pl|军 需 官 
+trp_castle_7_seneschal|军 需 官 
+trp_castle_7_seneschal_pl|军 需 官 
+trp_castle_8_seneschal|军 需 官 
+trp_castle_8_seneschal_pl|军 需 官 
+trp_castle_9_seneschal|军 需 官 
+trp_castle_9_seneschal_pl|军 需 官 
+trp_castle_10_seneschal|军 需 官 
+trp_castle_10_seneschal_pl|军 需 官 
+trp_castle_11_seneschal|军 需 官 
+trp_castle_11_seneschal_pl|军 需 官 
+trp_castle_12_seneschal|军 需 官 
+trp_castle_12_seneschal_pl|军 需 官 
+trp_town_1_arena_master|竞 技 场 老 板 
+trp_town_1_arena_master_pl|竞 技 场 老 板 
+trp_town_2_arena_master|竞 技 场 老 板 
+trp_town_2_arena_master_pl|竞 技 场 老 板 
+trp_town_3_arena_master|竞 技 场 老 板 
+trp_town_3_arena_master_pl|竞 技 场 老 板 
+trp_town_4_arena_master|竞 技 场 老 板 
+trp_town_4_arena_master_pl|竞 技 场 老 板 
+trp_town_5_arena_master|竞 技 场 老 板 
+trp_town_5_arena_master_pl|竞 技 场 老 板 
+trp_town_6_arena_master|竞 技 场 老 板 
+trp_town_6_arena_master_pl|竞 技 场 老 板 
+trp_town_7_arena_master|竞 技 场 老 板 
+trp_town_7_arena_master_pl|竞 技 场 老 板 
+trp_town_8_arena_master|竞 技 场 老 板 
+trp_town_8_arena_master_pl|竞 技 场 老 板 
+trp_town_9_arena_master|竞 技 场 老 板 
+trp_town_9_arena_master_pl|竞 技 场 老 板 
+trp_town_10_arena_master|竞 技 场 老 板 
+trp_town_10_arena_master_pl|决 斗 场 老 板 
+trp_town_11_arena_master|决 斗 场 老 板 
+trp_town_11_arena_master_pl|决 斗 场 老 板 
+trp_town_12_arena_master|决 斗 场 老 板 
+trp_town_12_arena_master_pl|决 斗 场 老 板 
+trp_town_13_arena_master|决 斗 场 老 板 
+trp_town_13_arena_master_pl|决 斗 场 老 板 
+trp_town_14_arena_master|决 斗 场 老 板 
+trp_town_14_arena_master_pl|决 斗 场 老 板 
+trp_town_15_arena_master|决 斗 场 老 板 
+trp_town_15_arena_master_pl|决 斗 场 老 板 
+trp_town_16_arena_master|决 斗 场 老 板 
+trp_town_16_arena_master_pl|决 斗 场 老 板 
+trp_town_17_arena_master|决 斗 场 老 板 
+trp_town_17_arena_master_pl|决 斗 场 老 板 
+trp_town_1_armorer|装 备 商 人 
+trp_town_1_armorer_pl|装 备 商 人 
+trp_town_2_armorer|装 备 商 人 
+trp_town_2_armorer_pl|装 备 商 人 
+trp_town_3_armorer|装 备 商 人 
+trp_town_3_armorer_pl|装 备 商 人 
+trp_town_4_armorer|装 备 商 人 
+trp_town_4_armorer_pl|装 备 商 人 
+trp_town_5_armorer|装 备 商 人 
+trp_town_5_armorer_pl|装 备 商 人 
+trp_town_6_armorer|装 备 商 人 
+trp_town_6_armorer_pl|装 备 商 人 
+trp_town_7_armorer|装 备 商 人 
+trp_town_7_armorer_pl|装 备 商 人 
+trp_town_8_armorer|装 备 商 人 
+trp_town_8_armorer_pl|装 备 商 人 
+trp_town_9_armorer|装 备 商 人 
+trp_town_9_armorer_pl|装 备 商 人 
+trp_town_10_armorer|装 备 商 人 
+trp_town_10_armorer_pl|装 备 商 人 
+trp_town_11_armorer|装 备 商 人 
+trp_town_11_armorer_pl|装 备 商 人 
+trp_town_12_armorer|装 备 商 人 
+trp_town_12_armorer_pl|装 备 商 人 
+trp_town_13_armorer|装 备 商 人 
+trp_town_13_armorer_pl|装 备 商 人 
+trp_town_14_armorer|装 备 商 人 
+trp_town_14_armorer_pl|装 备 商 人 
+trp_town_15_armorer|装 备 商 人 
+trp_town_15_armorer_pl|装 备 商 人 
+trp_town_16_armorer|装 备 商 人 
+trp_town_16_armorer_pl|装 备 商 人 
+trp_town_17_armorer|装 备 商 人 
+trp_town_17_armorer_pl|装 备 商 人 
+trp_town_1_weaponsmith|军 火 商 人 
+trp_town_1_weaponsmith_pl|军 火 商 人 
+trp_town_2_weaponsmith|军 火 商 人 
+trp_town_2_weaponsmith_pl|军 火 商 人 
+trp_town_3_weaponsmith|军 火 商 人 
+trp_town_3_weaponsmith_pl|军 火 商 人 
+trp_town_4_weaponsmith|军 火 商 人 
+trp_town_4_weaponsmith_pl|军 火 商 人 
+trp_town_5_weaponsmith|军 火 商 人 
+trp_town_5_weaponsmith_pl|军 火 商 人 
+trp_town_6_weaponsmith|军 火 商 人 
+trp_town_6_weaponsmith_pl|军 火 商 人 
+trp_town_7_weaponsmith|军 火 商 人 
+trp_town_7_weaponsmith_pl|军 火 商 人 
+trp_town_8_weaponsmith|军 火 商 人 
+trp_town_8_weaponsmith_pl|军 火 商 人 
+trp_town_9_weaponsmith|军 火 商 人 
+trp_town_9_weaponsmith_pl|军 火 商 人 
+trp_town_10_weaponsmith|军 火 商 人 
+trp_town_10_weaponsmith_pl|军 火 商 人 
+trp_town_11_weaponsmith|军 火 商 人 
+trp_town_11_weaponsmith_pl|军 火 商 人 
+trp_town_12_weaponsmith|军 火 商 人 
+trp_town_12_weaponsmith_pl|军 火 商 人 
+trp_town_13_weaponsmith|军 火 商 人 
+trp_town_13_weaponsmith_pl|军 火 商 人 
+trp_town_14_weaponsmith|军 火 商 人 
+trp_town_14_weaponsmith_pl|军 火 商 人 
+trp_town_15_weaponsmith|军 火 商 人 
+trp_town_15_weaponsmith_pl|军 火 商 人 
+trp_town_16_weaponsmith|军 火 商 人 
+trp_town_16_weaponsmith_pl|军 火 商 人 
+trp_town_17_weaponsmith|军 火 商 人 
+trp_town_17_weaponsmith_pl|军 火 商 人 
+trp_town_1_tavernkeeper|酒 吧 老 板 
+trp_town_1_tavernkeeper_pl|酒 吧 老 板 
+trp_town_2_tavernkeeper|酒 吧 老 板 
+trp_town_2_tavernkeeper_pl|酒 吧 老 板 
+trp_town_3_tavernkeeper|酒 吧 老 板 
+trp_town_3_tavernkeeper_pl|酒 吧 老 板 
+trp_town_4_tavernkeeper|酒 吧 老 板 
+trp_town_4_tavernkeeper_pl|酒 吧 老 板 
+trp_town_5_tavernkeeper|酒 吧 老 板 
+trp_town_5_tavernkeeper_pl|酒 吧 老 板 
+trp_town_6_tavernkeeper|酒 吧 老 板 
+trp_town_6_tavernkeeper_pl|酒 吧 老 板 
+trp_town_7_tavernkeeper|酒 吧 老 板 
+trp_town_7_tavernkeeper_pl|酒 吧 老 板 
+trp_town_8_tavernkeeper|酒 吧 老 板 
+trp_town_8_tavernkeeper_pl|酒 吧 老 板 
+trp_town_9_tavernkeeper|酒 吧 老 板 
+trp_town_9_tavernkeeper_pl|酒 吧 老 板 
+trp_town_10_tavernkeeper|酒 吧 老 板 
+trp_town_10_tavernkeeper_pl|酒 吧 老 板 
+trp_town_11_tavernkeeper|酒 吧 老 板 
+trp_town_11_tavernkeeper_pl|酒 吧 老 板 
+trp_town_12_tavernkeeper|酒 吧 老 板 
+trp_town_12_tavernkeeper_pl|酒 吧 老 板 
+trp_town_13_tavernkeeper|酒 吧 老 板 
+trp_town_13_tavernkeeper_pl|酒 吧 老 板 
+trp_town_14_tavernkeeper|酒 吧 老 板 
+trp_town_14_tavernkeeper_pl|酒 吧 老 板 
+trp_town_15_tavernkeeper|酒 吧 老 板 
+trp_town_15_tavernkeeper_pl|酒 吧 老 板 
+trp_town_16_tavernkeeper|酒 吧 老 板 
+trp_town_16_tavernkeeper_pl|酒 吧 老 板 
+trp_town_17_tavernkeeper|酒 吧 老 板 
+trp_town_17_tavernkeeper_pl|酒 吧 老 板 
+trp_town_1_merchant|供 货 商 
+trp_town_1_merchant_pl|供 货 商 
+trp_town_2_merchant|供 货 商 
+trp_town_2_merchant_pl|供 货 商 
+trp_town_3_merchant|供 货 商 
+trp_town_3_merchant_pl|供 货 商 
+trp_town_4_merchant|供 货 商 
+trp_town_4_merchant_pl|供 货 商 
+trp_town_5_merchant|供 货 商 
+trp_town_5_merchant_pl|供 货 商 
+trp_town_6_merchant|供 应 商 
+trp_town_6_merchant_pl|供 应 商 
+trp_town_7_merchant|供 应 商 
+trp_town_7_merchant_pl|供 应 商 
+trp_town_8_merchant|供 应 商 
+trp_town_8_merchant_pl|供 应 商 
+trp_town_9_merchant|供 应 商 
+trp_town_9_merchant_pl|供 应 商 
+trp_town_10_merchant|供 应 商 
+trp_town_10_merchant_pl|供 应 商 
+trp_town_11_merchant|供 应 商 
+trp_town_11_merchant_pl|供 应 商 
+trp_town_12_merchant|供 应 商 
+trp_town_12_merchant_pl|供 应 商 
+trp_town_13_merchant|供 应 商 
+trp_town_13_merchant_pl|供 应 商 
+trp_town_14_merchant|供 应 商 
+trp_town_14_merchant_pl|供 应 商 
+trp_town_15_merchant|供 应 商 
+trp_town_15_merchant_pl|供 应 商 
+trp_town_16_merchant|供 应 商 
+trp_town_16_merchant_pl|供 应 商 
+trp_town_17_merchant|供 应 商 
+trp_town_17_merchant_pl|供 货 商 
+trp_salt_mine_merchant|巴 瑞 赞 
+trp_salt_mine_merchant_pl|巴 瑞 赞 
+trp_town_1_horse_merchant|马 匹 贩 子 
+trp_town_1_horse_merchant_pl|马 匹 贩 子 
+trp_town_2_horse_merchant|马 匹 贩 子 
+trp_town_2_horse_merchant_pl|马 匹 贩 子 
+trp_town_3_horse_merchant|马 匹 贩 子 
+trp_town_3_horse_merchant_pl|马 匹 贩 子 
+trp_town_4_horse_merchant|马 匹 贩 子 
+trp_town_4_horse_merchant_pl|马 匹 贩 子 
+trp_town_5_horse_merchant|马 匹 贩 子 
+trp_town_5_horse_merchant_pl|马 匹 贩 子 
+trp_town_6_horse_merchant|马 匹 贩 子 
+trp_town_6_horse_merchant_pl|马 匹 贩 子 
+trp_town_7_horse_merchant|马 匹 贩 子 
+trp_town_7_horse_merchant_pl|马 匹 贩 子 
+trp_town_8_horse_merchant|马 匹 贩 子 
+trp_town_8_horse_merchant_pl|马 匹 贩 子 
+trp_town_9_horse_merchant|马 匹 贩 子 
+trp_town_9_horse_merchant_pl|马 匹 贩 子 
+trp_town_10_horse_merchant|马 匹 贩 子 
+trp_town_10_horse_merchant_pl|马 匹 贩 子 
+trp_town_11_horse_merchant|马 匹 贩 子 
+trp_town_11_horse_merchant_pl|马 匹 贩 子 
+trp_town_12_horse_merchant|马 匹 贩 子 
+trp_town_12_horse_merchant_pl|马 匹 贩 子 
+trp_town_13_horse_merchant|马 匹 贩 子 
+trp_town_13_horse_merchant_pl|马 匹 贩 子 
+trp_town_14_horse_merchant|马 匹 贩 子 
+trp_town_14_horse_merchant_pl|马 匹 贩 子 
+trp_town_15_horse_merchant|马 匹 贩 子 
+trp_town_15_horse_merchant_pl|马 匹 贩 子 
+trp_town_16_horse_merchant|马 匹 贩 子 
+trp_town_16_horse_merchant_pl|马 匹 贩 子 
+trp_town_17_horse_merchant|马 匹 贩 子 
+trp_town_17_horse_merchant_pl|马 匹 贩 子 
+trp_town_1_mayor|帕 索 治 安 官 
+trp_town_1_mayor_pl|镇 长 
+trp_town_2_mayor|主 教 城 治 安 官 
+trp_town_2_mayor_pl|镇 长 
+trp_town_3_mayor|杰 格 博 森 治 安 官 
+trp_town_3_mayor_pl|镇 长 
+trp_town_4_mayor|圣 卡 斯 特 布 罗 治 安 官 
+trp_town_4_mayor_pl|镇 长 
+trp_town_5_mayor|里 奥 治 安 官 
+trp_town_5_mayor_pl|镇 长 
+trp_town_6_mayor|布 娜 福 尔 图 纳 治 安 官 
+trp_town_6_mayor_pl|镇 长 
+trp_town_7_mayor|库 图 土 官 
+trp_town_7_mayor_pl|镇 长 
+trp_town_8_mayor|比 克 黑 约 亚 土 官 
+trp_town_8_mayor_pl|镇 长 
+trp_town_9_mayor|镇 长 
+trp_town_9_mayor_pl|镇 长 
+trp_town_10_mayor|镇 长 
+trp_town_10_mayor_pl|镇 长 
+trp_town_11_mayor|镇 长 
+trp_town_11_mayor_pl|镇 长 
+trp_town_12_mayor|镇 长 
+trp_town_12_mayor_pl|镇 长 
+trp_town_13_mayor|镇 长 
+trp_town_13_mayor_pl|镇 长 
+trp_town_14_mayor|镇 长 
+trp_town_14_mayor_pl|镇 长 
+trp_town_15_mayor|族 长 
+trp_town_15_mayor_pl|族 长 
+trp_town_16_mayor|族 长 
+trp_town_16_mayor_pl|族 长 
+trp_town_17_mayor|族 长 
+trp_town_17_mayor_pl|族 长 
+trp_village_1_elder|村 庄 头 人 
+trp_village_1_elder_pl|村 庄 长 老 
+trp_village_2_elder|村 庄 长 老 
+trp_village_2_elder_pl|村 庄 长 老 
+trp_village_3_elder|村 庄 代 言 人 
+trp_village_3_elder_pl|村 庄 长 老 
+trp_village_4_elder|村 庄 代 言 人 
+trp_village_4_elder_pl|村 庄 长 老 
+trp_village_5_elder|村 庄 头 人 
+trp_village_5_elder_pl|村 庄 长 老 
+trp_village_6_elder|村 庄 头 人 
+trp_village_6_elder_pl|村 庄 长 老 
+trp_village_7_elder|村 庄 头 人 
+trp_village_7_elder_pl|村 庄 长 老 
+trp_village_8_elder|村 庄 代 言 人 
+trp_village_8_elder_pl|村 庄 长 老 
+trp_village_9_elder|村 庄 代 言 人 
+trp_village_9_elder_pl|村 庄 长 老 
+trp_village_10_elder|村 庄 代 言 人 
+trp_village_10_elder_pl|村 庄 长 老 
+trp_village_11_elder|村 庄 长 老 
+trp_village_11_elder_pl|村 庄 长 老 
+trp_village_12_elder|村 庄 长 老 
+trp_village_12_elder_pl|村 庄 长 老 
+trp_village_13_elder|村 庄 头 人 
+trp_village_13_elder_pl|村 庄 长 老 
+trp_village_14_elder|村 庄 代 言 人 
+trp_village_14_elder_pl|村 庄 长 老 
+trp_village_15_elder|村 庄 代 言 人 
+trp_village_15_elder_pl|村 庄 长 老 
+trp_village_16_elder|村 庄 代 言 人 
+trp_village_16_elder_pl|村 庄 长 老 
+trp_village_17_elder|村 庄 头 人 
+trp_village_17_elder_pl|村 庄 长 老 
+trp_village_18_elder|村 庄 头 人 
+trp_village_18_elder_pl|村 庄 长 老 
+trp_village_19_elder|村 庄 头 人 
+trp_village_19_elder_pl|村 庄 长 老 
+trp_village_20_elder|村 庄 代 言 人 
+trp_village_20_elder_pl|村 庄 长 老 
+trp_village_21_elder|村 庄 头 人 
+trp_village_21_elder_pl|村 庄 长 老 
+trp_village_22_elder|村 庄 头 人 
+trp_village_22_elder_pl|村 庄 长 老 
+trp_village_23_elder|村 长 
+trp_village_23_elder_pl|村 长 
+trp_village_24_elder|村 长 
+trp_village_24_elder_pl|村 长 
+trp_village_25_elder|村 长 
+trp_village_25_elder_pl|村 长 
+trp_village_26_elder|村 庄 头 人 
+trp_village_26_elder_pl|村 长 
+trp_bank_1_elder|银 行 经 理 
+trp_bank_1_elder_pl|村 长 
+trp_bank_2_elder|银 行 经 理 
+trp_bank_2_elder_pl|村 长 
+trp_merchants_end|客 商 结 局 
+trp_merchants_end_pl|客 商 结 局 
+trp_zendar_chest|禅 达 箱 子 
+trp_zendar_chest_pl|禅 达 箱 子 
+trp_tutorial_chest_1|格 斗 兵 器 箱 
+trp_tutorial_chest_1_pl|格 斗 兵 器 箱 
+trp_tutorial_chest_2|远 程 武 器 箱 
+trp_tutorial_chest_2_pl|远 程 武 器 箱 
+trp_bonus_chest_1|奖 励 箱 
+trp_bonus_chest_1_pl|奖 励 箱 
+trp_bonus_chest_2|奖 励 箱 
+trp_bonus_chest_2_pl|奖 励 箱 
+trp_bonus_chest_3|奖 励 箱 
+trp_bonus_chest_3_pl|奖 励 箱 
+trp_temp_array_a|temp array a
+trp_temp_array_a_pl|temp array a
+trp_temp_array_b|temp array a
+trp_temp_array_b_pl|temp array a
+trp_temp_array_c|temp array a
+trp_temp_array_c_pl|temp array a
+trp_stack_selection_amounts|stack selection amounts
+trp_stack_selection_amounts_pl|stack selection amounts
+trp_stack_selection_ids|stack selection ids
+trp_stack_selection_ids_pl|stack selection ids
+trp_notification_menu_types|通 知 菜 单 类 型 
+trp_notification_menu_types_pl|通 知 菜 单 类 型 
+trp_notification_menu_var1|通 知 菜 单 类 型 var1
+trp_notification_menu_var1_pl|通 知 菜 单 类 型 var1
+trp_notification_menu_var2|通 知 菜 单 类 型 var2
+trp_notification_menu_var2_pl|通 知 菜 单 类 型 var2
+trp_banner_background_color_array|旗 帜 背 景 色 数 组 
+trp_banner_background_color_array_pl|旗 帜 背 景 色 数 组 
+trp_wanted_sign|通 缉 标 志 
+trp_wanted_sign_pl|通 缉 标 志 
+trp_kidnapped_girl|被 绑 架 的 女 孩 
+trp_kidnapped_girl_pl|被 绑 架 的 女 孩 
+trp_gy_duel_master|“ 蝰 蛇 ” 杰 克 
+trp_gy_duel_master_pl|“ 蝰 蛇 ” 杰 克 
+trp_cottonwood_undertaker|棉 白 杨 送 葬 者 
+trp_cottonwood_undertaker_pl|棉 白 杨 送 葬 者 
+trp_barrett|巴 雷 特 先 生 
+trp_barrett_pl|巴 雷 特 先 生 
+trp_deputy_saunders|桑 德 斯 头 领 
+trp_deputy_saunders_pl|桑 德 斯 头 领 
+trp_jansen|简 森 先 生 
+trp_jansen_pl|简 森 先 生 
+trp_jansen_junior|戴 里 克 · 简 森 
+trp_jansen_junior_pl|戴 里 克 · 简 森 
+trp_duvalle_2|杰 西 · 杜 瓦 勒 
+trp_duvalle_2_pl|杰 西 · 杜 瓦 勒 
+trp_duvalle_3|皮 特 · 杜 瓦 尔 
+trp_duvalle_3_pl|皮 特 · 杜 瓦 尔 
+trp_duvalle_4|佛 兰 克 · 杜 瓦 尔 
+trp_duvalle_4_pl|佛 兰 克 · 杜 瓦 尔 
+trp_duvalle_5|威 廉 · 杜 瓦 尔 
+trp_duvalle_5_pl|威 廉 · 杜 瓦 尔 
+trp_buckskin_bill|鹿 皮 比 尔 
+trp_buckskin_bill_pl|鹿 皮 比 尔 
+trp_jack_twist|Jack Twist
+trp_jack_twist_pl|Jack Twist
+trp_john_marvin|约 翰 · 马 文 
+trp_john_marvin_pl|约 翰 · 马 文 
+trp_bishop_beggar|乞 丐 
+trp_bishop_beggar_pl|乞 丐 
+trp_debt|
+trp_debt_pl|
+trp_cw_saloon_keeper|酒 吧 老 板 弗 兰 克 
+trp_cw_saloon_keeper_pl|酒 吧 老 板 弗 兰 克 
+trp_cw_drunkard_a|卡 尔 
+trp_cw_drunkard_a_pl|卡 尔 
+trp_cw_drunkard_b|吉 姆 
+trp_cw_drunkard_b_pl|吉 姆 
+trp_ep_saloon_keeper|酒 吧 老 板 杰 克 
+trp_ep_saloon_keeper_pl|酒 吧 老 板 杰 克 
+trp_ep_drunkard_a|马 库 斯 
+trp_ep_drunkard_a_pl|马 库 斯 
+trp_ep_drunkard_b|杰 克 
+trp_ep_drunkard_b_pl|杰 克 
+trp_bl_saloon_keeper|酒 吧 老 板 鲍 勃 
+trp_bl_saloon_keeper_pl|酒 吧 老 板 鲍 勃 
+trp_qb_hero_robert|雷 明 顿 罗 伯 特 
+trp_qb_hero_robert_pl|雷 明 顿 罗 伯 特 
+trp_qb_hero_barrett|巴 雷 特 先 生 
+trp_qb_hero_barrett_pl|巴 雷 特 先 生 
+trp_qb_hero_no_name|无 名 之 人 
+trp_qb_hero_no_name_pl|无 名 之 人 
+trp_qb_hero_buffalo_hump|水 牛 驼 峰 酋 长 
+trp_qb_hero_buffalo_hump_pl|水 牛 驼 峰 酋 长 
+trp_qb_hero_european|神 秘 的 欧 洲 人 
+trp_qb_hero_european_pl|神 秘 的 欧 洲 人 
+trp_qb_hero_luke_tanglewood|卢 克 · 莱 诺 克 斯 
+trp_qb_hero_luke_tanglewood_pl|卢 克 · 莱 诺 克 斯 
+trp_qb_hero_william_travis|威 廉 · 特 拉 维 斯 
+trp_qb_hero_william_travis_pl|威 廉 · 特 拉 维 斯 
+trp_qb_hero_farmer|墨 菲 先 生 
+trp_qb_hero_farmer_pl|墨 菲 先 生 
+trp_qb_hero_farmer_wife|墨 菲 夫 人 
+trp_qb_hero_farmer_wife_pl|墨 菲 夫 人 
+trp_qb_hero_hobo|流 浪 汉 克 莱 夫 
+trp_qb_hero_hobo_pl|流 浪 汉 克 莱 夫 
+trp_qb_hero_prisoner|囚 犯 史 蒂 夫 
+trp_qb_hero_prisoner_pl|囚 犯 史 蒂 夫 
+trp_qbz_regular|列 兵 
+trp_qbz_regular_pl|列 兵 
+trp_qb_zombie|活 尸 
+trp_qb_zombie_pl|活 尸 
+trp_qb_zombie1|活 尸 
+trp_qb_zombie1_pl|活 尸 
+trp_qb_zombie2|活 尸 
+trp_qb_zombie2_pl|活 尸 
+trp_qb_zombie3|活 尸 
+trp_qb_zombie3_pl|活 尸 
+trp_qb_zombie4|活 尸 
+trp_qb_zombie4_pl|活 尸 
+trp_qb_zombie5|活 尸 
+trp_qb_zombie5_pl|活 尸 
+trp_qb_zombie6|活 尸 
+trp_qb_zombie6_pl|活 尸 
+trp_qb_csa_volunteer|南 方 邦 联 志 愿 兵 
+trp_qb_csa_volunteer_pl|南 方 邦 联 志 愿 兵 
+trp_qb_csa_veteran_volunteer|南 方 邦 联 志 愿 老 兵 
+trp_qb_csa_veteran_volunteer_pl|南 方 邦 联 志 愿 老 兵 
+trp_qb_csa_regular|邦 联 常 规 步 兵 
+trp_qb_csa_regular_pl|邦 联 常 规 步 兵 
+trp_qb_csa_sergeant|南 方 邦 联 士 官 
+trp_qb_csa_sergeant_pl|南 方 邦 联 士 官 
+trp_qb_csa_scout|南 方 邦 联 侦 察 兵 
+trp_qb_csa_scout_pl|南 方 邦 联 侦 察 兵 
+trp_alamo_dragon|龙 骑 兵 
+trp_alamo_dragon_pl|龙 骑 兵 
+trp_alamo_soldado_presidial|拉 美 驻 防 军 士 
+trp_alamo_soldado_presidial_pl|拉 美 驻 防 军 士 
+trp_alamo_sargento|拉 美 步 兵 士 官 
+trp_alamo_sargento_pl|拉 美 步 兵 士 官 
+trp_alamo_cazadore|猎 兵 
+trp_alamo_cazadore_pl|猎 兵 
+trp_alamo_us_militia|民 兵 
+trp_alamo_us_militia_pl|民 兵 
+trp_alamo_us_infantryman|步 兵 
+trp_alamo_us_infantryman_pl|步 兵 
+trp_tavern_visitor_1|赌 徒 
+trp_tavern_visitor_1_pl|赌 徒 
+trp_tavern_visitor_2|酒 鬼 
+trp_tavern_visitor_2_pl|酒 鬼 
+trp_local_merchant|本 地 商 人 
+trp_local_merchant_pl|当 地 商 人 
+trp_tax_rebel|造 反 的 农 民 
+trp_tax_rebel_pl|造 反 的 农 民 
+trp_trainee_peasant|农 民 
+trp_trainee_peasant_pl|农 民 
+trp_fugitive_original|紧 张 不 安 的 人 
+trp_fugitive_original_pl|紧 张 不 安 的 人 
+trp_fugitive_wanted_1|通 缉 犯 
+trp_fugitive_wanted_1_pl|通 缉 犯 
+trp_fugitive_wanted_2|通 缉 犯 
+trp_fugitive_wanted_2_pl|通 缉 犯 
+trp_fugitive_wanted_3|通 缉 犯 
+trp_fugitive_wanted_3_pl|通 缉 犯 
+trp_spy|普 通 城 镇 市 民 
+trp_spy_pl|普 通 镇 民 
+trp_spy_partner|不 起 眼 的 镇 民 
+trp_spy_partner_pl|不 起 眼 的 镇 民 
+trp_log_array_entry_type|本 地 商 人 
+trp_log_array_entry_type_pl|本 地 商 人 
+trp_log_array_entry_time|本 地 商 人 
+trp_log_array_entry_time_pl|本 地 商 人 
+trp_log_array_actor|本 地 商 人 
+trp_log_array_actor_pl|本 地 商 人 
+trp_log_array_center_object|本 地 商 人 
+trp_log_array_center_object_pl|本 地 商 人 
+trp_log_array_center_object_lord|本 地 商 人 
+trp_log_array_center_object_lord_pl|本 地 商 人 
+trp_log_array_center_object_faction|本 地 商 人 
+trp_log_array_center_object_faction_pl|本 地 商 人 
+trp_log_array_troop_object|本 地 商 人 
+trp_log_array_troop_object_pl|本 地 商 人 
+trp_log_array_troop_object_faction|本 地 商 人 
+trp_log_array_troop_object_faction_pl|本 地 商 人 
+trp_log_array_faction_object|本 地 商 人 
+trp_log_array_faction_object_pl|本 地 商 人 
+trp_hiding_spots|本 地 商 人 
+trp_hiding_spots_pl|本 地 商 人 
+trp_gang_colors|本 地 商 人 
+trp_gang_colors_pl|本 地 商 人 
+trp_gang_colors_used_by|本 地 商 人 
+trp_gang_colors_used_by_pl|本 地 商 人 
+trp_parties_of_template_destroyed|本 地 商 人 
+trp_parties_of_template_destroyed_pl|本 地 商 人 
+trp_party_template_comm_effect|本 地 商 人 
+trp_party_template_comm_effect_pl|本 地 商 人 
+trp_party_template_other_faction|本 地 商 人 
+trp_party_template_other_faction_pl|本 地 商 人 
+trp_party_template_other_faction_effect|本 地 商 人 
+trp_party_template_other_faction_effect_pl|本 地 商 人 
+trp_party_template_honor_effect|本 地 商 人 
+trp_party_template_honor_effect_pl|本 地 商 人 
+trp_pjct_active|
+trp_pjct_active_pl|
+trp_pjct_x|
+trp_pjct_x_pl|
+trp_pjct_y|
+trp_pjct_y_pl|
+trp_pjct_z|
+trp_pjct_z_pl|
+trp_pjct_last_x|
+trp_pjct_last_x_pl|
+trp_pjct_last_y|
+trp_pjct_last_y_pl|
+trp_pjct_last_z|
+trp_pjct_last_z_pl|
+trp_pjct_x_velocity|
+trp_pjct_x_velocity_pl|
+trp_pjct_y_velocity|
+trp_pjct_y_velocity_pl|
+trp_pjct_z_velocity|
+trp_pjct_z_velocity_pl|
+trp_pjct_emit_time|
+trp_pjct_emit_time_pl|
+trp_pjct_hit_ground|
+trp_pjct_hit_ground_pl|
+trp_pjct_source_agent|
+trp_pjct_source_agent_pl|
+trp_pjct_damage|
+trp_pjct_damage_pl|
+trp_pjct_bounce_effect|
+trp_pjct_bounce_effect_pl|
+trp_pjct_explosive|
+trp_pjct_explosive_pl|
+trp_pjct_explosion_countdown|
+trp_pjct_explosion_countdown_pl|
+trp_pjct_explosion_area|
+trp_pjct_explosion_area_pl|
+trp_pjct_explosion_damage|
+trp_pjct_explosion_damage_pl|
+trp_pjct_explode_on_ground_hit|
+trp_pjct_explode_on_ground_hit_pl|
+trp_pjct_particle_system|
+trp_pjct_particle_system_pl|
+trp_pjct_particle_system_magnitude|
+trp_pjct_particle_system_magnitude_pl|
+trp_pjct_attach_scene_prop|
+trp_pjct_attach_scene_prop_pl|
+trp_pjct_check_collision|
+trp_pjct_check_collision_pl|
+trp_pjct_bullet|
+trp_pjct_bullet_pl|
+trp_pjct_rotation|
+trp_pjct_rotation_pl|
+trp_pjct_source_agent_velocity_checked|
+trp_pjct_source_agent_velocity_checked_pl|
+trp_bullet_active|
+trp_bullet_active_pl|
+trp_bullet_x|
+trp_bullet_x_pl|
+trp_bullet_y|
+trp_bullet_y_pl|
+trp_bullet_z|
+trp_bullet_z_pl|
+trp_bullet_last_x|
+trp_bullet_last_x_pl|
+trp_bullet_last_y|
+trp_bullet_last_y_pl|
+trp_bullet_last_z|
+trp_bullet_last_z_pl|
+trp_bullet_z_rot|
+trp_bullet_z_rot_pl|
+trp_bullet_x_velocity|
+trp_bullet_x_velocity_pl|
+trp_bullet_y_velocity|
+trp_bullet_y_velocity_pl|
+trp_bullet_z_velocity|
+trp_bullet_z_velocity_pl|
+trp_bullet_emit_time|
+trp_bullet_emit_time_pl|
+trp_bullet_source_agent|
+trp_bullet_source_agent_pl|
+trp_instance_attached_to|
+trp_instance_attached_to_pl|
+trp_party_source_party|
+trp_party_source_party_pl|
+trp_party_type_2|
+trp_party_type_2_pl|
+trp_party_custom_reinforcements|
+trp_party_custom_reinforcements_pl|
+trp_prop_chance_to_appear|
+trp_prop_chance_to_appear_pl|
+trp_el_paso_chest_1|奖 励 箱 
+trp_el_paso_chest_1_pl|奖 励 箱 
+trp_tull_chest_1|奖 励 箱 
+trp_tull_chest_1_pl|奖 励 箱 
+trp_chests_end|奖 励 箱 
+trp_chests_end_pl|奖 励 箱 
+trp_deer|鹿 
+trp_deer_pl|鹿 
+trp_buffalo|野 牛 
+trp_buffalo_pl|野 牛 
+trp_end|结 束 
+trp_end_pl|结 束 

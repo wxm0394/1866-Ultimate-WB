@@ -1636,5 +1636,8 @@ strings = [
   ("credits_12", "Thanks to all of our partners worldwide, in particular long-term partners:^Koch Media (Germany & UK)^Blue Label (Italy & France)^Friendware (Spain)^New Era Interactive Media Co. Ltd. (Asia)^Snowball (Russia)^Pinnacle (UK)^Porto Editora (Portugal)^Hell-Tech (Greece)^CD Projekt (Poland, Czech Republic, Slovakia & Hungary)^Paradox Scandinavian Distribution (Scandinavia)"),
 
   ("profile_banner_selection_text", "Profile Banner Selection"),
+  ("faction_troop_tree", "Faction Troop Tree"),
+  ("str_troop_tree_title", "Troop Tree for {s1}"),
+
   ("use_default_banner", "Use Default Banner"),
 ]

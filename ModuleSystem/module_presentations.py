@@ -4019,6 +4019,78 @@ presentations = [
        ])
     ]),
   
+
+  ("game_troop_tree", 0, 0, [
+    (ti_on_presentation_load, [
+      (set_fixed_point_multiplier, 1000),
+      
+      (create_mesh_overlay, reg0, "mesh_load_window"),
+      (position_set_x, pos1, 0),
+      (position_set_y, pos1, 0),
+      (overlay_set_position, reg0, pos1),
+      
+      (create_text_overlay, reg0, "@Troop Tree", tf_center_justify),
+      (position_set_x, pos1, 500),
+      (position_set_y, pos1, 720),
+      (overlay_set_position, reg0, pos1),
+      (position_set_x, pos1, 2000),
+      (position_set_y, pos1, 2000),
+      (overlay_set_size, reg0, pos1),
+      
+      # Faction buttons
+      (assign, ":x", 100),
+      (try_for_range, ":i", 0, 6),
+        (try_begin),
+          (eq, ":i", 0), (str_store_string, s0, "@US"),
+        (else_try),
+          (eq, ":i", 1), (str_store_string, s0, "@Mexico"),
+        (else_try),
+          (eq, ":i", 2), (str_store_string, s0, "@Apache"),
+        (else_try),
+          (eq, ":i", 3), (str_store_string, s0, "@Comanche"),
+        (else_try),
+          (eq, ":i", 4), (str_store_string, s0, "@Outlaws"),
+        (else_try),
+          (eq, ":i", 5), (str_store_string, s0, "@Lawmen"),
+        (try_end),
+        (create_button_overlay, reg0, s0),
+        (assign, ":btn", reg0),
+        (position_set_x, pos1, ":x"),
+        (position_set_y, pos1, 680),
+        (overlay_set_position, ":btn", pos1),
+        (troop_set_slot, "trp_temp_array_a", ":i", ":btn"),
+        (val_add, ":x", 150),
+      (try_end),
+      
+      (create_button_overlay, reg0, "@Back"),
+      (assign, "$g_prsnt_troop_tree_back", reg0),
+      (position_set_x, pos1, 900),
+      (position_set_y, pos1, 50),
+      (overlay_set_position, "$g_prsnt_troop_tree_back", pos1),
+      
+      # Initial draw
+      (call_script, "script_prsnt_draw_troop_tree"),
+      
+      (presentation_set_duration, 999999),
+    ]),
+    
+    (ti_on_presentation_event_state_change, [
+      (store_trigger_param_1, ":object"),
+      
+      (try_begin),
+        (eq, ":object", "$g_prsnt_troop_tree_back"),
+        (presentation_set_duration, 0),
+      (else_try),
+        (try_for_range, ":i", 0, 6),
+          (troop_get_slot, ":btn", "trp_temp_array_a", ":i"),
+          (eq, ":object", ":btn"),
+          (assign, "$g_troop_tree_selected_faction", ":i"),
+          (start_presentation, "prsnt_game_troop_tree"),
+        (try_end),
+      (try_end),
+    ]),
+  ]),
+
 ]
 
 

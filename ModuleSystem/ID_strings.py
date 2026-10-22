@@ -1628,6 +1628,8 @@ str_credits_10 = 1626
 str_credits_11 = 1627
 str_credits_12 = 1628
 str_profile_banner_selection_text = 1629
-str_use_default_banner = 1630
+str_faction_troop_tree = 1630
+str_str_troop_tree_title = 1631
+str_use_default_banner = 1632
 
 
