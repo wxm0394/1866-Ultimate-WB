@@ -1091,4 +1091,5 @@ spr_carriage_tipped_over = 1089
 spr_wanted_poster_camera = 1090
 spr_hiding_spot = 1091
 spr_guard_spawn = 1092
-spr_scene_props_end = 1093
+spr_test_stone_lantern = 1093
+spr_scene_props_end = 1094

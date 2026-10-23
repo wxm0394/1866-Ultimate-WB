@@ -83,6 +83,8 @@ parties = [
  ("town_6", "Buena Fortuna", icon_mexican_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-72.86, 68.43), [], 155),
  ("town_7", "Kuhtu", icon_teepee_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-64.21, -21.46), [], 240),
  ("town_8", "Bikohyooyaa", icon_teepee_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (17.13, -64.77), [], 175),
+  ("town_9", "无人镇", icon_usa_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (78, 88), [], 130),
+
  ("town_1b", "El Paso Hotel", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (49.45, -14.5), [], 220),
  ("town_2b", "Bishop's Lodge Hotel", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-17.13, 7.27), [], 120),
  ("town_3b", "Cottonwood Hotel", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-11, 55.75), [], 170),

@@ -2855,6 +2855,8 @@ scene_props = [
 
   ("guard_spawn", sokf_invisible, "question_mark", "0", []),
 
+   ("test_stone_lantern", 0, "toro_lantern", "0", []),
+
   ("scene_props_end", 0, "0", "0", []),
 
 ]

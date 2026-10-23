@@ -446,5 +446,6 @@ script_troop_tree_precurse = 444
 script_troop_tree_recurse = 445
 script_prsnt_draw_troop_tree = 446
 script_prsnt_draw_line_between_troops = 447
+script_prsnt_draw_troop_details = 448
 
 

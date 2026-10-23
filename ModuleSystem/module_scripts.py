@@ -20805,7 +20805,7 @@ scripts = [
     (store_script_param, ":faction_no", 1),
     (store_script_param, ":root_troop", 2),
 
-    (try_for_range, ":troop_no", 0, "trp_end"),
+    (try_for_range, ":troop_no", 0, "trp_temp_array_a"),
       (troop_set_slot, ":troop_no", slot_troop_tree_site_x, -1),
       (troop_set_slot, ":troop_no", slot_troop_tree_site_y, -1),
     (try_end),
@@ -20819,39 +20819,43 @@ scripts = [
     (store_script_param, ":depth", 2),
     (store_script_param, ":y_val", 3),
 
-    (troop_set_slot, ":troop_no", slot_troop_tree_site_x, ":depth"),
     (troop_get_slot, ":old_y", ":troop_no", slot_troop_tree_site_y),
     (try_begin),
-      (lt, ":old_y", 0),
+      (lt, ":old_y", 0), # 仅在首次访问该兵种时展开子树，防止网状升级路线重复计算
+      (troop_set_slot, ":troop_no", slot_troop_tree_site_x, ":depth"),
       (troop_set_slot, ":troop_no", slot_troop_tree_site_y, "$g_troop_tree_cur_y"),
-    (try_end),
 
-    (store_add, ":next_depth", ":depth", 1),
+      (store_add, ":next_depth", ":depth", 1),
 
-    (troop_get_upgrade_troop, ":upgrade_1", ":troop_no", 0),
-    (try_begin),
-      (gt, ":upgrade_1", 0),
-      (call_script, "script_troop_tree_recurse", ":upgrade_1", ":next_depth", 0),
-      (assign, ":has_up1", 1),
-    (else_try),
-      (assign, ":has_up1", 0),
-    (try_end),
-
-    (troop_get_upgrade_troop, ":upgrade_2", ":troop_no", 1),
-    (try_begin),
-      (gt, ":upgrade_2", 0),
+      (troop_get_upgrade_troop, ":upgrade_1", ":troop_no", 0),
       (try_begin),
-        (eq, ":has_up1", 1),
-        (val_add, "$g_troop_tree_cur_y", 1),
+        (gt, ":upgrade_1", 0),
+        (troop_get_slot, ":val", ":upgrade_1", slot_troop_tree_site_y),
+        (lt, ":val", 0),
+        (call_script, "script_troop_tree_recurse", ":upgrade_1", ":next_depth", 0),
+        (assign, ":has_up1", 1),
+      (else_try),
+        (assign, ":has_up1", 0),
       (try_end),
-      (call_script, "script_troop_tree_recurse", ":upgrade_2", ":next_depth", 0),
+
+      (troop_get_upgrade_troop, ":upgrade_2", ":troop_no", 1),
+      (try_begin),
+        (gt, ":upgrade_2", 0),
+        (troop_get_slot, ":val", ":upgrade_2", slot_troop_tree_site_y),
+        (lt, ":val", 0),
+        (try_begin),
+          (eq, ":has_up1", 1),
+          (val_add, "$g_troop_tree_cur_y", 1),
+        (try_end),
+        (call_script, "script_troop_tree_recurse", ":upgrade_2", ":next_depth", 0),
+      (try_end),
     (try_end),
   ]),
 
   ("prsnt_draw_troop_tree", [
     (assign, ":faction_index", "$g_troop_tree_selected_faction"),
 
-    # Get root troop
+    # 获取 7 大阵营的 1 阶初始兵种
     (try_begin),
       (eq, ":faction_index", 0), (assign, ":root_troop", "trp_recruit"),
     (else_try),
@@ -20864,72 +20868,252 @@ scripts = [
       (eq, ":faction_index", 4), (assign, ":root_troop", "trp_bandito"),
     (else_try),
       (eq, ":faction_index", 5), (assign, ":root_troop", "trp_posseman"),
+    (else_try),
+      (eq, ":faction_index", 6), (assign, ":root_troop", "trp_thug"),
     (try_end),
 
-    # Precalculate positions
+    # 如果当前尚未选中任何兵种，默认选中当前阵营的 1 阶根兵种
+    (try_begin),
+      (le, "$g_troop_tree_selected_troop", 0),
+      (assign, "$g_troop_tree_selected_troop", ":root_troop"),
+    (try_end),
+
+    # 预计算树节点坐标
     (call_script, "script_troop_tree_precurse", 0, ":root_troop"),
 
-    # Draw
-    (try_for_range, ":troop_no", 0, "trp_end"),
+    # Pass 1: 先画所有底层连线
+    (try_for_range, ":troop_no", 0, "trp_temp_array_a"),
       (troop_slot_ge, ":troop_no", slot_troop_tree_site_x, 0),
-
-      (troop_get_slot, ":x", ":troop_no", slot_troop_tree_site_x),
-      (troop_get_slot, ":y", ":troop_no", slot_troop_tree_site_y),
-
-      # Transform to screen coords
-      (store_mul, ":pos_x", ":x", 120),
-      (val_add, ":pos_x", 50),
-      (store_mul, ":pos_y", ":y", 80),
-      (store_sub, ":pos_y", 600, ":pos_y"),
-
-      (set_fixed_point_multiplier, 1000),
-      (position_set_x, pos1, ":pos_x"),
-      (position_set_y, pos1, ":pos_y"),
-
-      # Troop Image/Button
-      (str_store_troop_name, s1, ":troop_no"),
-      (create_button_overlay, reg0, s1, tf_center_justify),
-      (overlay_set_position, reg0, pos1),
-      (position_set_x, pos2, 1000),
-      (position_set_y, pos2, 1000),
-      (overlay_set_size, reg0, pos2),
-
-      # Draw lines to upgrades
       (troop_get_upgrade_troop, ":upgrade_1", ":troop_no", 0),
       (try_begin),
         (gt, ":upgrade_1", 0),
+        (troop_slot_ge, ":upgrade_1", slot_troop_tree_site_x, 0),
         (call_script, "script_prsnt_draw_line_between_troops", ":troop_no", ":upgrade_1"),
       (try_end),
       (troop_get_upgrade_troop, ":upgrade_2", ":troop_no", 1),
       (try_begin),
         (gt, ":upgrade_2", 0),
+        (troop_slot_ge, ":upgrade_2", slot_troop_tree_site_x, 0),
         (call_script, "script_prsnt_draw_line_between_troops", ":troop_no", ":upgrade_2"),
       (try_end),
     (try_end),
+
+    # Pass 2: 再画上层兵种名称按钮（当前选中的兵种高亮显示）
+    (try_for_range, ":troop_no", 0, "trp_temp_array_a"),
+      (troop_slot_ge, ":troop_no", slot_troop_tree_site_x, 0),
+
+      (troop_get_slot, ":x", ":troop_no", slot_troop_tree_site_x),
+      (troop_get_slot, ":y", ":troop_no", slot_troop_tree_site_y),
+
+      # 左侧树区域控制在 X: 30 ~ 680，右侧留给详情面板
+      (store_mul, ":pos_x", ":x", 115),
+      (val_add, ":pos_x", 45),
+      (store_mul, ":pos_y", ":y", 55),
+      (store_sub, ":pos_y", 610, ":pos_y"),
+
+      (set_fixed_point_multiplier, 1000),
+      (position_set_x, pos1, ":pos_x"),
+      (position_set_y, pos1, ":pos_y"),
+
+      (str_store_troop_name, s1, ":troop_no"),
+      (create_button_overlay, reg0, s1, tf_center_justify),
+      (overlay_set_position, reg0, pos1),
+      (position_set_x, pos2, 800),
+      (position_set_y, pos2, 800),
+      (overlay_set_size, reg0, pos2),
+      (try_begin),
+        (eq, ":troop_no", "$g_troop_tree_selected_troop"),
+        (overlay_set_color, reg0, 0xFFCC00), # 选中兵种金黄色高亮
+      (try_end),
+      (troop_set_slot, ":troop_no", slot_troop_tree_site_site, reg0),
+    (try_end),
+
+    # Pass 3: 绘制右侧选中兵种的 3D 模型、熟练度与装备池面板
+    (call_script, "script_prsnt_draw_troop_details", "$g_troop_tree_selected_troop"),
   ]),
 
   ("prsnt_draw_line_between_troops", [
     (store_script_param, ":troop_1", 1),
     (store_script_param, ":troop_2", 2),
 
+    (assign, ":troop_tree_space_x", 115),
+    (assign, ":troop_tree_start_x", 45),
+    (assign, ":troop_tree_space_y", 55),
+    (assign, ":troop_tree_start_y", 610),
+
     (troop_get_slot, ":x1", ":troop_1", slot_troop_tree_site_x),
     (troop_get_slot, ":y1", ":troop_1", slot_troop_tree_site_y),
     (troop_get_slot, ":x2", ":troop_2", slot_troop_tree_site_x),
     (troop_get_slot, ":y2", ":troop_2", slot_troop_tree_site_y),
 
-    # Screen coords
-    (store_mul, ":px1", ":x1", 120), (val_add, ":px1", 50),
-    (store_mul, ":py1", ":y1", 80), (store_sub, ":py1", 600, ":py1"),
-    (store_mul, ":px2", ":x2", 120), (val_add, ":px2", 50),
-    (store_mul, ":py2", ":y2", 80), (store_sub, ":py2", 600, ":py2"),
+    (store_mul, ":px1", ":x1", ":troop_tree_space_x"), (val_add, ":px1", ":troop_tree_start_x"),
+    (store_mul, ":py1", ":y1", ":troop_tree_space_y"), (store_sub, ":py1", ":troop_tree_start_y", ":py1"),
+    (store_mul, ":px2", ":x2", ":troop_tree_space_x"), (val_add, ":px2", ":troop_tree_start_x"),
+    (store_mul, ":py2", ":y2", ":troop_tree_space_y"), (store_sub, ":py2", ":troop_tree_start_y", ":py2"),
 
     # Native doesn	 have draw_line, so we use a mesh "white_plane" and scale/rotate it
-    (create_mesh_overlay, ":line", "mesh_white_plane"),
-    (overlay_set_color, ":line", 0xFFFFFF),
+    (val_add, ":py1", 12),
+    (val_add, ":py2", 12),
 
     (set_fixed_point_multiplier, 1000),
-    (position_set_x, pos1, ":px1"),
-    (position_set_y, pos1, ":py1"),
-    (overlay_set_position, ":line", pos1),
+    (try_begin),
+      (eq, ":py1", ":py2"),
+      (store_sub, ":width", ":px2", ":px1"),
+      (val_mul, ":width", 50),
+      (create_mesh_overlay, ":line", "mesh_white_plane"),
+      (overlay_set_color, ":line", 0x443322),
+      (position_set_x, pos1, ":px1"),
+      (position_set_y, pos1, ":py1"),
+      (overlay_set_position, ":line", pos1),
+      (position_set_x, pos2, ":width"),
+      (position_set_y, pos2, 100),
+      (overlay_set_size, ":line", pos2),
+    (else_try),
+      (store_add, ":mid_x", ":px1", ":px2"),
+      (val_div, ":mid_x", 2),
+
+      # Line 1 (horizontal)
+      (store_sub, ":half_w", ":mid_x", ":px1"),
+      (val_mul, ":half_w", 50),
+      (create_mesh_overlay, ":line1", "mesh_white_plane"),
+      (overlay_set_color, ":line1", 0x443322),
+      (position_set_x, pos1, ":px1"),
+      (position_set_y, pos1, ":py1"),
+      (overlay_set_position, ":line1", pos1),
+      (position_set_x, pos2, ":half_w"),
+      (position_set_y, pos2, 100),
+      (overlay_set_size, ":line1", pos2),
+
+      # Line 2 (vertical)
+      (store_sub, ":height", ":py1", ":py2"),
+      (val_abs, ":height"),
+      (val_mul, ":height", 50),
+      (assign, ":min_y", ":py1"),
+      (val_min, ":min_y", ":py2"),
+      (create_mesh_overlay, ":line2", "mesh_white_plane"),
+      (overlay_set_color, ":line2", 0x443322),
+      (position_set_x, pos1, ":mid_x"),
+      (position_set_y, pos1, ":min_y"),
+      (overlay_set_position, ":line2", pos1),
+      (position_set_x, pos2, 100),
+      (position_set_y, pos2, ":height"),
+      (overlay_set_size, ":line2", pos2),
+
+      # Line 3 (horizontal)
+      (create_mesh_overlay, ":line3", "mesh_white_plane"),
+      (overlay_set_color, ":line3", 0x443322),
+      (position_set_x, pos1, ":mid_x"),
+      (position_set_y, pos1, ":py2"),
+      (overlay_set_position, ":line3", pos1),
+      (position_set_x, pos2, ":half_w"),
+      (position_set_y, pos2, 100),
+      (overlay_set_size, ":line3", pos2),
+    (try_end),
   ]),
+
+  ("prsnt_draw_troop_details", [
+    (store_script_param, ":troop_no", 1),
+    (set_fixed_point_multiplier, 1000),
+
+    # 右侧分界竖线 (X = 700)
+    (create_mesh_overlay, ":sep", "mesh_white_plane"),
+    (overlay_set_color, ":sep", 0x332211),
+    (position_set_x, pos1, 700),
+    (position_set_y, pos1, 60),
+    (overlay_set_position, ":sep", pos1),
+    (position_set_x, pos2, 100),
+    (position_set_y, pos2, 31000),
+    (overlay_set_size, ":sep", pos2),
+
+    # 1. 选中兵种名称与等级标题
+    (str_store_troop_name, s1, ":troop_no"),
+    (store_character_level, reg1, ":troop_no"),
+    (create_text_overlay, reg0, "@{s1} (Lv.{reg1})", tf_center_justify),
+    (position_set_x, pos1, 845),
+    (position_set_y, pos1, 650),
+    (overlay_set_position, reg0, pos1),
+    (position_set_x, pos2, 1100),
+    (position_set_y, pos2, 1100),
+    (overlay_set_size, reg0, pos2),
+
+    # 2. 兵种 3D 全身持枪模型预览 (使用 tableau_game_party_window)
+    (create_mesh_overlay_with_tableau_material, reg0, -1, "tableau_game_party_window", ":troop_no"),
+    (position_set_x, pos1, 710),
+    (position_set_y, pos1, 390),
+    (overlay_set_position, reg0, pos1),
+    (position_set_x, pos2, 750),
+    (position_set_y, pos2, 750),
+    (overlay_set_size, reg0, pos2),
+
+    # 3. 武器熟练度 (1866 核心：火器、单手、双手、长杆、投掷、弓弩)
+    (store_proficiency_level, reg1, ":troop_no", wpt_firearm),
+    (store_proficiency_level, reg2, ":troop_no", wpt_one_handed_weapon),
+    (store_proficiency_level, reg3, ":troop_no", wpt_two_handed_weapon),
+    (store_proficiency_level, reg4, ":troop_no", wpt_polearm),
+    (store_proficiency_level, reg5, ":troop_no", wpt_throwing),
+    (store_proficiency_level, reg6, ":troop_no", wpt_archery),
+
+    (create_text_overlay, reg0, "@Firearms: {reg1}^One-Handed: {reg2}^Two-Handed: {reg3}^Polearms: {reg4}^Throwing: {reg5}^Archery: {reg6}", 0),
+    (position_set_x, pos1, 835),
+    (position_set_y, pos1, 500),
+    (overlay_set_position, reg0, pos1),
+    (position_set_x, pos2, 850),
+    (position_set_y, pos2, 850),
+    (overlay_set_size, reg0, pos2),
+
+    # 4. 核心战斗技能 (铁骨、强击、强掷、强弓、骑术、跑动)
+    (store_skill_level, reg1, "skl_ironflesh", ":troop_no"),
+    (store_skill_level, reg2, "skl_power_strike", ":troop_no"),
+    (store_skill_level, reg3, "skl_power_throw", ":troop_no"),
+    (store_skill_level, reg4, "skl_riding", ":troop_no"),
+    (store_skill_level, reg5, "skl_athletics", ":troop_no"),
+    (store_skill_level, reg6, "skl_horse_archery", ":troop_no"),
+
+    (create_text_overlay, reg0, "@Ironflesh: {reg1}  |  P.Strike: {reg2}^P.Throw: {reg3}   |  H.Archery: {reg6}^Riding: {reg4}      |  Athletics: {reg5}", 0),
+    (position_set_x, pos1, 835),
+    (position_set_y, pos1, 400),
+    (overlay_set_position, reg0, pos1),
+    (position_set_x, pos2, 800),
+    (position_set_y, pos2, 800),
+    (overlay_set_size, reg0, pos2),
+
+    # 5. 兵种随身武器与装备池图标展示 (鼠标悬停可看枪械/护甲具体数值)
+    (create_text_overlay, reg0, "@Equipment Pool:", 0),
+    (position_set_x, pos1, 720),
+    (position_set_y, pos1, 355),
+    (overlay_set_position, reg0, pos1),
+    (position_set_x, pos2, 850),
+    (position_set_y, pos2, 850),
+    (overlay_set_size, reg0, pos2),
+
+    (assign, ":item_x", 745),
+    (assign, ":item_y", 310),
+    (assign, ":col", 0),
+    (troop_get_inventory_capacity, ":inv_cap", ":troop_no"),
+    (try_for_range, ":i_slot", 0, ":inv_cap"),
+      (troop_get_inventory_slot, ":item_id", ":troop_no", ":i_slot"),
+      (gt, ":item_id", 0),
+      (lt, ":item_y", 400), # 最多展示 4 行 (16 件装备)
+      (ge, ":item_y", 100),
+
+      (create_mesh_overlay_with_item_id, reg0, ":item_id"),
+      (position_set_x, pos1, ":item_x"),
+      (position_set_y, pos1, ":item_y"),
+      (overlay_set_position, reg0, pos1),
+      (position_set_x, pos2, 650),
+      (position_set_y, pos2, 650),
+      (overlay_set_size, reg0, pos2),
+
+      (val_add, ":col", 1),
+      (try_begin),
+        (ge, ":col", 4),
+        (assign, ":col", 0),
+        (assign, ":item_x", 745),
+        (val_sub, ":item_y", 65),
+      (else_try),
+        (val_add, ":item_x", 65),
+      (try_end),
+    (try_end),
+  ]),
+
 ]
