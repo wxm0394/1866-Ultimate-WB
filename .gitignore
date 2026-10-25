@@ -11,3 +11,4 @@ __pycache__/
 # 构建残留
 *.bak
 *.tmp
+*.blend1

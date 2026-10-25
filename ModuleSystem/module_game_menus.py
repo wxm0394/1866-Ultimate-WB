@@ -459,9 +459,19 @@ game_menus = [
 
       ("view_troop_trees",
       [],
-      "View_troop_trees.",
+      "View Troop Trees.",
       [
-        (start_presentation, "prsnt_game_troop_tree"),
+        (assign, "$faction_display_idx", 0),
+        (start_presentation, "prsnt_faction_troop_tree"),
+      ]
+      ),
+
+      ("view_all_items",
+      [],
+      "View All Items.",
+      [
+        (assign, "$temp", 0),
+        (start_presentation, "prsnt_all_items"),
       ]
       ),
 
@@ -2283,6 +2293,24 @@ game_menus = [
       "CHEAT:_Find_an_item...",
       [
         (jump_to_menu, "mnu_cheat_find_item"),
+      ]
+      ),
+
+      ("camp_view_troop_trees",
+      [],
+      "View troop trees.",
+      [
+        (assign, "$faction_display_idx", 0),
+        (start_presentation, "prsnt_faction_troop_tree"),
+      ]
+      ),
+
+      ("camp_view_all_items",
+      [],
+      "View all items.",
+      [
+        (assign, "$temp", 0),
+        (start_presentation, "prsnt_all_items"),
       ]
       ),
 

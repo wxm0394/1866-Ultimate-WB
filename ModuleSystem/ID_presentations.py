@@ -17,4 +17,6 @@ prsnt_player_wounded = 15
 prsnt_blackjack = 16
 prsnt_game_profile_banner_selection = 17
 prsnt_game_custom_battle_designer = 18
-prsnt_game_troop_tree = 19
+prsnt_faction_troop_tree = 19
+prsnt_troop_note = 20
+prsnt_all_items = 21

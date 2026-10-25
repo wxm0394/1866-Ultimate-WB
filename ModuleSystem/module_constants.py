@@ -62,22 +62,36 @@ companions_end = "trp_kingdom_heroes_including_player_begin"
 
 arms_meshes_begin = "mesh_arms_a01"
 
-# Troop Tree slots
+# Troop Tree constants (Dynamic Troop Trees by Dunde & Caba'drin)
 slot_faction_tier_1_troop = 250
-slot_troop_tree_site_x = 160
-slot_troop_tree_site_y = 161
-slot_troop_tree_site_x_end = 162
-slot_troop_tree_site_y_end = 163
-slot_troop_tree_site_site  = 164
 
-# UI constants
-troop_tree_space_x = 150
-troop_tree_space_y = 60
-troop_tree_start_x = 50
-troop_tree_start_y = 550
+title_pos_x   = 500
+title_pos_y   = 650
+title_size    = 2000
+title_black   = 0x000000
+title_red     = 0xFF0000
+title_yellow  = 0xFFFF00
+working_pos_y = 550
+large_size    = 1500
+medium_size   = 1200
+normal_size   = 1000
+small_size    = 800
+smaller_size  = 600
+tinny_size    = 450
+troop_tree_size_x  = 375
+troop_tree_size_y  = 500
+troop_tree_space_x = 170
+troop_tree_space_y = 140
+troop_tree_left    = 60
 
-# Colors
-title_black = 0xFF000000
-title_red   = 0xFF880000
+# Item Viewer (all_items) Array Slots
+cstm_slot_array_num_items = 0
+cstm_slot_array_item_type = 1
+cstm_slot_array_items_begin = 2
+
+cstm_items_arrays_begin = "trp_cstm_items_horses"
+cstm_items_arrays_end = "trp_cstm_items_arrays_end"
+all_items_begin = "itm_horse_meat"
+all_items_end = "itm_items_end"
 
 arms_meshes_end_minus_one = "mesh_arms_f21"

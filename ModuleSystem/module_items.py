@@ -646,7 +646,7 @@ items = [
       (call_script, "script_emit_bullet", 1, 100),
     ]),
    ]],
-  ["henry_a","Henry_Repeating_Rifle", [("henry_a", 0),("henry_a_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5080, weight(4)|abundance(50)|accuracy(88)|spd_rtng(30)|shoot_speed(200)|max_ammo(15)|thrust_damage(47, pierce), imodbits_none, [
+  ["henry_a","Henry_Repeating_Rifle", [("henry_a", 0),("henry_a_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5080, weight(4)|abundance(50)|accuracy(88)|spd_rtng(50)|shoot_speed(200)|max_ammo(15)|thrust_damage(47, pierce), imodbits_none, [
     (ti_on_weapon_attack, [
       (play_sound, "snd_rifle_shot_006"),
       (position_move_x, pos1, -12),
@@ -660,7 +660,7 @@ items = [
   ["henry_a_melee", "Henry Rifle (Gunstock)", [("henry_a", 0)], 
    itp_type_polearm|itp_two_handed|itp_primary|itp_wooden_parry|itp_can_knock_down|itp_offset_musket|itp_no_blur|itp_cant_use_on_horseback, 
    itc_parry_polearm|itcf_overswing_twohanded|itcf_slashright_twohanded|itcf_slashleft_twohanded|itcf_carry_spear, 5080, weight(4)|abundance(0)|difficulty(0)|spd_rtng(90)|weapon_length(100)|swing_damage(23, blunt)|thrust_damage(15, blunt), imodbits_none, []],
-  ["henry_b","Henry_Repeating_Rifle", [("henry_b", 0),("henry_b_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5080, weight(4)|abundance(50)|accuracy(88)|spd_rtng(30)|shoot_speed(200)|max_ammo(15)|thrust_damage(47, pierce), imodbits_none, [
+  ["henry_b","Henry_Repeating_Rifle", [("henry_b", 0),("henry_b_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5080, weight(4)|abundance(50)|accuracy(88)|spd_rtng(50)|shoot_speed(200)|max_ammo(15)|thrust_damage(47, pierce), imodbits_none, [
     (ti_on_weapon_attack, [
       (play_sound, "snd_rifle_shot_006"),
       (position_move_x, pos1, -12),
@@ -682,7 +682,7 @@ items = [
       (call_script, "script_emit_bullet", 1, 200),
     ]),
    ]],
-  ["winchester_rifle","Winchester_Rifle", [("winchester_rifle", 0),("winchester_rifle_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5850, weight(4.25)|abundance(35)|accuracy(90)|spd_rtng(34)|shoot_speed(200)|max_ammo(15)|thrust_damage(47, pierce), imodbits_none, [
+  ["winchester_rifle","Winchester_Rifle", [("winchester_rifle", 0),("winchester_rifle_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5850, weight(4.25)|abundance(35)|accuracy(90)|spd_rtng(48)|shoot_speed(200)|max_ammo(15)|thrust_damage(47, pierce), imodbits_none, [
     (ti_on_weapon_attack, [
       (play_sound, "snd_rifle_shot_006"),
       (position_move_x, pos1, -12),
@@ -693,7 +693,7 @@ items = [
       (call_script, "script_emit_bullet", 1, 200),
     ]),
    ]],
-  ["winchester_carbine","Winchester_Carbine", [("winchester_carbine", 0),("winchester_carbine_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5650, weight(4)|abundance(35)|accuracy(88)|spd_rtng(39)|shoot_speed(200)|max_ammo(13)|thrust_damage(46, pierce), imodbits_none, [
+  ["winchester_carbine","Winchester_Carbine", [("winchester_carbine", 0),("winchester_carbine_inv", ixmesh_inventory)], itp_type_crossbow|itp_merchandise|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee, itcf_shoot_crossbow|itcf_carry_spear|itcf_reload_musket,5650, weight(4)|abundance(35)|accuracy(88)|spd_rtng(50)|shoot_speed(200)|max_ammo(13)|thrust_damage(46, pierce), imodbits_none, [
     (ti_on_weapon_attack, [
       (play_sound, "snd_rifle_shot_006"),
       (position_move_x, pos1, -12),

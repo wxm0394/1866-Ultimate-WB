@@ -52,7 +52,7 @@ party_templates = [
   ("imperialists", "Imperialists", icon_bandit_soldier|carries_goods(2), 0, fac_imperialists, bandit_personality, [(trp_imperial_rural, 8, 12),(trp_imperial_cazadore, 6, 10),(trp_imperial_contra_guerilla, 2, 4)]),
   ("scalphunters", "Scalphunters", icon_axeman|carries_goods(2), 0, fac_scalphunters, bandit_personality, [(trp_cut_throat, 4, 7),(trp_stagecoach_robber, 2, 4),(trp_burglar, 2, 4)]),
   ("indian_raiders", "Indian_Raiders", icon_comanche_soldier|carries_goods(2), 0, fac_indian_raiders, bandit_personality, [(trp_indian_raider_1, 5, 15)]),
-  ("confederate_renegades", "Confederate_Renegades", icon_outlaw_soldier|carries_goods(2), 0, fac_confederate_renegades, bandit_personality, [(trp_former_csa_volunteer, 4, 8),(trp_former_csa_regular, 4, 8),(trp_former_csa_sergeant, 3, 6),(trp_former_csa_scout, 3, 6)]),
+  ("confederate_renegades", "Confederate_Renegades", icon_outlaw_soldier|carries_goods(2), 0, fac_confederate_renegades, bandit_personality, [(trp_former_csa_volunteer, 2, 8),(trp_former_csa_regular, 2, 8),(trp_former_csa_sergeant, 1, 5),(trp_former_csa_alabama, 1, 3),(trp_former_csa_lynchburg, 1, 5),(trp_former_csa_virginia, 1, 5)]),
   ("deserters", "Deserters", icon_outlaw_soldier|carries_goods(3), 0, fac_deserters, bandit_personality, []),
   ("merchant_caravan", "Stagecoach", icon_stagecoach|carries_goods(5)|pf_auto_remove_in_town|pf_quest_party, 0, fac_commoners, escorted_merchant_personality, [(trp_local_militia, 7, 13)]),
   ("troublesome_bandits", "Troublesome_Bandits", icon_axeman|carries_goods(9)|pf_quest_party, 0, fac_outlaws, bandit_personality, [(trp_looter_2, 14, 55)]),

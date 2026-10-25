@@ -363,4 +363,8 @@ sounds = [
   ("Steam_Locomotive", sf_looping|sf_priority_8|sf_vol_10, ["Steam_Locomotive.mp3"]),
   ("breath", sf_priority_10|sf_vol_10, ["breath.mp3"]),
   ("nothing", sf_priority_10|sf_vol_1, ["nothing.mp3"]),
+  ("zombie_grunt", sf_priority_5|sf_vol_8, ["zombie_grunt1.mp3", "zombie_grunt2.mp3", "zombie_grunt3.mp3", "zombie_grunt4.mp3", "zombie_grunt5.mp3", "zombie_grunt6.mp3", "zombie_grunt7.mp3", "zombie_grunt8.mp3"]),
+  ("zombie_grunt_long", sf_priority_5|sf_vol_8, ["zombie_grunt_long1.mp3", "zombie_grunt_long2.mp3", "zombie_grunt_long3.mp3", "zombie_grunt_long4.mp3"]),
+  ("zombie_hit", sf_priority_7|sf_vol_10, ["zombie_hit1.mp3", "zombie_hit2.mp3", "zombie_hit3.mp3", "zombie_hit4.mp3"]),
+  ("zombie_yell", sf_priority_6|sf_vol_8, ["zombie_yell1.mp3", "zombie_yell2.mp3", "zombie_yell3.mp3", "zombie_yell4.mp3", "zombie_yell5.mp3", "zombie_yell6.mp3", "zombie_yell7.mp3", "zombie_yell8.mp3"]),
 ]

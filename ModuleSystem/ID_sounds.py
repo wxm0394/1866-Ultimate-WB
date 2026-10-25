@@ -354,5 +354,9 @@ snd_Bell = 352
 snd_Steam_Locomotive = 353
 snd_breath = 354
 snd_nothing = 355
+snd_zombie_grunt = 356
+snd_zombie_grunt_long = 357
+snd_zombie_hit = 358
+snd_zombie_yell = 359
 
 

@@ -527,5 +527,8 @@ mesh_banners_default_e = 525
 mesh_status_ammo_ready = 526
 mesh_main_menu_background = 527
 mesh_loading_background = 528
+mesh_inv_slot = 529
+mesh_mp_inventory_choose = 530
+mesh_note_window = 531
 
 

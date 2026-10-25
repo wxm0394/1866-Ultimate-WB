@@ -146,6 +146,7 @@ tf_undead = 8
 tf_undead2 = 9
 tf_undead2_no_head = 10
 tf_invisible_mute = 11
+tf_beauty_woman = 12
 
 troops = [
   ["player", "Player", "Player", tf_hero|tf_unmoveable_in_party_window, 0, 0, fac_player_faction,
@@ -2075,9 +2076,35 @@ troops = [
    str_7|agi_5|int_4|cha_4|level(15), wp(120), knows_riding_4|knows_power_strike_3|knows_ironflesh_3, 0],
 
 
-  ["temp_array_a","temp_array_a","temp_array_a",tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
-  ["temp_array_b","temp_array_b","temp_array_b",tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
-  ["temp_array_c","temp_array_c","temp_array_c",tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["temp_array_d", "temp_array_d", "temp_array_d", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+
+  # Custom Item Viewer Array Troops (Dickplomacy prsnt_all_items)
+  ["cstm_items_horses", "Items: Horses", "Items: Horses", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_one_handed", "Items: One Handed", "Items: One Handed", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_two_handed", "Items: Two Handed", "Items: Two Handed", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_polearms", "Items: Polearms", "Items: Polearms", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_arrows", "Items: Arrows", "Items: Arrows", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_bolts", "Items: Bolts", "Items: Bolts", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_shields", "Items: Shields", "Items: Shields", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_bows", "Items: Bows", "Items: Bows", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_crossbows", "Items: Crossbows", "Items: Crossbows", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_thrown", "Items: Thrown", "Items: Thrown", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_helmets", "Items: Helmets", "Items: Helmets", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_body_armor", "Items: Body Armor", "Items: Body Armor", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_boots", "Items: Boots", "Items: Boots", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_gloves", "Items: Gloves", "Items: Gloves", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_pistols", "Items: Pistols", "Items: Pistols", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_muskets", "Items: Muskets", "Items: Muskets", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_bullets", "Items: Bullets", "Items: Bullets", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_goods", "Items: Goods", "Items: Goods", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+  ["cstm_items_arrays_end", "Items End", "Items End", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
+
+  ["abigail", "Abigail", "Abigail", tf_beauty_woman|tf_hero|tf_unmoveable_in_party_window|tf_guarantee_armor|tf_guarantee_boots, scn_town_9_center|entry(1), 0, fac_commoners,
+   [itm_woman_rich_dress_1, itm_leather_boots],
+   strength(10)|agility(10)|intellect(10)|charisma(10)|level(10), wp(80), 0,
+   (1 << 192) | (3584 << 128),
+   (1056976901 << 192) | (4077 << 128)],
+
 
 ]
 upgrade2(troops,"recruit","infantry_recruit","cavalry_recruit")
@@ -2087,16 +2114,15 @@ upgrade(troops,"light_dragoon","cavalry_officer")
 upgrade(troops,"dragoon","veteran_cavalry")
 upgrade(troops,"veteran_cavalry","elite_cavalry")
 upgrade2(troops,"infantry_recruit","volunteer","regular")
-upgrade(troops,"volunteer","veteran_volunteer")
-upgrade(troops,"veteran_volunteer","zouhave")
+upgrade2(troops,"volunteer","veteran_volunteer","english_rifle_1")
+upgrade2(troops,"veteran_volunteer","zouhave","berdans_shooter")
 upgrade(troops,"regular","veteran_regular")
 upgrade(troops,"veteran_regular","infantry_sergeant")
 upgrade2(troops,"recluta","soldado","dragon")
 upgrade(troops,"soldado","cabo")
-upgrade(troops,"cabo","sargento")
-upgrade(troops,"sargento","supremos_poderes_riflelero")
+upgrade2(troops,"cabo","sargento","supremos_poderes_riflelero")
 upgrade2(troops,"dragon","husar","carabinero")
-upgrade(troops,"husar","lancero_ligero")
+upgrade2(troops,"husar","carabinero","lancero_ligero")
 upgrade(troops,"lancero_ligero","lancero_pesado")
 upgrade(troops,"carabinero","oficial_de_los_dragones")
 upgrade(troops,"oficial_de_los_dragones","supremos_poderes_caballero")
@@ -2143,8 +2169,8 @@ upgrade(troops,"indian_raider_1","indian_raider_2")
 upgrade(troops,"indian_raider_2","indian_raider_3")
 upgrade(troops,"imperial_rural","imperial_cazadore")
 upgrade(troops,"imperial_cazadore","imperial_contra_guerilla")
-upgrade(troops,"former_csa_volunteer","former_csa_regular")
-upgrade2(troops,"former_csa_regular","former_csa_sergeant","former_csa_scout")
+upgrade2(troops,"former_csa_volunteer","former_csa_regular","former_csa_scout")
+upgrade2(troops,"former_csa_regular","former_csa_sergeant","former_csa_lynchburg")
 upgrade(troops,"settler_1","settler_2")
 upgrade(troops,"settler_2","settler_3")
 upgrade(troops,"trapper_1","trapper_2")
@@ -2162,6 +2188,5 @@ upgrade2(troops,"village_walker_3","spy","spy_partner")
 
 
 upgrade(troops, "english_rifle_1", "english_rifle_2")
-upgrade(troops, "former_csa_sergeant", "former_csa_lynchburg")
 upgrade2(troops, "former_csa_scout", "former_csa_alabama", "former_csa_virginia")
 

@@ -442,10 +442,16 @@ script_setup_generic_battle_scene = 440
 script_hunting_count_living_animals = 441
 script_troop_agent_set_banner = 442
 script_agent_troop_get_banner_mesh = 443
-script_troop_tree_precurse = 444
-script_troop_tree_recurse = 445
-script_prsnt_draw_troop_tree = 446
-script_prsnt_draw_line_between_troops = 447
-script_prsnt_draw_troop_details = 448
+script_game_get_upgrade_cost = 444
+script_prsnt_culture_troop_tree = 445
+script_prsnt_lines_to = 446
+script_prsnt_upgrade_tree_troop_and_name = 447
+script_prsnt_upgrade_tree_troop_cost = 448
+script_prsnt_lines = 449
+script_get_troop_max_hp = 450
+script_cstm_get_items_array = 451
+script_cstm_setup_item_arrays = 452
+script_cstm_get_item_from_array = 453
+script_item_has_modifier = 454
 
 
