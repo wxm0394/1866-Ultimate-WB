@@ -2855,7 +2855,23 @@ scene_props = [
 
   ("guard_spawn", sokf_invisible, "question_mark", "0", []),
 
-   ("test_stone_lantern", 0, "toro_lantern", "0", []),
+   ("dormant_saloon_table_weapon", 0, "saloon_table_weapon", "0", []),
+   ("dormant_saloon_interior", 0, "saloon_interior", "bo_saloon_interior", []),
+   ("dormant_woodchair_shield", 0, "woodchair_shield", "0", []),
+   ("dormant_woodchair_tonfa", 0, "woodchair_tonfa", "0", []),
+   ("dormant_gold_bar", 0, "gold_bar", "bo_gold_bar", []),
+   ("dormant_silver_bar", 0, "silver_bar", "bo_silver_bar", []),
+   ("dormant_bottles", 0, "bottles", "0", []),
+   ("dormant_manacles", 0, "manacles", "0", []),
+   ("dormant_tools_shop", 0, "tools_shop", "bo_tools_shop", []),
+   ("dormant_teepee_c", 0, "teepee_c", "0", []),
+   ("dormant_wigwam_b", 0, "wigwam_b", "0", []),
+   ("dormant_train_a", 0, "train_a", "bo_train_a", []),
+   ("dormant_bush_a", 0, "bush_a", "0", []),
+   ("dormant_interior_painting_1_old", 0, "interior_painting_1_old", "0", []),
+   ("dormant_interior_painting_2_old", 0, "interior_painting_2_old", "0", []),
+   ("dormant_interior_painting_3_old", 0, "interior_painting_3_old", "0", []),
+   ("dormant_interior_painting_4_old", 0, "interior_painting_4_old", "0", []),
 
   ("scene_props_end", 0, "0", "0", []),
 

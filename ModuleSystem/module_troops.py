@@ -2099,7 +2099,7 @@ troops = [
   ["cstm_items_goods", "Items: Goods", "Items: Goods", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
   ["cstm_items_arrays_end", "Items End", "Items End", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
 
-  ["abigail", "Abigail", "Abigail", tf_beauty_woman|tf_hero|tf_unmoveable_in_party_window|tf_guarantee_armor|tf_guarantee_boots, scn_town_9_center|entry(1), 0, fac_commoners,
+  ["abigail", "Abigail", "Abigail", tf_beauty_woman|tf_hero|tf_unmoveable_in_party_window|tf_guarantee_armor|tf_guarantee_boots, scn_town_17_center|entry(1), 0, fac_commoners,
    [itm_woman_rich_dress_1, itm_leather_boots],
    strength(10)|agility(10)|intellect(10)|charisma(10)|level(10), wp(80), 0,
    (1 << 192) | (3584 << 128),

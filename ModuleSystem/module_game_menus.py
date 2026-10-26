@@ -475,6 +475,14 @@ game_menus = [
       ]
       ),
 
+      ("view_unimplemented_scenes",
+      [],
+      "View Unimplemented Scenes (Ghost Scenes & Test Lab).",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]
+      ),
+
 
       ("view_character_report_2",
       [
@@ -525,7 +533,7 @@ game_menus = [
       [],
       "Resume_travelling.",
       [
-        (change_screen_return),
+        (change_screen_map),
       ]
       ),
     ],
@@ -2314,11 +2322,19 @@ game_menus = [
       ]
       ),
 
+      ("camp_view_unimplemented_scenes",
+      [],
+      "View unimplemented scenes.",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]
+      ),
+
       ("resume_travelling",
       [],
       "Resume_travelling.",
       [
-        (change_screen_return),
+        (change_screen_map),
       ]
       ),
     ],
@@ -8822,6 +8838,23 @@ game_menus = [
         (call_script, "script_music_set_situation_with_culture", 8192),
       (try_end),
       (store_encountered_party, "$current_town"),
+      (try_begin),
+        (eq, "$current_town", "p_town_9"),
+        (party_set_slot, "p_town_9", 10, "scn_town_17_center"),
+        (party_set_slot, "p_town_9", 11, "scn_town_17_castle"),
+        (party_set_slot, "p_town_9", 12, "scn_town_17_prison"),
+        (party_set_slot, "p_town_9", 13, "scn_town_17_tavern"),
+        (party_set_slot, "p_town_9", 14, "scn_town_17_store"),
+        (party_set_slot, "p_town_9", 16, "scn_town_17_arena"),
+        (party_set_slot, "p_town_9", 17, "scn_town_17_alley"),
+        (party_set_slot, "p_town_9", 18, "scn_town_17_walls"),
+        (party_set_slot, "p_town_9", 20, -1),
+        (party_set_slot, "p_town_9", 21, -1),
+        (party_set_slot, "p_town_9", 22, -1),
+        (party_set_slot, "p_town_9", 23, -1),
+        (party_set_slot, "p_town_9", 24, -1),
+        (party_set_slot, "p_town_9", 25, -1),
+      (try_end),
       (call_script, "script_update_center_recon_notes", "$current_town"),
       (assign, "$g_defending_against_siege", 0),
       (str_clear, s3),
@@ -18697,6 +18730,353 @@ game_menus = [
         (jump_to_menu, "mnu_camp"),
       ]
       ),
+   ]
+  ),
+
+  ("unimplemented_scenes", 0,
+   "Unimplemented Scenes & Developer Lab: Select a category to inspect hidden Western locations, ghost towns, or props showrooms.",
+   "none",
+   [],
+   [
+     ("unimp_sec_western", [], "1. Western Secret & Easter Egg Scenes (14 Locations)...",
+      [
+        (jump_to_menu, "mnu_western_secret_scenes"),
+      ]),
+     ("unimp_sec_ghost", [], "2. Ghost Towns (Town 9 - Town 17, 8 Subscenes each)...",
+      [
+        (jump_to_menu, "mnu_ghost_town_list"),
+      ]),
+     ("unimp_sec_props", [], "3. Unused Props Showrooms (Gallery A & B - 45 Items)...",
+      [
+        (jump_to_menu, "mnu_prop_galleries"),
+      ]),
+     ("unimp_sec_native", [], "4. Native Calradia Remnants (Calradia Tavern, Village, Dev Tests)...",
+      [
+        (jump_to_menu, "mnu_native_remnants"),
+      ]),
+     ("back_to_main", [], "Back to Reports.",
+      [
+        (jump_to_menu, "mnu_reports"),
+      ]),
+   ]
+  ),
+
+  ("western_secret_scenes", 0,
+   "1866 Hidden & Easter Egg Locations: Explore unused scenes created by the 1866 dev team.",
+   "none",
+   [],
+   [
+     ("sec_bl_station", [], "Abandoned Station (p_bl_station / Austin Disabled Station)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_bl_station"),
+        (change_screen_mission),
+      ]),
+     ("sec_train_heist", [], "Train Heist Canyon (70-section Railroad Track)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_train_heist"),
+        (change_screen_mission),
+      ]),
+     ("sec_tull", [], "Tull Ruins (Massacred Town with Skeletons & Hidden Chest)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_tull"),
+        (change_screen_mission),
+      ]),
+     ("sec_graveyard", [], "Wild West Graveyard (119 Graves & Tombstones)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_graveyard_1"),
+        (change_screen_mission),
+      ]),
+     ("sec_steamboat_1", [], "Mississippi Steamboat (Main Deck)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_steamboat"),
+        (change_screen_mission),
+      ]),
+     ("sec_steamboat_2", [], "Mississippi Steamboat (Upper Deck & Bridge)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_steamboat2"),
+        (change_screen_mission),
+      ]),
+     ("sec_chain_gang", [], "Chain Gang Convict Escape (Canyon Railroad, Bridge & Artillery)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_chain_gang_escape"),
+        (change_screen_mission),
+      ]),
+     ("sec_hideout", [], "Bandit Cave Fortress (Giant Natural Cavern & Catwalks)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_hideout"),
+        (change_screen_mission),
+      ]),
+     ("sec_mine_1", [], "Gold Mine (Exterior Quarry Entrance)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_mine_1"),
+        (change_screen_mission),
+      ]),
+     ("sec_mine_interior", [], "Gold Mine (Underground Tunnels & Dynamite)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_mine_1_interior"),
+        (change_screen_mission),
+      ]),
+     ("sec_stagecoach_test", [], "Stagecoach Test Ground (Coach Prop Demonstration)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_stagecoach_test"),
+        (change_screen_mission),
+      ]),
+     ("sec_barrett_cabin", [], "Barrett's Hidden Cabin (Revenge Questline Hideout)",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_barretts_house"),
+        (change_screen_mission),
+      ]),
+     ("sec_old_cabin", [], "Deep Forest Isolated Cabin",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_old_cabin"),
+        (change_screen_mission),
+      ]),
+     ("sec_canyon_ambush", [], "Red Canyon Ambush Battlefield",
+      [
+        (set_passage_menu, "mnu_western_secret_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_canyon_ambush"),
+        (change_screen_mission),
+      ]),
+     ("sec_back", [], "Back to Unimplemented Scenes Menu.",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]),
+   ]
+  ),
+
+  ("ghost_town_list", 0,
+   "Select a Ghost Town to inspect its 8 internal subscenes:",
+   "none",
+   [],
+   [
+     ("ghost_town_9", [], "Ghost Town 9 (Khudan)",
+      [
+        (assign, "$g_selected_ghost_town", 9),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_10", [], "Ghost Town 10 (Tulga)",
+      [
+        (assign, "$g_selected_ghost_town", 10),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_11", [], "Ghost Town 11 (Curaw)",
+      [
+        (assign, "$g_selected_ghost_town", 11),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_12", [], "Ghost Town 12 (Wercheg)",
+      [
+        (assign, "$g_selected_ghost_town", 12),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_13", [], "Ghost Town 13 (Rivacheg)",
+      [
+        (assign, "$g_selected_ghost_town", 13),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_14", [], "Ghost Town 14 (Suno)",
+      [
+        (assign, "$g_selected_ghost_town", 14),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_15", [], "Ghost Town 15 (Uxkhal)",
+      [
+        (assign, "$g_selected_ghost_town", 15),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_16", [], "Ghost Town 16 (Dhirim)",
+      [
+        (assign, "$g_selected_ghost_town", 16),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_17", [], "Ghost Town 17 (Ichamur)",
+      [
+        (assign, "$g_selected_ghost_town", 17),
+        (jump_to_menu, "mnu_ghost_town_subscenes"),
+      ]),
+     ("ghost_town_back", [], "Back to Unimplemented Scenes Menu.",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]),
+   ]
+  ),
+
+  ("ghost_town_subscenes", 0,
+   "You have arrived at Ghost Town {reg10}. Where do you wish to go?",
+   "none",
+   [
+     (assign, reg10, "$g_selected_ghost_town"),
+   ],
+   [
+     ("ghost_sub_center", [], "Take a walk through the streets (Center).",
+      [
+        (store_add, ":scene_id", "scn_town_10_center", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_castle", [], "Go to the Castle (Castle).",
+      [
+        (store_add, ":scene_id", "scn_town_10_castle", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_tavern", [], "Visit the Tavern (Tavern).",
+      [
+        (store_add, ":scene_id", "scn_town_10_tavern", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_prison", [], "Visit the Prison (Prison).",
+      [
+        (store_add, ":scene_id", "scn_town_10_prison", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_arena", [], "Enter the Arena (Arena).",
+      [
+        (store_add, ":scene_id", "scn_town_10_arena", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_alley", [], "Walk down the Alley (Alley).",
+      [
+        (store_add, ":scene_id", "scn_town_10_alley", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_store", [], "Visit the Market / Store (Store).",
+      [
+        (store_add, ":scene_id", "scn_town_10_store", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_walls", [], "Walk around the Walls (Walls).",
+      [
+        (store_add, ":scene_id", "scn_town_10_walls", "$g_selected_ghost_town"),
+        (val_sub, ":scene_id", 10),
+        (set_passage_menu, "mnu_ghost_town_subscenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, ":scene_id"),
+        (change_screen_mission),
+      ]),
+     ("ghost_sub_back", [], "Back to Ghost Towns List.",
+      [
+        (jump_to_menu, "mnu_ghost_town_list"),
+      ]),
+   ]
+  ),
+
+  ("prop_galleries", 0,
+   "Unused Props Showrooms: Flat arena ground with cleanly aligned exhibits.",
+   "none",
+   [],
+   [
+     ("prop_gallery_a", [], "Props Gallery A: Unused Furniture, Plants & Rocks (28 items)",
+      [
+        (set_passage_menu, "mnu_prop_galleries"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_reserved4"),
+        (change_screen_mission),
+      ]),
+     ("prop_gallery_b", [], "Props Gallery B: Dormant Western BRF Assets (17 items)",
+      [
+        (set_passage_menu, "mnu_prop_galleries"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_reserved5"),
+        (change_screen_mission),
+      ]),
+     ("prop_back", [], "Back to Unimplemented Scenes Menu.",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]),
+   ]
+  ),
+
+  ("native_remnants", 0,
+   "Native Calradia Remnants: Middle-age assets left behind from original Mount & Blade.",
+   "none",
+   [],
+   [
+     ("native_tavern_18", [], "Calradia Medieval Tavern (Town 18 Tavern - Calradia Shell)",
+      [
+        (set_passage_menu, "mnu_native_remnants"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_town_18_tavern"),
+        (change_screen_mission),
+      ]),
+     ("native_village_27", [], "Calradia Medieval Village (Village 27 - Thatched Hovel)",
+      [
+        (set_passage_menu, "mnu_native_remnants"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_village_27"),
+        (change_screen_mission),
+      ]),
+     ("native_particle_test", [], "Particle Test Scene (Artillery & Dynamite Test Range)",
+      [
+        (set_passage_menu, "mnu_native_remnants"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_particle_test"),
+        (change_screen_mission),
+      ]),
+     ("native_internal_test", [], "Internal Castle Test Scene (Medieval Castle Plateau)",
+      [
+        (set_passage_menu, "mnu_native_remnants"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_test_scene"),
+        (change_screen_mission),
+      ]),
+     ("native_back", [], "Back to Unimplemented Scenes Menu.",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]),
    ]
   ),
 

@@ -86,8 +86,8 @@ scenes = [
  ("novice_ground", sf_indoors, "training_house_a", "bo_training_house_a", (-100, -100), (100, 100), -100, "0",[], []),
  ("zendar_arena", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0xa0001d9300031ccb0000156f000048ba0000361c",[], [], "outer_terrain_plain"),
  ("dhorak_keep", sf_generate, "none", "none", (0, 0), (120, 120), -100, "0x33a7946000028ca300007f4a0000479400161992",["exit"], []),
- ("reserved4", sf_generate, "none", "none", (0, 0), (120, 120), -100, "28791",[], []),
- ("reserved5", sf_generate, "none", "none", (0, 0), (120, 120), -100, "117828",[], []),
+ ("reserved4", sf_generate, "none", "none", (0, 0), (120, 120), -100, "0x0230817a00028ca300007f4a0000479400161992",[], [], "outer_terrain_plain"),
+ ("reserved5", sf_generate, "none", "none", (0, 0), (120, 120), -100, "0x0230817a00028ca300007f4a0000479400161992",[], [], "outer_terrain_plain"),
  ("reserved6", sf_generate, "none", "none", (0, 0), (100, 100), -100, "6849",[], []),
  ("reserved7", sf_generate, "none", "none", (0, 0), (100, 100), -100, "6849",[], []),
  ("reserved8", sf_generate, "none", "none", (0, 0), (100, 100), -100, "13278",[], []),
@@ -368,4 +368,5 @@ scenes = [
  ("field_3", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x30054da28004050000005a76800022aa00002e3b",[], [], "outer_terrain_steppe"),
  ("field_4", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x30054da28004050000005a76800022aa00002e3b",[], [], "outer_terrain_steppe"),
  ("field_5", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x30054da28004050000005a76800022aa00002e3b",[], [], "outer_terrain_steppe"),
+ ("stagecoach_test", sf_generate, "none", "none", (0, 0), (400, 400), -0.5, "0x0000000220050a00000691a400005e79000076da00004b64",[], [], "outer_terrain_canyon_1_basic"),
 ]
