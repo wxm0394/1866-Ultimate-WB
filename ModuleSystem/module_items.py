@@ -2323,5 +2323,8 @@ items = [
    itc_nodachi|itcf_carry_spear, 0,
    weight(4.1)|abundance(0)|spd_rtng(88)|weapon_length(100)|thrust_damage(14, blunt)|swing_damage(28, blunt), imodbits_none, []],
 
+  # Phase 6 Feature 3: Scalping System Trophy
+  ["scalp_trophy", "Scalp Trophy", [("raw_meat", 0)], itp_type_goods|itp_merchandise, 0, 180, weight(0.5)|abundance(0), imodbits_none, []],
+
   ["items_end", "Items End", [("nothing", 0)], itp_type_hand_armor, 0, 0, 0, 0, []],
 ]

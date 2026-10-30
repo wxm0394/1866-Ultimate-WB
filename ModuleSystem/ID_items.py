@@ -802,4 +802,5 @@ itm_springfield_1822_acw = 800
 itm_springfield_1822_club = 801
 itm_enfield_1853_acw = 802
 itm_enfield_1853_club = 803
-itm_items_end = 804
+itm_scalp_trophy = 804
+itm_items_end = 805

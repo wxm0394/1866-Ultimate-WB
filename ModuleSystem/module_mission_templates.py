@@ -224,10 +224,64 @@ common_wagon_fort_reset_trigger = (
     ti_before_mission_start, 0, 0, [],
     [
       (assign, "$g_fanning_mode", 0),
+      (assign, "$g_dynamite_fuse_timer", 0),
       (try_begin),
         (neq, "$g_wagon_fort_active", 1),
         (assign, "$g_wagon_fort_active", 0),
       (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6 Feature 3: Tactical Dynamite Planting (G-Key)
+# ---------------------------------------------------------
+common_dynamite_plant_trigger = (
+    0, 0, 0,
+    [
+      (key_clicked, key_g),
+    ],
+    [
+      (call_script, "script_cf_player_plant_dynamite"),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6 Feature 3: Dynamite Fuse Burning & Detonation (1s Tick)
+# ---------------------------------------------------------
+common_dynamite_fuse_tick_trigger = (
+    1, 0, 0,
+    [
+      (gt, "$g_dynamite_fuse_timer", 0),
+    ],
+    [
+      (val_sub, "$g_dynamite_fuse_timer", 1),
+      (init_position, pos1),
+      (position_set_x, pos1, "$g_dynamite_fuse_x"),
+      (position_set_y, pos1, "$g_dynamite_fuse_y"),
+      (position_set_z, pos1, "$g_dynamite_fuse_z"),
+      (try_begin),
+        (gt, "$g_dynamite_fuse_timer", 0),
+        (position_move_z, pos1, 20),
+        (particle_system_burst, "psys_torch_fire_sparks", pos1, 15),
+        (particle_system_burst, "psys_rifle_smoke", pos1, 6),
+        (play_sound, "snd_click"),
+        (assign, reg0, "$g_dynamite_fuse_timer"),
+        (display_message, "@[Fuse Burning] {reg0}s until detonation!", 0xFF9900),
+      (else_try),
+        (position_move_z, pos1, 15),
+        (call_script, "script_explosion_at_pos1", 900, 350, -1),
+        (display_message, "@[Demolition] KA-BOOM! The explosive charge detonated!", 0xFF2222),
+      (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6 Feature 3: Battlefield Scalping (U-Key)
+# ---------------------------------------------------------
+common_scalping_field_trigger = (
+    0, 0, 0,
+    [
+      (key_clicked, key_u),
+    ],
+    [
+      (call_script, "script_cf_player_scalp_nearest_dead"),
     ])
 
 # ---------------------------------------------------------
@@ -6294,6 +6348,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_tab_pressed, 0, 0, 
@@ -6941,6 +6998,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, 0, 
@@ -7608,6 +7668,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, ti_once, 
@@ -8277,6 +8340,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, ti_once, 
@@ -8952,6 +9018,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -9596,6 +9665,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -10285,6 +10357,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -10906,6 +10981,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_before_mission_start, 0, 0, 
@@ -11667,6 +11745,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_tab_pressed, 0, 0, 
@@ -12515,6 +12596,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -13242,6 +13326,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -14004,6 +14091,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -14770,6 +14860,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -15542,6 +15635,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -16314,6 +16410,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -17227,6 +17326,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -28836,6 +28938,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, 0, 
@@ -29642,6 +29747,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -30397,6 +30505,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -31169,6 +31280,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -32069,6 +32183,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -33003,6 +33120,9 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -36755,12 +36875,18 @@ mission_templates = [
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
       common_weapon_switch_trigger,
     common_revolver_fanning_toggle_trigger,
     common_revolver_fanning_fire_trigger,
     common_wagon_fort_spawn_trigger,
     common_wagon_fort_ammo_resupply_trigger,
     common_wagon_fort_reset_trigger,
+    common_dynamite_plant_trigger,
+    common_dynamite_fuse_tick_trigger,
+    common_scalping_field_trigger,
     ]
   ),
 ]

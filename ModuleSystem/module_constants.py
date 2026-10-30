@@ -115,4 +115,6 @@ slot_troop_abigail_role            = 313  # 0: None, 1: Party Companion, 2: Salo
 slot_agent_crouched                = 95
 slot_agent_fanning_last_shot       = 96
 slot_agent_fanning_mode            = 97
+slot_agent_is_scalped              = 98
+
 

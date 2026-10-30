@@ -467,5 +467,8 @@ script_cf_is_revolver_for_fanning = 465
 script_cf_agent_can_fan_revolver = 466
 script_cf_revolver_fanning_fire = 467
 script_spawn_wagon_fort = 468
+script_cf_player_plant_dynamite = 469
+script_cf_player_scalp_nearest_dead = 470
+script_sell_all_scalps_for_bounty = 471
 
 
