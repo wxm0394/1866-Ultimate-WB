@@ -453,5 +453,9 @@ script_cstm_get_items_array = 451
 script_cstm_setup_item_arrays = 452
 script_cstm_get_item_from_array = 453
 script_item_has_modifier = 454
+script_1866_freecam_init = 455
+script_1866_freecam_start = 456
+script_1866_freecam_step_move = 457
+script_1866_freecam_step_rotate = 458
 
 

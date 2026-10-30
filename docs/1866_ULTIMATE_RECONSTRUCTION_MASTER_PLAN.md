@@ -29,7 +29,7 @@ flowchart TD
     end
 
     subgraph P2["Phase 2: 骨架拓扑与槽位预留"]
-        S1["拍板裸体方案: 伪裸体全身护甲 (0 皮肤槽消耗)"]
+        S1["拍板裸体定案: 男原生赤膊焊真裸下半身 + 女高精全裸 (0 皮肤槽)"]
         S2["替换 module_animations.py unused_human_anim_44~57 (14 个动作)"]
         S3["锁定 module_constants.py: slot_town_has_brothel = 300 等"]
         S4["大地图槽位预留: 10 城镇 / 10 要塞 / 20 村庄占位符 (pf_disabled)"]
@@ -93,20 +93,24 @@ flowchart TD
 
 ## 三、Phase 2：实体骨架与边界常量锁死（名词定义与槽位预留）
 
-### 2.1 裸体与骨骼架构方案拍板（解决 16 皮肤硬上限）
-- **引擎铁律**：战团引擎 `tf_skin_mask = 0x0F` **硬编码最多仅支持 16 套种族皮肤（0~15）**。当前 `1866_Ultimate_WB` 已有 13 套皮肤，仅剩 3 个空槽（13、14、15）。
-- **执行方案**：采用 **【方案 A：伪裸体全身护甲法（Zero-Skin-Slot Approach）】**：
-  1. 将屌外交的 `malebody`（带男性生殖器）与 `femalebody`（带女性生殖器/乳房）网格制作成 3 套全身护甲装备条目：
-     - `itm_nude_body_caucasian`（白人肤色）
-     - `itm_nude_body_mexican`（拉丁棕色）
-     - `itm_nude_body_native`（原住民红铜色）
-  2. 装备标志位设为 `itp_type_body_armor | itp_covers_legs`。
-  3. 在 `mt_fucking` 入场时通过 `mission_tpl_entry_add_override_item` 配合 `af_override_everything` 强制换装。
+### 2.1 裸体与骨骼架构方案定案（解决 16 皮肤硬上限与原生黑裤问题）
+- **引擎铁律与资产实情**：
+  - 战团引擎 `tf_skin_mask = 0x0F` **硬编码最多仅支持 16 套种族皮肤（0~15）**。当前 `1866_Ultimate_WB` 已占 13 套皮肤，仅剩 3 个空槽（13、14、15）。
+  - 经解包核实，1866 原生 `man_body8.dds` 左下角在贴图里画死了黑裤子，且战团原生 `man_body` 网格胯部为连裆兜裤几何体，直接脱衣无法实现下半身真裸。
+- **最终定案**：采用 **【伪裸体全身护甲法（0 皮肤槽消耗）—— 男：原生赤膊焊真裸下半身 + 女：RCN/屌外交高精全裸】**：
+  1. **男性真裸混合网格（腰际网格焊接法 `mesh_1866_male_nude_hybrid`）**：
+     - **上半身（腰际 `Z ≈ 0.95` 以上）**：完整保留 1866 原生 `man_body` / `indian_body` 赤膊几何体与原始 UV，直读 `man_body8.dds` / `indian_body.dds` 上半身纹理，确保颈部接缝与胸腹肌肉肤色 **100% 零色差**，天然兼容白人、拉丁裔与原住民多肤色。
+     - **下半身（腰际以下）**：切除原生连裆黑裤网格，无缝焊接 `RCN/Resource/NUDE.brf` 中 `malebody` 的高精分腿裸臀裸腿 + `malefoot_l` 真裸脚趾（UV 映射肉色区并利用顶点色平滑腰际过渡），**彻底脱掉黑裤子**。
+     - **分级双形态兼容**：同时导出带丁丁实战版（`itm_nude_male_full_*`，供 `$g_sexual_content = 2` 完整模式调用）与切除 `male_genitals` 子面片的清爽全裸版（`itm_nude_male_clean_*`，供柔和分级切换）。
+  2. **女性高精全裸护甲（`itm_nude_female_hd`）**：
+     - 直接提取 `RCN/Resource/NUDE.brf`（同源 Dickplomacy 2026）的高精 3D 全裸网格 `femalebody` + `femalefoot_l` + `femalehand_l`，绑定 `hds_femalebody_1.dds` 漫反射贴图与 `hds_femalebody_n.dds` / `hds_femalebody_n2.dds` 法线高光贴图。
+  3. **强制换装与无损还原**：
+     - 装备标志位设为 `itp_type_body_armor | itp_covers_legs`（配合裸足鞋模覆写靴子槽）。
+     - 在 `mt_fucking` 入场时通过 `mission_tpl_entry_add_override_item` 配合 `af_override_everything` 强制换装，退场自动还原原披挂。
   4. **核心优势**：
-     - **消耗 0 个种族皮肤槽**，把剩余的 3 个皮肤槽完整保留给未来新阵营/新种族（如华工劳工、非裔正规军等）；
-     - NPC 保持原生种族脸部贴图与五官，杜绝“脱衣变同一个人”的惨剧；
-     - 彻底避免屌外交因修改 `troop_set_type` 导致存档损坏、NPC 永久裸奔的陈年 Bug。
-- **备选方案 B**：若需使用 `skel_human_female` 独立骨骼皮肤，则在 Phase 2 清理合并冗余的 `undead2` 皮肤，并使用 `slot_troop_orig_skin_type` 在离开场景时严格还原原种族。
+     - **消耗 0 个种族皮肤槽**，将剩余 3 个宝贵皮肤槽完整留给后续新阵营/新族群（如华工劳工、非裔正规军等）；
+     - 男女角色 100% 保持原生种族五官脸模与上身肤色一致，彻底解决“脱衣变脸”与“上半身赤膊下半身焊死黑裤子”两大痛点；
+     - 零 `troop_set_type` 存档污染，根绝屌外交陈年“NPC 永久裸奔/坏档”隐患。
 
 ### 2.2 人类动作槽位原地替换（module_animations.py）
 - 屌外交需 14 个动作（12 个床戏动作 + 2 个艳舞动作）。
@@ -227,7 +231,7 @@ flowchart TD
 
 | 阶段 | 周期 | 核心验收指标（Milestones） | 产出物 |
 | :--- | :---: | :--- | :--- |
-| **Phase 1** | 第 1~2 天 | 扫帚笔误修复；合并 6 处防空指针补丁；编译通过并验证死亡自由镜头 | 纯净无崩底座 |
+| **Phase 1** | ✅ 已完工 | SSOT 反向同步（615 场景 / 1484 道具 / 347 菜单）；49 处扫帚笔误修复；合并 6 处防空指针与决斗防抢跑补丁；实装共用自由视角 `1866_freecam_*`；500 人战场配置编译落地 | 纯净无崩底座 |
 | **Phase 2** | 第 3~5 天 | 确定伪裸体全身护甲条目；原地替换 14 个动作槽；预留 40 个据点与 Slot 常量 | 骨架与槽位闭合 |
 | **Phase 3** | 第 6~12 天 | 转译标准语法；实装沙龙红灯区美分周收租；跑通 `mt_fucking` 多体位场景与苦役队收购 | 核心机制武器库 |
 | **Phase 4** | 第 13~20 天 | 实装青楼情报站功能；三镖客主线串联火车/明轮/银行三大关卡；战败特殊分支跑通 | 完整可玩剧情版 |
