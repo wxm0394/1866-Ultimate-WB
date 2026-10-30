@@ -22072,4 +22072,137 @@ scripts = [
     (jump_to_scene, ":scene_no"),
     (change_screen_mission),
   ]),
+
+  # --------------------------------------------------------------------------
+  # Phase 6 Feature 1: Revolver Fanning the Hammer (压锤速射机制)
+  # --------------------------------------------------------------------------
+  ("cf_is_revolver_for_fanning",
+  [
+    (store_script_param, ":item_id", 1),
+    (gt, ":item_id", 0),
+    (item_get_type, ":item_type", ":item_id"),
+    (eq, ":item_type", itp_type_pistol),
+    (neq, ":item_id", "itm_bootpistol"),
+    (neq, ":item_id", "itm_singleshot"),
+    (neq, ":item_id", "itm_deringer"),
+    (neq, ":item_id", "itm_sawnoffshotgun"),
+    (neq, ":item_id", "itm_doublebarrel"),
+    (neq, ":item_id", "itm_rollingblock"),
+  ]),
+
+  ("cf_agent_can_fan_revolver",
+  [
+    (store_script_param, ":agent_no", 1),
+    (gt, ":agent_no", -1),
+    (agent_is_alive, ":agent_no"),
+    (agent_is_human, ":agent_no"),
+    (agent_get_horse, ":horse", ":agent_no"),
+    (eq, ":horse", -1),
+    (agent_get_wielded_item, ":offhand", ":agent_no", 1),
+    (lt, ":offhand", 0),
+    (agent_get_wielded_item, ":wielded", ":agent_no", 0),
+    (gt, ":wielded", -1),
+    (call_script, "script_cf_is_revolver_for_fanning", ":wielded"),
+    (agent_get_ammo, ":cur_ammo", ":agent_no", 1),
+    (gt, ":cur_ammo", 0),
+  ]),
+
+  ("cf_revolver_fanning_fire",
+  [
+    (set_fixed_point_multiplier, 100),
+    (store_script_param, ":agent_no", 1),
+    (gt, ":agent_no", -1),
+    (agent_is_alive, ":agent_no"),
+    (agent_get_wielded_item, ":wielded", ":agent_no", 0),
+    (gt, ":wielded", -1),
+    (agent_get_ammo, ":cur_ammo", ":agent_no", 1),
+    (gt, ":cur_ammo", 0),
+
+    (agent_set_animation, ":agent_no", "anim_release_pistol", 1),
+    (play_sound, "snd_revolver_shot_033"),
+
+    (agent_get_look_position, pos1, ":agent_no"),
+    (position_move_x, pos1, 20),
+    (position_move_y, pos1, 40),
+    (position_move_z, pos1, 10),
+    (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+    (particle_system_burst, "psys_pistol_smoke", pos1, 6),
+
+    (store_random_in_range, ":rand_pitch", -12, 13),
+    (store_random_in_range, ":rand_yaw", -20, 21),
+    (position_rotate_x, pos1, ":rand_pitch"),
+    (position_rotate_z, pos1, ":rand_yaw"),
+
+    (call_script, "script_emit_bullet", 1, 160),
+
+    (val_sub, ":cur_ammo", 1),
+    (agent_set_ammo, ":agent_no", ":wielded", ":cur_ammo"),
+
+    (try_begin),
+      (le, ":cur_ammo", 0),
+      (agent_is_alive, ":agent_no"),
+      (display_message, "@>> Cylinder Empty! All rounds fanned! Reloading needed. <<", 0xFF6666),
+      (play_sound, "snd_click"),
+      (agent_set_animation, ":agent_no", "anim_reload_pistol", 1),
+      (assign, "$g_fanning_mode", 0),
+    (try_end),
+  ]),
+
+  # --------------------------------------------------------------------------
+  # Phase 6 Feature 2: Frontier Wagon Fort (车阵移动要塞机制)
+  # --------------------------------------------------------------------------
+  ("spawn_wagon_fort",
+  [
+    (set_fixed_point_multiplier, 100),
+    (get_player_agent_no, ":player"),
+    (try_begin),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (agent_get_position, pos1, ":player"),
+    (else_try),
+      (entry_point_get_position, pos1, 0),
+    (try_end),
+    (position_set_z_to_ground_level, pos1),
+
+    # 环形布置 8 辆大篷马车 spr_wagon (半径 10 米，切线首尾咬合成环形堡垒)
+    (assign, ":radius", 1000),
+    (try_for_range, ":i", 0, 8),
+      (copy_position, pos2, pos1),
+      (store_mul, ":angle", ":i", 45),
+      (position_rotate_z, pos2, ":angle"),
+      (position_move_y, pos2, ":radius"),
+      (position_rotate_z, pos2, 90),
+      (position_set_z_to_ground_level, pos2),
+      (spawn_scene_prop, "spr_wagon", pos2),
+    (try_end),
+
+    # 阵地核心生成军火弹药补给箱 spr_acw_ammobox_plain
+    (copy_position, pos3, pos1),
+    (position_set_z_to_ground_level, pos3),
+    (spawn_scene_prop, "spr_acw_ammobox_plain", pos3),
+    (position_get_x, "$g_wagon_fort_ammo_box_pos_x", pos3),
+    (position_get_y, "$g_wagon_fort_ammo_box_pos_y", pos3),
+    (position_get_z, "$g_wagon_fort_ammo_box_pos_z", pos3),
+
+    # 补给箱两侧布置 2 个木掩体 spr_box_a
+    (copy_position, pos4, pos3),
+    (position_move_x, pos4, 130),
+    (position_set_z_to_ground_level, pos4),
+    (spawn_scene_prop, "spr_box_a", pos4),
+
+    (copy_position, pos4, pos3),
+    (position_move_x, pos4, -130),
+    (position_set_z_to_ground_level, pos4),
+    (spawn_scene_prop, "spr_box_a", pos4),
+
+    (assign, "$g_wagon_fort_active", 2),
+
+    (try_begin),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (agent_get_team, ":team", ":player"),
+      (team_give_order, ":team", grc_everyone, mordr_hold),
+      (display_message, "@[Tactics] Wagon Fort deployed! Form defensive circle and hold position!", 0x00FF88),
+    (try_end),
+  ]),
 ]

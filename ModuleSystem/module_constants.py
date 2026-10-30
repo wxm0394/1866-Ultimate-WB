@@ -111,3 +111,8 @@ slot_troop_abigail_affection       = 311  # 0-100 affection with player
 slot_troop_abigail_intimate_count  = 312  # Number of intimate nights
 slot_troop_abigail_role            = 313  # 0: None, 1: Party Companion, 2: Saloon Madam/Spy Chief
 
+# Phase 6: Revolver Fanning & Frontier Wagon Fort Slots
+slot_agent_crouched                = 95
+slot_agent_fanning_last_shot       = 96
+slot_agent_fanning_mode            = 97
+

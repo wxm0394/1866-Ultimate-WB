@@ -117,6 +117,120 @@ common_weapon_switch_trigger = (
     ])
 
 # ---------------------------------------------------------
+# Phase 6: Revolver Fanning the Hammer (V-Key Mode Toggle)
+# ---------------------------------------------------------
+common_revolver_fanning_toggle_trigger = (
+    0, 0, 0,
+    [
+      (key_clicked, key_v),
+    ],
+    [
+      (get_player_agent_no, ":player"),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (try_begin),
+        (eq, "$g_fanning_mode", 0),
+        (call_script, "script_cf_agent_can_fan_revolver", ":player"),
+        (assign, "$g_fanning_mode", 1),
+        (agent_get_wielded_item, ":wielded", ":player", 0),
+        (str_store_item_name, s1, ":wielded"),
+        (display_message, "@[Cowboy Trick] Fanning Mode ON ({s1})! Hold/Click Left Mouse to fan!", 0x00FF88),
+        (play_sound, "snd_draw_revolver"),
+      (else_try),
+        (assign, "$g_fanning_mode", 0),
+        (display_message, "@[Cowboy Trick] Fanning Mode OFF (Standard Aiming).", 0xDDDDDD),
+      (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6: Revolver Fanning Continuous Fire (140ms Cycle)
+# ---------------------------------------------------------
+common_revolver_fanning_fire_trigger = (
+    0, 0, 0,
+    [
+      (eq, "$g_fanning_mode", 1),
+      (get_player_agent_no, ":player"),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (this_or_next|game_key_clicked, gk_attack),
+      (game_key_is_down, gk_attack),
+    ],
+    [
+      (get_player_agent_no, ":player"),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (try_begin),
+        (call_script, "script_cf_agent_can_fan_revolver", ":player"),
+        (store_mission_timer_c_msec, ":cur_time"),
+        (agent_get_slot, ":last_shot_time", ":player", slot_agent_fanning_last_shot),
+        (store_sub, ":time_diff", ":cur_time", ":last_shot_time"),
+        (ge, ":time_diff", 140),
+        (agent_set_slot, ":player", slot_agent_fanning_last_shot, ":cur_time"),
+        (call_script, "script_cf_revolver_fanning_fire", ":player"),
+        (agent_set_attack_action, ":player", -2, 0),
+      (else_try),
+        (assign, "$g_fanning_mode", 0),
+      (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6: Frontier Wagon Fort Dynamic Deployment (B-Key or Auto)
+# ---------------------------------------------------------
+common_wagon_fort_spawn_trigger = (
+    0, 0, 0,
+    [
+      (this_or_next|key_clicked, key_b),
+      (eq, "$g_wagon_fort_active", 1),
+    ],
+    [
+      (try_begin),
+        (this_or_next|eq, "$g_wagon_fort_active", 1),
+        (key_clicked, key_b),
+        (lt, "$g_wagon_fort_active", 2),
+        (call_script, "script_spawn_wagon_fort"),
+      (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6: Frontier Wagon Fort Infinite Ammo Supply Crate
+# ---------------------------------------------------------
+common_wagon_fort_ammo_resupply_trigger = (
+    1, 0, 0,
+    [
+      (ge, "$g_wagon_fort_active", 2),
+    ],
+    [
+      (get_player_agent_no, ":player"),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (agent_get_position, pos1, ":player"),
+      (init_position, pos2),
+      (position_set_x, pos2, "$g_wagon_fort_ammo_box_pos_x"),
+      (position_set_y, pos2, "$g_wagon_fort_ammo_box_pos_y"),
+      (position_set_z, pos2, "$g_wagon_fort_ammo_box_pos_z"),
+      (get_distance_between_positions, ":dist", pos1, pos2),
+      (lt, ":dist", 250),
+      (agent_get_wielded_item, ":wielded", ":player", 0),
+      (gt, ":wielded", -1),
+      (agent_refill_ammo, ":player"),
+      (display_message, "@[Wagon Fort] Ammunition resupplied from the defensive cache!", 0x33FF99),
+      (play_sound, "snd_draw_revolver"),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6: Wagon Fort Mission Cleanup / Reset Trigger
+# ---------------------------------------------------------
+common_wagon_fort_reset_trigger = (
+    ti_before_mission_start, 0, 0, [],
+    [
+      (assign, "$g_fanning_mode", 0),
+      (try_begin),
+        (neq, "$g_wagon_fort_active", 1),
+        (assign, "$g_wagon_fort_active", 0),
+      (try_end),
+    ])
+
+# ---------------------------------------------------------
 # 1860s Horse Charge Knockdown Trigger
 # ---------------------------------------------------------
 common_horse_knockdown_trigger = (
@@ -6175,6 +6289,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_tab_pressed, 0, 0, 
@@ -6817,6 +6936,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, 0, 
@@ -7479,6 +7603,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, ti_once, 
@@ -8143,6 +8272,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, ti_once, 
@@ -8813,6 +8947,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -9452,6 +9591,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -10136,6 +10280,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -10752,6 +10901,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_before_mission_start, 0, 0, 
@@ -11508,6 +11662,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_tab_pressed, 0, 0, 
@@ -12351,6 +12510,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -13073,6 +13237,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -13830,6 +13999,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -14591,6 +14765,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -15358,6 +15537,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -16125,6 +16309,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -17033,6 +17222,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -28637,6 +28831,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, 0, 
@@ -29438,6 +29637,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -30188,6 +30392,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -30955,6 +31164,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -31850,6 +32064,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -32779,6 +32998,11 @@ mission_templates = [
     common_battle_init_banner,
     common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -36526,7 +36750,17 @@ mission_templates = [
 
       common_crouch_trigger,
     common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
       common_weapon_switch_trigger,
+    common_revolver_fanning_toggle_trigger,
+    common_revolver_fanning_fire_trigger,
+    common_wagon_fort_spawn_trigger,
+    common_wagon_fort_ammo_resupply_trigger,
+    common_wagon_fort_reset_trigger,
     ]
   ),
 ]

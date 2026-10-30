@@ -463,5 +463,9 @@ script_get_town_brothel_waypoint = 461
 script_setup_fucking_room_positions = 462
 script_start_fucking = 463
 script_start_epic_quest_battle = 464
+script_cf_is_revolver_for_fanning = 465
+script_cf_agent_can_fan_revolver = 466
+script_cf_revolver_fanning_fire = 467
+script_spawn_wagon_fort = 468
 
 
