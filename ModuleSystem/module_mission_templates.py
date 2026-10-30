@@ -69,16 +69,50 @@ common_crouch_trigger = (
       (try_begin),
         (eq, ":is_crouched", 0),
         (agent_set_slot, ":player", 95, 1),
-        (agent_set_stand_animation, ":player", "anim_stand_to_crouch"),
+        (agent_set_stand_animation, ":player", "anim_crouch_unarmed"),
         (agent_set_walk_forward_animation, ":player", "anim_walk_forward_crouch"),
         (agent_set_animation, ":player", "anim_stand_to_crouch"),
-        (display_message, "@[Tactical] Crouching..."),
+        (display_message, "@[Tactical] Crouched (Kneeling Aim & Lower Target Area)", 0x33FF33),
       (else_try),
         (agent_set_slot, ":player", 95, 0),
         (agent_set_stand_animation, ":player", "anim_stand_man"),
         (agent_set_walk_forward_animation, ":player", "anim_run_forward"),
         (agent_set_animation, ":player", "anim_crouch_to_stand"),
-        (display_message, "@[Tactical] Standing..."),
+        (display_message, "@[Tactical] Standing upright", 0xFFFF33),
+      (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 5: X-Key Firearm Melee / Bayonet Alternate Switching
+# ---------------------------------------------------------
+common_weapon_switch_trigger = (
+    0, 0, 0,
+    [
+      (key_clicked, key_x),
+    ],
+    [
+      (get_player_agent_no, ":player"),
+      (gt, ":player", -1),
+      (agent_is_alive, ":player"),
+      (agent_get_wielded_item, ":wielded_item", ":player", 0),
+      (gt, ":wielded_item", -1),
+      (item_get_slot, ":alt_item", ":wielded_item", 12),
+      (gt, ":alt_item", 0),
+      (assign, ":found_slot", -1),
+      (try_for_range, ":slot_no", 0, 4),
+        (troop_get_inventory_slot, ":cur_inv_item", "trp_player", ":slot_no"),
+        (eq, ":cur_inv_item", ":wielded_item"),
+        (assign, ":found_slot", ":slot_no"),
+      (try_end),
+      (try_begin),
+        (ge, ":found_slot", 0),
+        (agent_unequip_item, ":player", ":wielded_item"),
+        (agent_equip_item, ":player", ":alt_item"),
+        (agent_set_wielded_item, ":player", ":alt_item"),
+        (troop_set_inventory_slot, "trp_player", ":found_slot", ":alt_item"),
+        (str_store_item_name, s1, ":alt_item"),
+        (display_message, "@[Tactical] Mode switched: {s1}", 0x00FFCC),
+        (play_sound, "snd_draw_sword"),
       (try_end),
     ])
 
@@ -6140,6 +6174,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_tab_pressed, 0, 0, 
@@ -6781,6 +6816,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, 0, 
@@ -7442,6 +7478,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, ti_once, 
@@ -8105,6 +8142,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, ti_once, 
@@ -8774,6 +8812,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -9412,6 +9451,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -10095,6 +10135,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -10710,6 +10751,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_before_mission_start, 0, 0, 
@@ -11465,6 +11507,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_tab_pressed, 0, 0, 
@@ -12307,6 +12350,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -13028,6 +13072,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -13784,6 +13829,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -14544,6 +14590,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -15310,6 +15357,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -16076,6 +16124,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -16983,6 +17032,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -28586,6 +28636,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (1, 0, 0, 
@@ -29386,6 +29437,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -30135,6 +30187,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -30901,6 +30954,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -31795,6 +31849,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (0, 0, ti_once, 
@@ -32723,6 +32778,7 @@ mission_templates = [
 
     common_battle_init_banner,
     common_crouch_trigger,
+    common_weapon_switch_trigger,
     common_horse_knockdown_trigger,
 
     (ti_question_answered, 0, 0, 
@@ -36467,6 +36523,10 @@ mission_templates = [
         (finish_mission, 0),
         (jump_to_menu, "mnu_quest_battle_victory"),
       ]),
+
+      common_crouch_trigger,
+    common_weapon_switch_trigger,
+      common_weapon_switch_trigger,
     ]
   ),
 ]

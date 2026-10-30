@@ -48,8 +48,39 @@ scripts = [
     (faction_set_slot, "fac_culture_5", slot_faction_tier_1_troop, "trp_vagabond"),
     (faction_set_slot, "fac_culture_6", slot_faction_tier_1_troop, "trp_local_militia"),
     (faction_set_slot, "fac_culture_7", slot_faction_tier_1_troop, "trp_gambler"),
+
+    # --- Phase 5: X-Key Firearm Melee / Bayonet Alternate Switching (slot 12) ---
     (item_set_slot, "itm_springfield_61_bayonet", 12, "itm_springfield"),
     (item_set_slot, "itm_springfield", 12, "itm_springfield_61_bayonet"),
+    (item_set_slot, "itm_springfield_z", 12, "itm_springfield_61_bayonet"),
+
+    (item_set_slot, "itm_springfield_1861_m", 12, "itm_springfield_1861_bayonet_melee"),
+    (item_set_slot, "itm_springfield_1861_bayonet_melee", 12, "itm_springfield_1861_m"),
+    (item_set_slot, "itm_springfield_1861", 12, "itm_springfield1861_club"),
+    (item_set_slot, "itm_springfield1861_club", 12, "itm_springfield_1861"),
+
+    (item_set_slot, "itm_springfield_1842_m", 12, "itm_springfield_1842_bayonet_melee"),
+    (item_set_slot, "itm_springfield_1842_bayonet_melee", 12, "itm_springfield_1842_m"),
+    (item_set_slot, "itm_springfield_1842_acw", 12, "itm_springfield_1842_club"),
+    (item_set_slot, "itm_springfield_1842_club", 12, "itm_springfield_1842_acw"),
+
+    (item_set_slot, "itm_springfield_1822_m", 12, "itm_springfield_1822_bayonet_melee"),
+    (item_set_slot, "itm_springfield_1822_bayonet_melee", 12, "itm_springfield_1822_m"),
+    (item_set_slot, "itm_springfield_1822_acw", 12, "itm_springfield_1822_club"),
+    (item_set_slot, "itm_springfield_1822_club", 12, "itm_springfield_1822_acw"),
+
+    (item_set_slot, "itm_enfield_1853_acw", 12, "itm_enfield_1853_club"),
+    (item_set_slot, "itm_enfield_1853_club", 12, "itm_enfield_1853_acw"),
+    (item_set_slot, "itm_enfield_3band", 12, "itm_enfield_1853_club"),
+
+    (item_set_slot, "itm_henry_a", 12, "itm_henry_a_melee"),
+    (item_set_slot, "itm_henry_a_melee", 12, "itm_henry_a"),
+
+    (item_set_slot, "itm_winchester_carbine", 12, "itm_winchester_carbine_melee"),
+    (item_set_slot, "itm_winchester_carbine_melee", 12, "itm_winchester_carbine"),
+
+    (item_set_slot, "itm_coachgun", 12, "itm_coachgun_melee"),
+    (item_set_slot, "itm_coachgun_melee", 12, "itm_coachgun"),
     (troop_set_slot, "trp_party_template_comm_effect", "pt_looters", 1),
     (troop_set_slot, "trp_party_template_comm_effect", "pt_outlaws_american", 1),
     (troop_set_slot, "trp_party_template_comm_effect", "pt_outlaws_mexican", 1),
