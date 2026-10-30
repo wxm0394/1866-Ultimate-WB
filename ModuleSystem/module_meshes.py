@@ -558,9 +558,4 @@ meshes = [
   ("mp_inventory_choose", 0, "mp_inventory_choose", 0, 0, 0, 0, 0, 0, 1, 1, 1),
   ("note_window", 0, "note_window", 0, 0, 0, 0, 0, 0, 1, 1, 1),
 
-  # Engine Fallback Compatibility Aliases
-  ("enfield", 0, "enfield_3band", 0, 0, 0, 0, 0, 0, 1, 1, 1),
-  ("fur_hat", 0, "fur_hat_a_new", 0, 0, 0, 0, 0, 0, 1, 1, 1),
-  ("grenadshoes", 0, "grenadshoes", 0, 0, 0, 0, 0, 0, 1, 1, 1),
-
 ]

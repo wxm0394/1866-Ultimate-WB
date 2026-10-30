@@ -530,8 +530,5 @@ mesh_loading_background = 528
 mesh_inv_slot = 529
 mesh_mp_inventory_choose = 530
 mesh_note_window = 531
-mesh_enfield = 532
-mesh_fur_hat = 533
-mesh_grenadshoes = 534
 
 
