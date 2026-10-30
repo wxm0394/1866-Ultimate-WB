@@ -241,5 +241,15 @@ track_co_Morricone_Unknown = 239
 track_co_RDR_Main_Theme = 240
 track_co_RDR_The_Shootist = 241
 track_co_RDRev_Lucas = 242
+track_saloon_rag_1866 = 243
+track_saloon_fig_leaf_rag = 244
+track_saloon_turkey_in_the_straw = 245
+track_saloon_merry_go_slower = 246
+track_travel_gold_rush = 247
+track_travel_lonesome_road = 248
+track_travel_dead_mans_moon = 249
+track_fight_hunted_by_indians = 250
+track_fight_evil_march = 251
+track_fight_failing_defense = 252
 
 

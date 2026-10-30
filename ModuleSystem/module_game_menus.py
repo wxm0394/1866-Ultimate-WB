@@ -23227,11 +23227,106 @@ game_menus = [
         (jump_to_menu, "mnu_town_brothel"),
       ]),
 
+      ("brothel_blackmarket",
+      [],
+      "Visit the backroom Fence & Smugglers (Black Market & Pawn Shop).",
+      [
+        (jump_to_menu, "mnu_saloon_blackmarket"),
+      ]),
+
+      ("brothel_enter_room",
+      [],
+      "Step into the private backroom parlor.",
+      [
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, reg0),
+        (change_screen_mission),
+      ]),
+
       ("brothel_leave",
       [],
       "Return downstairs to the saloon.",
       [
         (jump_to_menu, "mnu_town"),
+      ]),
+    ]
+  ),
+
+  # -------------------------------------------------------------------------
+  # Phase 6: Saloon Black Market, Smuggling Fence & Pawn Shop
+  # -------------------------------------------------------------------------
+  (
+    "saloon_blackmarket", 0,
+    "Beyond a thick velvet curtain in the back of the saloon, cigar smoke hangs heavy in a dimly lit den. A scarred frontier fence sits behind an iron-bound counter, weighing bullion and inspecting smuggled goods.",
+    "none",
+    [],
+    [
+      ("fence_whiskey",
+      [
+        (player_has_item, "itm_wine"),
+      ],
+      "Fence a crate of Contraband Whiskey ($15 / 1,500 cents).",
+      [
+        (troop_remove_item, "trp_player", "itm_wine"),
+        (call_script, "script_troop_add_gold", "trp_player", 1500),
+        (display_message, "@Fenced a crate of whiskey for $15 (1,500 cents).", 0x33FF33),
+        (jump_to_menu, "mnu_saloon_blackmarket"),
+      ]),
+
+      ("fence_silver",
+      [
+        (player_has_item, "itm_silver_bar"),
+      ],
+      "Sell refined Silver Bar ($150 / 15,000 cents).",
+      [
+        (troop_remove_item, "trp_player", "itm_silver_bar"),
+        (call_script, "script_troop_add_gold", "trp_player", 15000),
+        (display_message, "@Sold silver bullion bar for $150 (15,000 cents).", 0x33FF33),
+        (jump_to_menu, "mnu_saloon_blackmarket"),
+      ]),
+
+      ("fence_gold",
+      [
+        (player_has_item, "itm_gold_bar"),
+      ],
+      "Sell pure Gold Bar ($250 / 25,000 cents).",
+      [
+        (troop_remove_item, "trp_player", "itm_gold_bar"),
+        (call_script, "script_troop_add_gold", "trp_player", 25000),
+        (display_message, "@Sold gold bullion bar for $250 (25,000 cents).", 0x33FF33),
+        (jump_to_menu, "mnu_saloon_blackmarket"),
+      ]),
+
+      ("fence_trade_arms",
+      [],
+      "Browse underground contraband firearms and specialty gear.",
+      [
+        (change_screen_trade, "trp_blackmarket_fence"),
+      ]),
+
+      ("fence_pawn_gun",
+      [
+        (store_troop_gold, ":gold", "trp_player"),
+        (lt, ":gold", 5000),
+        (troop_get_inventory_slot, ":item_1", "trp_player", 1),
+        (gt, ":item_1", 0),
+      ],
+      "Pawn secondary firearm for emergency relief cash ($50 / 5,000 cents).",
+      [
+        (troop_get_inventory_slot, ":item_1", "trp_player", 1),
+        (str_store_item_name, s1, ":item_1"),
+        (troop_set_inventory_slot, "trp_player", 1, -1),
+        (call_script, "script_troop_add_gold", "trp_player", 5000),
+        (display_message, "@You pawned {s1} for $50 (5,000 cents) emergency cash.", 0xFFFF33),
+        (jump_to_menu, "mnu_saloon_blackmarket"),
+      ]),
+
+      ("fence_leave",
+      [],
+      "Return to the saloon brothel upstairs.",
+      [
+        (jump_to_menu, "mnu_town_brothel"),
       ]),
     ]
   ),

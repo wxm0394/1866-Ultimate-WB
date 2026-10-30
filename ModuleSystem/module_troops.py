@@ -2048,6 +2048,11 @@ troops = [
   # ---------------------------------------------------------
   ["find_item_cheat", "Find Item Cheat", "Find Item Cheat", tf_hero|tf_is_merchant, 0, 0, fac_commoners, [], strength(7)|agility(5)|intellect(4)|charisma(4)|level(5), wp(10), 0, 0],
 
+  # Phase 6: Underworld Fence & Smuggler Merchant Troop
+  ["blackmarket_fence", "Black Market Fence", "Black Market Fence", tf_hero|tf_is_merchant|tf_american_settler, 0, 0, fac_commoners, 
+   [itm_sharps_scoped, itm_shotgun8, itm_winchester_shorty, itm_silver_bar, itm_gold_bar, itm_wine, itm_dynamite, itm_cartridges, itm_cartridges_bolts], 
+   strength(10)|agility(8)|intellect(12)|charisma(10)|level(25), wp(120), knows_trade_7|knows_inventory_management_5, 0, 0],
+
   # ---------------------------------------------------------
   # 6 New Regular Military Troops from Reloaded 2025
   # ---------------------------------------------------------

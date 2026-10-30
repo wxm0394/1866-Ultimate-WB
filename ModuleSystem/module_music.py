@@ -245,4 +245,16 @@ tracks = [
   ("co_RDR_Main_Theme", "co_RDR_Main_Theme.mp3", 268439743, 0),
   ("co_RDR_The_Shootist", "co_RDR_The_Shootist.mp3", 268439743, 0),
   ("co_RDRev_Lucas", "co_RDRev_Lucas.mp3", 268439743, 0),
+
+  # --- Phase 6: Saloon Ragtime, Wilderness Blues & Hardcore Gunfight Soundtracks ---
+  ("saloon_rag_1866", "1866_Rag.mp3", mtf_module_track|mtf_sit_tavern|mtf_start_immediately|mtf_culture_all, 0),
+  ("saloon_fig_leaf_rag", "Fig_Leaf_Rag.mp3", mtf_module_track|mtf_sit_tavern|mtf_start_immediately|mtf_culture_all, 0),
+  ("saloon_turkey_in_the_straw", "Turkey_In_The_Straw.ogg", mtf_module_track|mtf_sit_tavern|mtf_start_immediately|mtf_culture_all, 0),
+  ("saloon_merry_go_slower", "Merry_Go_Slower.mp3", mtf_module_track|mtf_sit_tavern|mtf_start_immediately|mtf_culture_all, 0),
+  ("travel_gold_rush", "Gold_Rush.mp3", mtf_module_track|mtf_sit_travel|mtf_start_immediately|mtf_culture_all, 0),
+  ("travel_lonesome_road", "Lonesome_Road_Blues.mp3", mtf_module_track|mtf_sit_travel|mtf_start_immediately|mtf_culture_all, 0),
+  ("travel_dead_mans_moon", "Dead_Mans_Moon.mp3", mtf_module_track|mtf_sit_travel|mtf_sit_night|mtf_start_immediately|mtf_culture_all, 0),
+  ("fight_hunted_by_indians", "Hunted_by_Indians.mp3", mtf_module_track|mtf_sit_fight|mtf_start_immediately|mtf_culture_all, 0),
+  ("fight_evil_march", "Evil_March.mp3", mtf_module_track|mtf_sit_fight|mtf_start_immediately|mtf_culture_all, 0),
+  ("fight_failing_defense", "Failing_Defense.mp3", mtf_module_track|mtf_sit_fight|mtf_start_immediately|mtf_culture_all, 0),
 ]
