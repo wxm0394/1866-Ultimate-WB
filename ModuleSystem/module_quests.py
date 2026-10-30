@@ -68,5 +68,13 @@ quests = [
   ("eliminate_bandits_infesting_village", "Save the Village of {s7} from Marauding Bandits", qf_random_quest, "A villager from {s7} begged you to save their village from the bandits that took refuge there."),
   ("join_faction", "Give Oath of Homage to {s1}", qf_random_quest, "Find {s1} and give him your oath of homage."),
   ("rebel_against_kingdom", "Help {s13} Claim the Throne of {s14}", qf_random_quest, "None"),
+
+  # Phase 4: Abigail & Unfinished 1866 Narrative Line
+  ("abigail_rescue", "Rescue Abigail from the Ghost Town", qf_show_progression, "Rumors say dangerous outlaws are looting the abandoned Ghost Town and have taken a woman named Abigail hostage. Clear the outlaws and rescue her."),
+  ("tull_secret", "The Shadow of Tull", qf_show_progression, "Abigail revealed that the Confederate Gold Bond matrix was hidden inside the ruins of Tull before the massacre. Investigate the Tull ruins and recover the matrix."),
+  ("steamboat_gambit", "Showdown on the Steamboat", qf_show_progression, "A corrupt broker holds the master cipher key aboard the luxury paddle steamer Mississippi Queen. Infiltrate the steamer with Abigail and secure the key."),
+  ("train_heist_ambush", "The Great Train Ambush", qf_show_progression, "The Federal Gold and Gatling Express is scheduled to pass through the Red Rock Canyon. Sabotage the switchboard at the station and ambush the train."),
+  ("sad_hill_cemetery", "Gold of the Sad Hill Graveyard", qf_show_progression, "The final stash of bullion is concealed within an unmarked tomb in the massive Sad Hill Cemetery. Confront the remaining syndicate leaders in a three-way standoff."),
+
   ("quests_end", "Quests End", 0, "."),
 ]

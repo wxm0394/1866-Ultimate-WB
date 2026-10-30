@@ -36278,4 +36278,195 @@ mission_templates = [
 
   ]),
 
+
+  # -------------------------------------------------------------------------
+  # Phase 3: Saloon Brothel Private Room Mission Template (mt_fucking)
+  # -------------------------------------------------------------------------
+  (
+    "fucking", mtf_synch_inventory, -1,
+    "You enter the private quarters upstairs.",
+    [
+      (0, mtef_visitor_source, af_override_everything, 0, 1, []), # 0: Spectator dummy / Camera
+      (1, mtef_visitor_source, af_override_everything, 0, 1, []), # 1: Receiver (Bottom)
+      (2, mtef_visitor_source, af_override_everything, 0, 1, []), # 2: Giver (Top)
+      (3, mtef_visitor_source, af_override_everything, 0, 1, []), # 3: Observer / Extra
+      (4, mtef_visitor_source, af_override_everything, 0, 1, []), # 4: Observer / Extra
+      (5, mtef_visitor_source, af_override_everything, 0, 1, []), # 5: Observer / Extra
+    ],
+    [
+      (ti_before_mission_start, 0, 0, [],
+      [
+        (mission_disable_talk),
+        (assign, "$g_orgasm", 0),
+        (assign, "$deathcam_on", 1),
+        (call_script, "script_setup_fucking_room_positions"),
+      ]),
+
+      (0, 0, ti_once, [],
+      [
+        (call_script, "script_1866_freecam_init"),
+        (call_script, "script_1866_freecam_start", 0),
+        (display_message, "@Press W/A/S/D/Shift/Ctrl/Mouse to adjust your view.", 0xFFFFAA00),
+        (display_message, "@Press TAB to reach climax, then press TAB again to finish.", 0xFFFFAA00),
+      ]),
+
+      # Freecam movement & rotation
+      common_1866_deathcam_move,
+      common_1866_deathcam_rotate,
+
+      # Periodic animation re-application (every 2 seconds)
+      (0, 0, 2,
+      [
+        (eq, "$g_orgasm", 0),
+      ],
+      [
+        (try_for_agents, ":agent"),
+          (agent_is_human, ":agent"),
+          (agent_get_entry_no, ":entry_no", ":agent"),
+          (try_begin),
+            (eq, ":entry_no", 1), # Receiver (Bottom)
+            (try_begin),
+              (eq, "$g_sex_position", 0), # Riding / Cowgirl
+              (assign, ":anim", "anim_female_fucker"),
+            (else_try),
+              (eq, "$g_sex_position", 1), # Missionary
+              (assign, ":anim", "anim_fuck_female"),
+            (else_try),
+              (eq, "$g_sex_position", 2), # Doggy / Rear
+              (assign, ":anim", "anim_fuck_female_1"),
+            (else_try),
+              (eq, "$g_sex_position", 3), # Blowjob
+              (assign, ":anim", "anim_fuck_female_blow"),
+            (else_try),
+              (assign, ":anim", "anim_dancer"),
+            (try_end),
+            (agent_set_stand_animation, ":agent", ":anim"),
+            (agent_set_animation, ":agent", ":anim"),
+          (else_try),
+            (eq, ":entry_no", 2), # Giver (Top)
+            (try_begin),
+              (eq, "$g_sex_position", 0),
+              (assign, ":anim", "anim_male_fucked"),
+            (else_try),
+              (eq, "$g_sex_position", 1),
+              (assign, ":anim", "anim_fuck_male"),
+            (else_try),
+              (eq, "$g_sex_position", 2),
+              (assign, ":anim", "anim_fuck_male_1"),
+            (else_try),
+              (eq, "$g_sex_position", 3),
+              (assign, ":anim", "anim_male_fucked"),
+            (else_try),
+              (assign, ":anim", "anim_male_masterb"),
+            (try_end),
+            (agent_set_stand_animation, ":agent", ":anim"),
+            (agent_set_animation, ":agent", ":anim"),
+          (try_end),
+        (try_end),
+      ]),
+
+      # Early exit on Tab (< 3 seconds)
+      (ti_tab_pressed, 0, 0,
+      [
+        (eq, "$g_orgasm", 0),
+        (store_mission_timer_a, ":timer"),
+        (le, ":timer", 3),
+      ],
+      [
+        (assign, "$deathcam_on", 0),
+        (mission_cam_set_mode, 0),
+        (finish_mission, 0),
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+
+      # Climax trigger on Tab (> 3 seconds)
+      (ti_tab_pressed, 0, 0,
+      [
+        (eq, "$g_orgasm", 0),
+        (store_mission_timer_a, ":timer"),
+        (gt, ":timer", 3),
+      ],
+      [
+        (assign, "$g_orgasm", 1),
+        (display_message, "@Climax reached! Press TAB again to conclude the encounter.", 0xFFFFAA00),
+        (play_sound, "snd_quest_succeeded"),
+        (try_for_agents, ":agent"),
+          (agent_is_human, ":agent"),
+          (agent_get_entry_no, ":entry_no", ":agent"),
+          (try_begin),
+            (eq, ":entry_no", 1),
+            (agent_set_stand_animation, ":agent", "anim_female_cum"),
+            (agent_set_animation, ":agent", "anim_female_cum"),
+          (else_try),
+            (eq, ":entry_no", 2),
+            (agent_set_stand_animation, ":agent", "anim_male_masterb"),
+            (agent_set_animation, ":agent", "anim_male_masterb"),
+          (try_end),
+        (try_end),
+      ]),
+
+      # Exit trigger on Tab (after climax)
+      (ti_tab_pressed, 0, 0,
+      [
+        (eq, "$g_orgasm", 1),
+      ],
+      [
+        (assign, "$deathcam_on", 0),
+        (mission_cam_set_mode, 0),
+        (finish_mission, 0),
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+    ]
+  ),
+
+  # Phase 4: Epic Story Mission Battle Template
+  (
+    "epic_quest_battle", mtf_battle_mode, charge,
+    "You prepare for a deadly shootout.",
+    [
+      (0, mtef_team_0|mtef_visitor_source, 0, aif_start_alarmed, 1, []),
+      (1, mtef_team_0|mtef_visitor_source, 0, aif_start_alarmed, 1, []),
+      (3, mtef_team_1|mtef_visitor_source, 0, aif_start_alarmed, 1, []),
+      (4, mtef_team_1|mtef_visitor_source, 0, aif_start_alarmed, 1, []),
+    ],
+    [
+      (ti_before_mission_start, 0, 0, [],
+      [
+        (team_set_relation, 0, 1, -1),
+        (team_set_relation, 1, 0, -1),
+        (assign, "$g_quest_battle_won", 0),
+      ]),
+
+      # Check enemies defeated
+      (1, 0, 0,
+      [
+        (eq, "$g_quest_battle_won", 0),
+        (assign, ":num_enemies", 0),
+        (try_for_agents, ":agent"),
+          (agent_is_human, ":agent"),
+          (agent_is_alive, ":agent"),
+          (agent_get_team, ":team", ":agent"),
+          (eq, ":team", 1),
+          (val_add, ":num_enemies", 1),
+        (try_end),
+        (eq, ":num_enemies", 0),
+      ],
+      [
+        (assign, "$g_quest_battle_won", 1),
+        (display_message, "@All hostiles have been neutralized! Press TAB to secure the area.", 0x00FF44),
+        (play_sound, "snd_quest_succeeded"),
+      ]),
+
+      # Tab exit
+      (ti_tab_pressed, 0, 0,
+      [
+        (this_or_next|eq, "$g_quest_battle_won", 1),
+        (main_hero_fallen),
+      ],
+      [
+        (finish_mission, 0),
+        (jump_to_menu, "mnu_quest_battle_victory"),
+      ]),
+    ]
+  ),
 ]

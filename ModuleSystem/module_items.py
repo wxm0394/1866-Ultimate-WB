@@ -79,8 +79,8 @@ items = [
   ["blue_tourney_armor","Blue_Tourney_Armor", [("mail_shirt", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair, 0,152, weight(15)|abundance(100)|body_armor(20)|leg_armor(6), imodbits_none, []],
   ["green_tourney_armor","Green_Tourney_Armor", [("leather_vest", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair, 0,152, weight(15)|abundance(100)|body_armor(20)|leg_armor(6), imodbits_none, []],
   ["gold_tourney_armor","Gold_Tourney_Armor", [("padded_armor", 0)], itp_type_body_armor|itp_covers_legs|itp_doesnt_cover_hair, 0,152, weight(15)|abundance(100)|body_armor(20)|leg_armor(6), imodbits_none, []],
-  ["red_tourney_helmet","Red_Tourney_Helmet", [("fur_hat", 0)], itp_type_head_armor, 0,126, weight(2)|abundance(100)|head_armor(16), imodbits_none, []],
-  ["blue_tourney_helmet","Blue_Tourney_Helmet", [("fur_hat", 0)], itp_type_head_armor, 0,126, weight(2)|abundance(100)|head_armor(16), imodbits_none, []],
+  ["red_tourney_helmet","Red_Tourney_Helmet", [("hat_fur_a", 0)], itp_type_head_armor, 0,126, weight(2)|abundance(100)|head_armor(16), imodbits_none, []],
+  ["blue_tourney_helmet","Blue_Tourney_Helmet", [("hat_fur_a", 0)], itp_type_head_armor, 0,126, weight(2)|abundance(100)|head_armor(16), imodbits_none, []],
   ["green_tourney_helmet","Green_Tourney_Helmet", [("hood_c", 0)], itp_type_head_armor, 0,126, weight(2)|abundance(100)|head_armor(16), imodbits_none, []],
   ["gold_tourney_helmet","Gold_Tourney_Helmet", [("hood_a", 0)], itp_type_head_armor, 0,126, weight(2)|abundance(100)|head_armor(16), imodbits_none, []],
   ["arena_shield_red","Shield", [("shield_round_a", 0)], itp_type_shield|itp_wooden_parry, itcf_carry_kite_shield,42, weight(2)|abundance(100)|body_armor(1)|hit_points(360)|spd_rtng(100)|weapon_length(60), imodbit_cracked|imodbit_battered|imodbit_thick, []],
@@ -358,7 +358,7 @@ items = [
   ["common_hood","Hood", [("hood_a", 0),("hood_d", 0)], itp_type_head_armor|itp_civilian, 0,120, weight(1)|abundance(100)|head_armor(1), imodbits_cloth, []],
   ["headcloth","Headcloth", [("headcloth", 0)], itp_type_head_armor|itp_civilian, 0,25, weight(0.5)|abundance(100)|head_armor(1), imodbits_cloth, []],
   ["woolen_hood","Woolen_Hood", [("woolen_hood", 0)], itp_type_head_armor|itp_civilian, 0,140, weight(1)|abundance(100)|head_armor(2), imodbits_cloth, []],
-  ["fur_hat","Fur_Hat", [("hat_fur_a", 0)], itp_type_head_armor|itp_merchandise|itp_civilian, 0,180, weight(0.5)|abundance(100)|head_armor(2), imodbits_cloth, []],
+  ["fur_hat","Fur_Hat", [("fur_hat_a_new", 0)], itp_type_head_armor|itp_merchandise|itp_civilian, 0,180, weight(0.5)|abundance(100)|head_armor(2), imodbits_cloth, []],
   ["woolen_cap","Woolen_Cap", [("woolen_cap", 0)], itp_type_head_armor|itp_merchandise|itp_civilian, 0,138, weight(1)|abundance(100)|head_armor(1), imodbits_cloth, []],
   ["felt_hat","Felt_Hat", [("felt_hat_b", 0)], itp_type_head_armor|itp_civilian, 0,130, weight(1)|abundance(100)|head_armor(1), imodbits_cloth, []],
   ["arming_cap","Linen_Dust_Cap", [("linen_arming_cap", 0)], itp_type_head_armor|itp_civilian, 0,226, weight(1)|abundance(100)|head_armor(1), imodbits_cloth, []],
@@ -2119,7 +2119,7 @@ items = [
   ["french_legion_inf_uniform", "Legion Etranger Uniform", [('french_foreign_legion_infantry', 0)], 553713677, 0, 711, weight(4.00)|abundance(100)|head_armor(0)|body_armor(6)|leg_armor(2)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["french_hussar_uniform", "Hussar Uniform", [('french_hussard', 0)], 553713677, 0, 711, weight(4.00)|abundance(100)|head_armor(0)|body_armor(6)|leg_armor(2)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["french_legion_cav_uniform", "Legion Etranger Uniform", [('french_foreign_legion_cavalry', 0)], 553713677, 0, 711, weight(4.00)|abundance(100)|head_armor(0)|body_armor(6)|leg_armor(2)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
-  ["gaites", "Gaiters", [('grenadshoes', 0)], 536936462, 0, 212, weight(1.25)|abundance(100)|head_armor(0)|body_armor(0)|leg_armor(7)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
+  ["gaites", "Gaiters", [('usa_shoes', 0)], 536936462, 0, 212, weight(1.25)|abundance(100)|head_armor(0)|body_armor(0)|leg_armor(7)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["nuns_habit", "Habit", [('nun_habit', 0)], 553713677, 0, 160, weight(1.00)|abundance(100)|head_armor(0)|body_armor(3)|leg_armor(2)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["indiana_zouaves", "Indiana Zouaves Uniform", [('indiana_zouaves', 0)], 553713677, 0, 711, weight(4.00)|abundance(100)|head_armor(0)|body_armor(6)|leg_armor(2)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["clynch_rifles", "Clynch Rifles Uniform", [('clynch_rifles', 0)], 553713677, 0, 711, weight(4.00)|abundance(100)|head_armor(0)|body_armor(6)|leg_armor(2)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
@@ -2173,5 +2173,155 @@ items = [
   ["woman_rich_dress_2", "Dress", [('woman_rich_dress_2', 0)], 553713677, 0, 250, weight(1.75)|abundance(100)|head_armor(0)|body_armor(4)|leg_armor(3)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["woman_rich_dress_3", "Dress", [('woman_rich_dress_3', 0)], 553713677, 0, 250, weight(1.75)|abundance(100)|head_armor(0)|body_armor(4)|leg_armor(3)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
   ["woman_rich_dress_4", "Dress", [('woman_rich_dress_4', 0)], 553713677, 0, 250, weight(1.75)|abundance(100)|head_armor(0)|body_armor(4)|leg_armor(3)|difficulty(0)|hit_points(0)|spd_rtng(0)|shoot_speed(0)|weapon_length(0)|max_ammo(0)|(0 << iwf_thrust_damage_bits)|(0 << iwf_swing_damage_bits), 123731968, []],
+
+  # =========================================================================
+  # Phase 2: Pseudo-Nude Armor & Adult Accessories
+  # =========================================================================
+  ["nude_female_hd", "Nude Female Body", [("femalebody", 0)], itp_type_body_armor|itp_covers_legs|itp_civilian, 0, 0, weight(0)|abundance(0)|head_armor(0)|body_armor(0)|leg_armor(0)|difficulty(0), imodbits_cloth, []],
+  ["nude_female_feet", "Bare Feet Female", [("femalefoot_l", 0)], itp_type_foot_armor|itp_civilian|itp_attach_armature, 0, 0, weight(0)|abundance(0)|head_armor(0)|body_armor(0)|leg_armor(0)|difficulty(0), imodbits_cloth, []],
+  ["nude_male_clean", "Male Body (Clean)", [("malebody", 0)], itp_type_body_armor|itp_covers_legs|itp_civilian, 0, 0, weight(0)|abundance(0)|head_armor(0)|body_armor(0)|leg_armor(0)|difficulty(0), imodbits_cloth, []],
+  ["nude_male_full", "Male Body (Full)", [("man_hard_neww", 0)], itp_type_body_armor|itp_covers_legs|itp_civilian, 0, 0, weight(0)|abundance(0)|head_armor(0)|body_armor(0)|leg_armor(0)|difficulty(0), imodbits_cloth, []],
+  ["nude_male_feet", "Bare Feet Male", [("malefoot_l", 0)], itp_type_foot_armor|itp_civilian|itp_attach_armature, 0, 0, weight(0)|abundance(0)|head_armor(0)|body_armor(0)|leg_armor(0)|difficulty(0), imodbits_cloth, []],
+  ["strapon", "Strapon", [("strapon", 0)], itp_type_body_armor|itp_force_show_body|itp_covers_legs, 0, 0, weight(1)|abundance(100)|head_armor(0)|body_armor(0)|leg_armor(0)|difficulty(0), imodbits_cloth, []],
+  ["leather_whip", "Leather Whip", [("walking_staff", 0)], itp_type_one_handed_wpn|itp_primary|itp_wooden_attack|itp_wooden_parry, itc_scimitar, 50, weight(1.0)|abundance(100)|spd_rtng(105)|weapon_length(80)|thrust_damage(0, blunt)|swing_damage(16, blunt), imodbits_none, []],
+
+  # =========================================================================
+  # Phase 2: ACW Rifles (Bayonet & Inverted Club Butt Melee Modes)
+  # Paired entries: Ranged mode (with itp_next_item_as_melee) immediately
+  # followed by Melee mode (pressing X switches back and forth)
+  # =========================================================================
+  # 1. Springfield M1861 with Bayonet (Melee: Spear/Bayonet thrust)
+  ["springfield_1861_m", "Springfield M1861 (Bayonet)", [("springfield1861m", 0), ("springfield1861m_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 780,
+   weight(4.5)|abundance(100)|accuracy(84)|spd_rtng(42)|shoot_speed(200)|max_ammo(1)|thrust_damage(92, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_028"),
+      (position_move_x, pos1, -11),
+      (position_move_y, pos1, 158),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 200),
+    ]),
+   ]],
+  ["springfield_1861_bayonet_melee", "Springfield M1861 (Bayonet)", [("springfield1861m", 0)],
+   itp_type_polearm|itp_two_handed|itp_primary,
+   itc_musket_melee|itcf_carry_spear, 0,
+   weight(4.5)|abundance(0)|spd_rtng(85)|weapon_length(150)|thrust_damage(35, pierce)|swing_damage(16, blunt), imodbits_none, []],
+
+  # 2. Springfield M1861 Standard (Melee: Inverted Gun Butt Club)
+  ["springfield_1861", "Springfield M1861", [("springfield1861", 0), ("springfield1861_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 700,
+   weight(4.0)|abundance(100)|accuracy(85)|spd_rtng(42)|shoot_speed(200)|max_ammo(1)|thrust_damage(92, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_028"),
+      (position_move_x, pos1, -11),
+      (position_move_y, pos1, 158),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 200),
+    ]),
+   ]],
+  ["springfield1861_club", "Springfield M1861 (Club)", [("springfield1861_club", 0)],
+   itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_can_knock_down,
+   itc_nodachi|itcf_carry_spear, 0,
+   weight(4.0)|abundance(0)|spd_rtng(88)|weapon_length(100)|thrust_damage(14, blunt)|swing_damage(28, blunt), imodbits_none, []],
+
+  # 3. Springfield M1842 with Bayonet
+  ["springfield_1842_m", "Springfield M1842 (Bayonet)", [("springfield1842_m", 0), ("springfield1842_m_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 660,
+   weight(4.5)|abundance(90)|accuracy(82)|spd_rtng(41)|shoot_speed(195)|max_ammo(1)|thrust_damage(89, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_028"),
+      (position_move_x, pos1, -11),
+      (position_move_y, pos1, 158),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 195),
+    ]),
+   ]],
+  ["springfield_1842_bayonet_melee", "Springfield M1842 (Bayonet)", [("springfield1842_m", 0)],
+   itp_type_polearm|itp_two_handed|itp_primary,
+   itc_musket_melee|itcf_carry_spear, 0,
+   weight(4.5)|abundance(0)|spd_rtng(84)|weapon_length(150)|thrust_damage(34, pierce)|swing_damage(15, blunt), imodbits_none, []],
+
+  # 4. Springfield M1842 Standard (Melee: Inverted Gun Butt Club)
+  ["springfield_1842_acw", "Springfield M1842 Smoothbore", [("springfield1842", 0), ("springfield1842_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 610,
+   weight(4.2)|abundance(100)|accuracy(80)|spd_rtng(41)|shoot_speed(195)|max_ammo(1)|thrust_damage(89, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_028"),
+      (position_move_x, pos1, -11),
+      (position_move_y, pos1, 158),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 195),
+    ]),
+   ]],
+  ["springfield_1842_club", "Springfield M1842 (Club)", [("springfield1842_club", 0)],
+   itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_can_knock_down,
+   itc_nodachi|itcf_carry_spear, 0,
+   weight(4.2)|abundance(0)|spd_rtng(86)|weapon_length(100)|thrust_damage(14, blunt)|swing_damage(27, blunt), imodbits_none, []],
+
+  # 5. Springfield M1822 with Bayonet
+  ["springfield_1822_m", "Springfield M1822 (Bayonet)", [("springfield1822m", 0), ("springfield1822m_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 520,
+   weight(4.6)|abundance(80)|accuracy(78)|spd_rtng(38)|shoot_speed(190)|max_ammo(1)|thrust_damage(87, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_031"),
+      (position_move_x, pos1, -8),
+      (position_move_y, pos1, 150),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 190),
+    ]),
+   ]],
+  ["springfield_1822_bayonet_melee", "Springfield M1822 (Bayonet)", [("springfield1822m", 0)],
+   itp_type_polearm|itp_two_handed|itp_primary,
+   itc_musket_melee|itcf_carry_spear, 0,
+   weight(4.6)|abundance(0)|spd_rtng(83)|weapon_length(152)|thrust_damage(33, pierce)|swing_damage(15, blunt), imodbits_none, []],
+
+  # 6. Springfield M1822 Standard (Melee: Inverted Gun Butt Club)
+  ["springfield_1822_acw", "Springfield M1822 Conversion", [("springfield1822", 0), ("springfield1822_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 480,
+   weight(4.4)|abundance(80)|accuracy(77)|spd_rtng(38)|shoot_speed(190)|max_ammo(1)|thrust_damage(87, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_031"),
+      (position_move_x, pos1, -8),
+      (position_move_y, pos1, 150),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 190),
+    ]),
+   ]],
+  ["springfield_1822_club", "Springfield M1822 (Club)", [("springfield1822_club", 0)],
+   itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_can_knock_down,
+   itc_nodachi|itcf_carry_spear, 0,
+   weight(4.4)|abundance(0)|spd_rtng(85)|weapon_length(100)|thrust_damage(14, blunt)|swing_damage(26, blunt), imodbits_none, []],
+
+  # 7. Pattern 1853 Enfield (Melee: Inverted Gun Butt Club)
+  ["enfield_1853_acw", "Pattern 1853 Enfield", [("enfield_3band", 0), ("enfield_3band_inv", ixmesh_inventory)],
+   itp_type_crossbow|itp_merchandise|itp_cant_reload_on_horseback|itp_two_handed|itp_primary|itp_bonus_against_shield|itp_next_item_as_melee,
+   itcf_shoot_crossbow|itcf_carry_spear|itc_parry_polearm, 740,
+   weight(4.1)|abundance(100)|accuracy(85)|spd_rtng(42)|shoot_speed(205)|max_ammo(1)|thrust_damage(93, pierce), imodbits_none, [
+    (ti_on_weapon_attack, [
+      (play_sound, "snd_rifle_shot_028"),
+      (position_move_x, pos1, -11),
+      (position_move_y, pos1, 158),
+      (particle_system_burst, "psys_rifle_smoke", pos1, 7),
+      (particle_system_burst, "psys_muzzle_flash", pos1, 1),
+      (call_script, "script_emit_bullet", 1, 205),
+    ]),
+   ]],
+  ["enfield_1853_club", "Pattern 1853 Enfield (Club)", [("springfield1861_club", 0)],
+   itp_type_two_handed_wpn|itp_two_handed|itp_primary|itp_can_knock_down,
+   itc_nodachi|itcf_carry_spear, 0,
+   weight(4.1)|abundance(0)|spd_rtng(88)|weapon_length(100)|thrust_damage(14, blunt)|swing_damage(28, blunt), imodbits_none, []],
+
   ["items_end", "Items End", [("nothing", 0)], itp_type_hand_armor, 0, 0, 0, 0, []],
 ]

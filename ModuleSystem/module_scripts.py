@@ -30,6 +30,7 @@ from header_item_modifiers import *
 scripts = [
   ("game_start",
   [
+    (assign, "$g_sexual_content", 2), # Default Full R18 with complete unclothed male/female
     (assign, "$hamilton_beaten", 0),
     (assign, "$mercenary_service_next_pay_time", 0),
     (assign, "$cheat_find_item_range_begin", 0),
@@ -21348,7 +21349,7 @@ scripts = [
        (assign, reg0, "trp_cstm_items_arrows"),
      (else_try),
        (eq, ":item_type", itp_type_bolts),
-       (assign, reg0, "trp_cstm_items_bolts"),
+       (assign, reg0, "trp_cstm_items_bullets"),
      (else_try),
        (eq, ":item_type", itp_type_shield),
        (assign, reg0, "trp_cstm_items_shields"),
@@ -21357,7 +21358,7 @@ scripts = [
        (assign, reg0, "trp_cstm_items_bows"),
      (else_try),
        (eq, ":item_type", itp_type_crossbow),
-       (assign, reg0, "trp_cstm_items_crossbows"),
+       (assign, reg0, "trp_cstm_items_muskets"),
      (else_try),
        (eq, ":item_type", itp_type_thrown),
        (assign, reg0, "trp_cstm_items_thrown"),
@@ -21766,5 +21767,258 @@ scripts = [
       (val_add, "$deathcam_total_rotx", ":rot_y"),
       (mission_cam_set_position, pos47),
     (try_end),
+  ]),
+
+  # -------------------------------------------------------------------------
+  # Phase 3: Brothel & True Nude Bed Encounter Scripts
+  # -------------------------------------------------------------------------
+  ("troop_is_female_reg",
+  [
+    (store_script_param_1, ":troop_no"),
+    (assign, reg0, 0),
+    (troop_get_type, ":skin", ":troop_no"),
+    (try_begin),
+      (this_or_next|eq, ":skin", 4), # tf_american_woman
+      (this_or_next|eq, ":skin", 5), # tf_mexican_woman
+      (this_or_next|eq, ":skin", 6), # tf_indian_woman
+      (eq, ":skin", 12),              # tf_beauty_woman
+      (assign, reg0, 1),
+    (try_end),
+  ]),
+
+  ("get_town_room_scene",
+  [
+    (store_script_param_1, ":town_no"),
+    (assign, reg0, "scn_town_1_room"), # Default American guest room
+    (try_begin),
+      (this_or_next|eq, ":town_no", "p_town_4"),
+      (this_or_next|eq, ":town_no", "p_town_5"),
+      (eq, ":town_no", "p_town_6"),
+      (assign, reg0, "scn_town_5_room"), # Mexican guest room
+    (else_try),
+      (this_or_next|eq, ":town_no", "p_town_7"),
+      (eq, ":town_no", "p_town_8"),
+      (assign, reg0, "scn_town_10_room"), # Native/Indian room
+    (else_try),
+      (eq, ":town_no", "p_town_9"),
+      (assign, reg0, "scn_town_19_room"), # Ghost town room
+    (else_try),
+      (eq, ":town_no", "p_town_2"),
+      (assign, reg0, "scn_town_6_room"),
+    (else_try),
+      (eq, ":town_no", "p_town_3"),
+      (assign, reg0, "scn_town_8_room"),
+    (try_end),
+  ]),
+
+  ("get_town_brothel_waypoint",
+  [
+    (store_script_param, ":scene_no", 1),
+    (store_script_param, ":wp_no", 2),
+    (assign, reg0, 0),
+    (assign, reg1, 0),
+    (assign, reg2, 0),
+    (try_begin),
+      (eq, ":scene_no", "scn_town_1_room"),
+      (try_begin),
+        (eq, ":wp_no", 0), (assign, reg0, 5094), (assign, reg1, 9763), (assign, reg2, 335),
+      (else_try),
+        (eq, ":wp_no", 1), (assign, reg0, 4443), (assign, reg1, 9556), (assign, reg2, 684),
+      (else_try),
+        (eq, ":wp_no", 2), (assign, reg0, 6044), (assign, reg1, 9908), (assign, reg2, 685),
+      (try_end),
+    (else_try),
+      (eq, ":scene_no", "scn_town_5_room"),
+      (try_begin),
+        (eq, ":wp_no", 0), (assign, reg0, 8196), (assign, reg1, 12605), (assign, reg2, 526),
+      (else_try),
+        (eq, ":wp_no", 1), (assign, reg0, 8415), (assign, reg1, 11958), (assign, reg2, 875),
+      (else_try),
+        (eq, ":wp_no", 2), (assign, reg0, 8033), (assign, reg1, 13553), (assign, reg2, 876),
+      (try_end),
+    (else_try),
+      (eq, ":scene_no", "scn_town_6_room"),
+      (try_begin),
+        (eq, ":wp_no", 0), (assign, reg0, 6069), (assign, reg1, 5767), (assign, reg2, 345),
+      (else_try),
+        (eq, ":wp_no", 1), (assign, reg0, 6721), (assign, reg1, 5972), (assign, reg2, 694),
+      (else_try),
+        (eq, ":wp_no", 2), (assign, reg0, 5118), (assign, reg1, 5623), (assign, reg2, 695),
+      (try_end),
+    (else_try),
+      (eq, ":scene_no", "scn_town_8_room"),
+      (try_begin),
+        (eq, ":wp_no", 0), (assign, reg0, 21590), (assign, reg1, 11018), (assign, reg2, 1064),
+      (else_try),
+        (eq, ":wp_no", 1), (assign, reg0, 21559), (assign, reg1, 10684), (assign, reg2, 1385),
+      (else_try),
+        (eq, ":wp_no", 2), (assign, reg0, 20825), (assign, reg1, 10069), (assign, reg2, 1414),
+      (try_end),
+    (else_try),
+      (eq, ":scene_no", "scn_town_10_room"),
+      (try_begin),
+        (eq, ":wp_no", 0), (assign, reg0, 6610), (assign, reg1, 7183), (assign, reg2, 279),
+      (else_try),
+        (eq, ":wp_no", 1), (assign, reg0, 6278), (assign, reg1, 7140), (assign, reg2, 600),
+      (else_try),
+        (eq, ":wp_no", 2), (assign, reg0, 5516), (assign, reg1, 7720), (assign, reg2, 629),
+      (try_end),
+    (else_try),
+      (eq, ":scene_no", "scn_town_19_room"),
+      (try_begin),
+        (eq, ":wp_no", 0), (assign, reg0, 12475), (assign, reg1, 20008), (assign, reg2, 1282),
+      (else_try),
+        (eq, ":wp_no", 1), (assign, reg0, 12140), (assign, reg1, 20005), (assign, reg2, 1603),
+      (else_try),
+        (eq, ":wp_no", 2), (assign, reg0, 11454), (assign, reg1, 20672), (assign, reg2, 1632),
+      (try_end),
+    (try_end),
+  ]),
+
+  ("setup_fucking_room_positions",
+  [
+    (set_fixed_point_multiplier, 100),
+    (call_script, "script_get_town_brothel_waypoint", "$g_brothel_current_scene", 0),
+    (try_begin),
+      (this_or_next|neq, reg0, 0),
+      (neq, reg1, 0),
+      (init_position, pos0),
+      (position_set_x, pos0, reg0),
+      (position_set_y, pos0, reg1),
+      (position_set_z, pos0, reg2),
+      (entry_point_set_position, 0, pos0),
+
+      (call_script, "script_get_town_brothel_waypoint", "$g_brothel_current_scene", 1),
+      (init_position, pos1),
+      (position_set_x, pos1, reg0),
+      (position_set_y, pos1, reg1),
+      (position_set_z, pos1, reg2),
+      (entry_point_set_position, 1, pos1),
+      (entry_point_set_position, 2, pos1),
+      (entry_point_set_position, 3, pos1),
+    (else_try),
+      (entry_point_get_position, pos1, 0),
+      (position_move_y, pos1, 200),
+      (entry_point_set_position, 1, pos1),
+      (entry_point_set_position, 2, pos1),
+      (entry_point_set_position, 3, pos1),
+    (try_end),
+  ]),
+
+  ("start_fucking",
+  [
+    (store_script_param, ":scene_no", 1),
+    (store_script_param, ":sex_pos", 2),
+    (store_script_param, ":partner_troop", 3),
+
+    (assign, "$g_sex_position", ":sex_pos"),
+    (assign, "$g_brothel_current_scene", ":scene_no"),
+
+    (try_begin),
+      (eq, "$g_sexual_content", 0), # Off / Text only
+      (display_message, "@You spend an intimate hour together in the private quarters.", 0xFFFFAA00),
+      (jump_to_menu, "mnu_town_brothel"),
+    (else_try),
+      (set_jump_mission, "mt_fucking"),
+      (modify_visitors_at_site, ":scene_no"),
+      (reset_visitors),
+
+      # Entry 0: Camera dummy
+      (mission_tpl_entry_set_override_flags, "mt_fucking", 0, af_override_everything),
+      (set_visitor, 0, "trp_sex_cam_dummy"),
+
+      # Check player gender
+      (call_script, "script_troop_is_female_reg", "trp_player"),
+      (assign, ":player_is_female", reg0),
+
+      # Strip all native equipment for Entry 1 and Entry 2
+      (mission_tpl_entry_clear_override_items, "mt_fucking", 1),
+      (mission_tpl_entry_clear_override_items, "mt_fucking", 2),
+      (mission_tpl_entry_set_override_flags, "mt_fucking", 1, af_override_everything),
+      (mission_tpl_entry_set_override_flags, "mt_fucking", 2, af_override_everything),
+
+      (try_begin),
+        (eq, ":player_is_female", 0), # Male Player
+        # Entry 1: Female Partner (Bottom / Receiver)
+        (mission_tpl_entry_add_override_item, "mt_fucking", 1, "itm_nude_female_hd"),
+        (mission_tpl_entry_add_override_item, "mt_fucking", 1, "itm_nude_female_feet"),
+        (set_visitor, 1, ":partner_troop"),
+
+        # Entry 2: Male Player (Top / Giver) - Complete Full Unclothed (Torso + Legs/Genitals)
+        (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_nude_male_full"),
+        (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_nude_male_feet"),
+        (set_visitor, 2, "trp_player"),
+      (else_try), # Female Player
+        # Entry 1: Female Player (Bottom)
+        (mission_tpl_entry_add_override_item, "mt_fucking", 1, "itm_nude_female_hd"),
+        (mission_tpl_entry_add_override_item, "mt_fucking", 1, "itm_nude_female_feet"),
+        (set_visitor, 1, "trp_player"),
+
+        # Entry 2: Partner
+        (call_script, "script_troop_is_female_reg", ":partner_troop"),
+        (assign, ":partner_is_female", reg0),
+        (try_begin),
+          (eq, ":partner_is_female", 1),
+          (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_nude_female_hd"),
+          (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_nude_female_feet"),
+          (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_strapon"),
+        (else_try),
+          # Male Partner - Complete Full Unclothed
+          (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_nude_male_full"),
+          (mission_tpl_entry_add_override_item, "mt_fucking", 2, "itm_nude_male_feet"),
+        (try_end),
+        (set_visitor, 2, ":partner_troop"),
+      (try_end),
+
+      (jump_to_scene, ":scene_no"),
+      (change_screen_mission),
+    (try_end),
+  ]),
+
+  # Phase 4: Epic Quest Line Mission Dispatcher
+  ("start_epic_quest_battle",
+  [
+    (store_script_param, ":scene_no", 1),
+    (store_script_param, ":stage_no", 2),
+
+    (assign, "$g_current_quest_stage", ":stage_no"),
+    (set_jump_mission, "mt_epic_quest_battle"),
+    (modify_visitors_at_site, ":scene_no"),
+    (reset_visitors),
+
+    # Entry 0: Player
+    (set_visitor, 0, "trp_player"),
+
+    # Entry 1: Abigail
+    (try_begin),
+      (ge, ":stage_no", 1),
+      (set_visitor, 1, "trp_abigail"),
+    (try_end),
+
+    # Entry 3: Boss & Entry 4: Minions
+    (try_begin),
+      (eq, ":stage_no", 1), # Ghost Town Ambush
+      (set_visitor, 3, "trp_quest_outlaw_boss"),
+      (set_visitors, 4, "trp_looter_2", 8),
+    (else_try),
+      (eq, ":stage_no", 2), # Tull Ruins
+      (set_visitor, 3, "trp_quest_outlaw_boss"),
+      (set_visitors, 4, "trp_looter_3", 10),
+    (else_try),
+      (eq, ":stage_no", 3), # Steamboat Duel
+      (set_visitor, 3, "trp_quest_steamboat_boss"),
+      (set_visitors, 4, "trp_mountain_bandit", 8),
+    (else_try),
+      (eq, ":stage_no", 4), # Train Heist Ambush
+      (set_visitor, 3, "trp_quest_steamboat_boss"),
+      (set_visitors, 4, "trp_forest_bandit", 12),
+    (else_try),
+      (eq, ":stage_no", 5), # Sad Hill Cemetery Final Standoff
+      (set_visitor, 3, "trp_quest_cemetery_boss"),
+      (set_visitors, 4, "trp_looter_3", 10),
+    (try_end),
+
+    (jump_to_scene, ":scene_no"),
+    (change_screen_mission),
   ]),
 ]

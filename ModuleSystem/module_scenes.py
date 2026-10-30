@@ -620,4 +620,12 @@ scenes = [
   ("acw_castle_muskogee_exterior", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000a00005000007cdf700007a1f0000412a000034f3", [], [], "outer_terrain_plain"),
   ("acw_castle_muskogee_interior", sf_indoors, "interior_castle_g_square_keep", "bo_interior_castle_g_square_keep", (-100, -100), (100, 100), -100, "0", [], [], "outer_terrain_plain"),
   ("acw_castle_muskogee_prison", sf_indoors, "interior_castle_g_square_keep", "bo_interior_castle_g_square_keep", (-100, -100), (100, 100), -100, "0", [], [], "outer_terrain_plain"),
+
+  # Phase 3: Hotel & Bed Scenes (for Saloon Second-Floor Brothel & Romance)
+  ("town_1_room", sf_indoors, "interior_town_house_f", "bo_interior_town_house_f", (-100, -100), (100, 100), -100, "0", [], []),
+  ("town_5_room", sf_indoors, "interior_town_house_d", "bo_interior_town_house_d", (-100, -100), (100, 100), -100, "0", [], []),
+  ("town_6_room", sf_indoors, "interior_town_house_j", "bo_interior_town_house_j", (-100, -100), (100, 100), -100, "0", [], []),
+  ("town_8_room", sf_indoors, "interior_house_b", "bo_interior_house_b", (-100, -100), (100, 100), -100, "0", [], []),
+  ("town_10_room", sf_indoors, "interior_town_house_steppe_g", "bo_interior_town_house_steppe_g", (-100, -100), (100, 100), -100, "0", [], []),
+  ("town_19_room", sf_indoors, "interior_town_house_steppe_c", "bo_interior_town_house_steppe_c", (-100, -100), (100, 100), -100, "0", [], []),
 ]

@@ -47,3 +47,5 @@ mst_graveyard_duel = 45
 mst_rob_bank_fight = 46
 mst_tull = 47
 mst_buffalo_hunting = 48
+mst_fucking = 49
+mst_epic_quest_battle = 50

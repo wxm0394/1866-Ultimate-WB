@@ -457,5 +457,11 @@ script_1866_freecam_init = 455
 script_1866_freecam_start = 456
 script_1866_freecam_step_move = 457
 script_1866_freecam_step_rotate = 458
+script_troop_is_female_reg = 459
+script_get_town_room_scene = 460
+script_get_town_brothel_waypoint = 461
+script_setup_fucking_room_positions = 462
+script_start_fucking = 463
+script_start_epic_quest_battle = 464
 
 

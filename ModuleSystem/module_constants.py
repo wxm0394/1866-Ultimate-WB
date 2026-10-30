@@ -95,3 +95,19 @@ all_items_begin = "itm_horse_meat"
 all_items_end = "itm_items_end"
 
 arms_meshes_end_minus_one = "mesh_arms_f21"
+
+# Phase 2 & 3: Brothel & Entertainment Slots
+slot_town_has_brothel              = 300  # 0: None, 1: Player owned, 2: Independent
+slot_town_brothel_num_workers      = 301  # In-house saloon girls (0-15)
+slot_town_brothel_income           = 302  # Weekly income in cents
+slot_town_brothel_security         = 303  # Security/bouncer level (0-5)
+slot_town_brothel_courtesans       = 304  # High class courtesans (0-5)
+slot_town_brothel_intel_network    = 305  # Intel network level
+slot_troop_orig_skin_type          = 306
+
+# Phase 4: Abigail & Epic Narrative Quest Line Slots
+slot_troop_abigail_stage           = 310  # 0: Unmet, 1: Rescued, 2: Tull clear, 3: Steamboat clear, 4: Train clear, 5: Graveyard clear, 6: Companion/Manager
+slot_troop_abigail_affection       = 311  # 0-100 affection with player
+slot_troop_abigail_intimate_count  = 312  # Number of intimate nights
+slot_troop_abigail_role            = 313  # 0: None, 1: Party Companion, 2: Saloon Madam/Spy Chief
+

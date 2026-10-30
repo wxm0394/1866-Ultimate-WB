@@ -34,6 +34,7 @@ flowchart TD
         S3["锁定 module_constants.py: slot_town_has_brothel = 300 等"]
         S4["大地图槽位预留: 10 城镇 / 10 要塞 / 20 村庄占位符 (pf_disabled)"]
         S5["兵种与物品槽位预留: 老鸨/舞女/高级交际花/摄像机锚点"]
+        S6["ACW 刺刀与倒持枪托步枪槽位预留 (items_end 锁死)"]
     end
 
     subgraph P3["Phase 3: 家系与外来机制整合"]
@@ -42,6 +43,7 @@ flowchart TD
         M3["多体位床戏过场 (mt_fucking) 与开关 ($g_sexual_content)"]
         M4["RLD 铁链苦役队 (Chain Gang) 野外收购俘虏"]
         M5["1755/ACW 步兵多排齐射与加农炮实心弹击飞物理"]
+        M6["ACW 刺刀突刺与 X 键倒持枪托砸击体系 (itm_*_melee / itm_*_club)"]
     end
 
     subgraph P4["Phase 4: 主线剧情与网状叙事"]
@@ -91,7 +93,7 @@ flowchart TD
 
 ---
 
-## 三、Phase 2：实体骨架与边界常量锁死（名词定义与槽位预留）
+## 三、Phase 2：实体骨架与边界常量锁死（名词定义与槽位预留）`[已于 2026-10-30 实装并完成闭环校验]`
 
 ### 2.1 裸体与骨骼架构方案定案（解决 16 皮肤硬上限与原生黑裤问题）
 - **引擎铁律与资产实情**：
@@ -158,6 +160,15 @@ flowchart TD
 - 追加兵种：`trp_brothel_madam`（沙龙老鸨）、`trp_prostitute`（西部流莺）、`trp_courtesan`（交际名媛）、`trp_sex_cam_dummy`（摄像机虚拟锚点）。
 - 追加道具：`itm_strapon`、皮鞭与情趣道具条目。
 
+### 2.6 ACW 刺刀步枪与倒持枪托武器槽位预留（items_end 锁死）
+- **条目槽位预留**：
+  - 在 [`module_items.py`](file:///home/wxm/项目/1011-1866/1866_ultimate_reboot/ModuleSystem/module_items.py) 批量预留 ACW 经典步枪条目组（成对出现，射击态 + 近战态，每组紧邻）：
+    1. **刺刀突刺组**：`itm_acw_enfield_1853` / `itm_acw_enfield_1853_bayonet_melee`、`itm_acw_springfield_1863` / `itm_acw_springfield_1863_bayonet_melee`、`itm_acw_colt_revolving_m` / `itm_acw_colt_revolving_bayonet_melee`、`itm_acw_lorenz` / `itm_acw_lorenz_bayonet_melee`、`itm_acw_whitworth` / `itm_acw_whitworth_bayonet_melee` 等共 12 组（24 条）；
+    2. **倒持枪托组**：`itm_acw_sharps_rifle` / `itm_acw_sharps_rifle_club`、`itm_acw_springfield_1842` / `itm_acw_springfield_1842_club` 等无刺刀长枪（10 组，20 条）。
+  - 锁死 `items_end` 常量，防止后续加枪打乱存档中物品 ID 与商人货架索引。
+- **3D 资源挂载**：
+  - 引入 ACW 专属网格资源（`springfield1842_club` 反置倒模网格、`springfield1861m` 刺刀套筒网格），在 `module.ini` 追加 `load_mod_resource = acw_bayonet_rifles`。
+
 ---
 
 ## 四、Phase 3：家系与外来机制整合（动词与玩法构建）
@@ -187,6 +198,19 @@ flowchart TD
 ### 3.5 吸收 1755 / ACW 步兵齐射与火炮物理
 1. **排枪多排齐射指令**：前排卧倒/蹲射、次排跪射、三排立射，轮流交替装弹与齐射。
 2. **加农炮野战架设与实心弹击飞**：实心炮弹沿地面跳跃弹射物理粒子与受击士兵击飞布娃娃。
+
+### 3.6 ACW 刺刀突刺与 X 键倒持枪托近战体系实装
+1. **X 键双形态原位无缝切换机制**：
+   - 射击形态附加 `itp_next_item_as_melee = 0x20000000` 属性，引擎自动将紧随其后的下一条目识别为近战形态，在战场按 `X` 键（`gk_toggle_weapon_mode`）原位瞬间完成换持。
+2. **刺刀突刺形态（Bayonet Melee）**：
+   - 武器属性定为双手长杆 `itp_type_polearm | itp_two_handed`，攻击动作绑定 `itcf_thrust_musket`（突刺）与 `itcf_overswing_spear`（下挑），格挡绑定长杆四向格挡 `itc_parry_polearm`。
+   - 伤害为高额穿刺（30~35 刺），对冲锋骑兵具有强力判定与马匹刺停效果。
+3. **倒持枪托砸击形态（Reverse-Grip Gunstock Melee）**：
+   - **倒模反向持枪网格**：采用 3D 反转网格（双手抓握枪管前端，将沉重的胡桃木枪托朝向敌人挥击），彻底呈现西部/内战影视中经典的“倒转步枪当大棒砸”硬核视觉。
+   - 动作绑定双手重击 `itcf_overswing_twohanded | itcf_slashright_twohanded | itcf_slashleft_twohanded`。
+   - 附加 `itp_can_knock_down`（高概率击倒）与纯钝击伤害（25~30 钝），专用于贴身肉搏敲晕敌人，与 3.4 节铁链苦役队收购战俘形成完美的抓俘虏经济闭环！
+4. **步兵近战战术 AI 联动**：
+   - 配合 3.5 节步兵齐射，当敌军骑兵或近战兵逼近至 5 米以内时，指令或 AI 自动切为刺刀/枪托肉搏态迎敌，彻底消除原版火枪兵被贴脸时“原地硬换弹等死”的致命弱点。
 
 ---
 
@@ -232,8 +256,8 @@ flowchart TD
 | 阶段 | 周期 | 核心验收指标（Milestones） | 产出物 |
 | :--- | :---: | :--- | :--- |
 | **Phase 1** | ✅ 已完工 | SSOT 反向同步（615 场景 / 1484 道具 / 347 菜单）；49 处扫帚笔误修复；合并 6 处防空指针与决斗防抢跑补丁；实装共用自由视角 `1866_freecam_*`；500 人战场配置编译落地 | 纯净无崩底座 |
-| **Phase 2** | 第 3~5 天 | 确定伪裸体全身护甲条目；原地替换 14 个动作槽；预留 40 个据点与 Slot 常量 | 骨架与槽位闭合 |
-| **Phase 3** | 第 6~12 天 | 转译标准语法；实装沙龙红灯区美分周收租；跑通 `mt_fucking` 多体位场景与苦役队收购 | 核心机制武器库 |
+| **Phase 2** | ✅ 已完工 | 确定伪裸体全身护甲条目；原地替换 14 个动作槽；预留 40 个据点与 Slot 常量；预留刺刀/倒持枪托步枪槽位并锁死 `items_end` | 骨架与槽位闭合 |
+| **Phase 3** | ✅ 已完工 | 转译标准语法；实装沙龙红灯区二楼体系与美分周收租；跑通 `mt_fucking` 多体位场景与真脱裤子剥离机制；实装 RLD 铁链苦役队收购战俘与 RCN 同伴队伍免扎营对话；跑通 ACW 刺刀突刺与 X 键倒持枪托砸击体系 | 核心机制武器库 |
 | **Phase 4** | 第 13~20 天 | 实装青楼情报站功能；三镖客主线串联火车/明轮/银行三大关卡；战败特殊分支跑通 | 完整可玩剧情版 |
 | **Phase 5** | 第 21~25 天 | 场景反哺落地；城镇红灯区差异化配乐；兵种装备与火器伤害数值平飞 | 发布候选版 (RC) |
 

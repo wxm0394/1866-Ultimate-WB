@@ -2800,4 +2800,41 @@ simple_triggers = [
     (jump_to_menu, "mnu_captivity_bounty_claimed_taken_prisoner"),
   ]),
 
+
+  # -------------------------------------------------------------------------
+  # Phase 3: Saloon Brothel Weekly Cents Economy Settlement (168 hours)
+  # -------------------------------------------------------------------------
+  (168,
+  [
+    (assign, ":total_profit_cents", 0),
+    (assign, ":total_brothels", 0),
+    (try_for_range, ":town_no", towns_begin, towns_end),
+      (party_slot_eq, ":town_no", slot_town_has_brothel, 1),
+      (val_add, ":total_brothels", 1),
+      (party_get_slot, ":num_workers", ":town_no", slot_town_brothel_num_workers),
+      (val_clamp, ":num_workers", 1, 15),
+      (party_get_slot, ":num_courtesans", ":town_no", slot_town_brothel_courtesans),
+      (val_clamp, ":num_courtesans", 0, 5),
+      # Regular prostitute = 500 cents ($5.00) / week
+      # Courtesan = 2000 cents ($20.00) / week
+      (store_mul, ":income", ":num_workers", 500),
+      (store_mul, ":courtesan_income", ":num_courtesans", 2000),
+      (val_add, ":income", ":courtesan_income"),
+      # Scaled with town prosperity (slot_town_prosperity = 41)
+      (party_get_slot, ":prosperity", ":town_no", 41),
+      (val_clamp, ":prosperity", 10, 100),
+      (val_mul, ":income", ":prosperity"),
+      (val_div, ":income", 50),
+      (party_set_slot, ":town_no", slot_town_brothel_income, ":income"),
+      (val_add, ":total_profit_cents", ":income"),
+    (try_end),
+    (try_begin),
+      (gt, ":total_profit_cents", 0),
+      (call_script, "script_troop_add_gold", "trp_player", ":total_profit_cents"),
+      (store_div, reg1, ":total_profit_cents", 100),
+      (store_mod, reg2, ":total_profit_cents", 100),
+      (assign, reg3, ":total_brothels"),
+      (display_message, "@[Saloon Brothels] Weekly dividend from your {reg3} establishments: ${reg1}.{reg2}", 0xFF22DD22),
+    (try_end),
+  ]),
 ]

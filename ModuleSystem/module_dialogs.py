@@ -7146,6 +7146,15 @@ dialogs = [
     []],
 
   [plyr|anyone, "american_chain_gang_talk",
+    [
+      (party_get_num_prisoners, reg0, "p_main_party"),
+      (gt, reg0, 0),
+    ],
+    "I've got some prisoners here you might be interested in putting to work on the line.",
+    "ransom_broker_sell_prisoners",
+    []],
+
+  [plyr|anyone, "american_chain_gang_talk",
     [],
     "No can do, boss. I'm setting these chain monkeys free.",
     "american_chain_gang_attack",
@@ -7174,6 +7183,15 @@ dialogs = [
     []],
 
   [plyr|anyone, "mexican_chain_gang_talk",
+    [
+      (party_get_num_prisoners, reg0, "p_main_party"),
+      (gt, reg0, 0),
+    ],
+    "I have prisoners here you might want for the state labor gangs.",
+    "ransom_broker_sell_prisoners",
+    []],
+
+  [plyr|anyone, "mexican_chain_gang_talk",
     [],
     "I don't think so, amigo. I'm taking these boys north of the border. Mexican law don't hold no water there.",
     "mexican_chain_gang_attack",
@@ -7190,6 +7208,185 @@ dialogs = [
   [party_tpl|pt_mexican_chain_gang, "mexican_chain_gang_attack",
     [],
     "Imbecile! You will hold no water too once we shoot you full of holes!",
+    "close_window",
+    []],
+
+  # -------------------------------------------------------------------------
+  # Phase 3: Saloon Madam, Entertainer & Courtesan Dialogues
+  # -------------------------------------------------------------------------
+  [anyone, "start",
+    [
+      (eq, "$g_talk_troop", "trp_brothel_madam"),
+    ],
+    "Welcome to the second floor, partner. I manage this parlor. Looking for company, or talking business?",
+    "madam_talk",
+    []],
+
+  [anyone, "madam_pretalk",
+    [],
+    "Anything else I can help you with, darling?",
+    "madam_talk",
+    []],
+
+  [plyr|anyone, "madam_talk",
+    [],
+    "Tell me about the accommodations and private rooms.",
+    "madam_services",
+    []],
+
+  [anyone, "madam_services",
+    [],
+    "We have comfortable suites upstairs where gentlemen and ladies can relax in full privacy with our saloon entertainers.",
+    "madam_pretalk",
+    []],
+
+  [plyr|anyone, "madam_talk",
+    [
+      (party_slot_eq, "$current_town", slot_town_has_brothel, 1),
+    ],
+    "Let us go over the parlor accounts and operations.",
+    "madam_manage",
+    [
+      (party_get_slot, reg1, "$current_town", slot_town_brothel_num_workers),
+      (party_get_slot, reg2, "$current_town", slot_town_brothel_security),
+      (party_get_slot, reg3, "$current_town", slot_town_brothel_income),
+      (store_div, reg4, reg3, 100),
+      (store_mod, reg5, reg3, 100),
+    ]],
+
+  [anyone, "madam_manage",
+    [],
+    "We currently have {reg1} girls on staff and security level {reg2}. Last weekly net revenue was ${reg4}.{reg5}.",
+    "madam_manage_options",
+    []],
+
+  [plyr|anyone, "madam_manage_options",
+    [
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", 10000),
+      (party_get_slot, ":workers", "$current_town", slot_town_brothel_num_workers),
+      (lt, ":workers", 12),
+    ],
+    "Recruit an additional saloon entertainer ($100).",
+    "madam_pretalk",
+    [
+      (call_script, "script_troop_add_gold", "trp_player", -10000),
+      (party_get_slot, ":workers", "$current_town", slot_town_brothel_num_workers),
+      (val_add, ":workers", 1),
+      (party_set_slot, "$current_town", slot_town_brothel_num_workers, ":workers"),
+      (display_message, "@You hired a new entertainer for the establishment.", 0xFF22DD22),
+    ]],
+
+  [plyr|anyone, "madam_manage_options",
+    [
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", 20000),
+      (party_get_slot, ":sec", "$current_town", slot_town_brothel_security),
+      (lt, ":sec", 5),
+    ],
+    "Hire more bouncers to improve parlor security ($200).",
+    "madam_pretalk",
+    [
+      (call_script, "script_troop_add_gold", "trp_player", -20000),
+      (party_get_slot, ":sec", "$current_town", slot_town_brothel_security),
+      (val_add, ":sec", 1),
+      (party_set_slot, "$current_town", slot_town_brothel_security, ":sec"),
+      (display_message, "@Security reinforced with hired guns.", 0xFF22DD22),
+    ]],
+
+  [plyr|anyone, "madam_manage_options",
+    [],
+    "That is all for the accounts today.",
+    "madam_pretalk",
+    []],
+
+  [plyr|anyone, "madam_talk",
+    [
+      (party_slot_eq, "$current_town", slot_town_has_brothel, 0),
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", 200000),
+    ],
+    "I would like to purchase the deed for this second-floor parlor ($2,000).",
+    "madam_pretalk",
+    [
+      (call_script, "script_troop_add_gold", "trp_player", -200000),
+      (party_set_slot, "$current_town", slot_town_has_brothel, 1),
+      (party_set_slot, "$current_town", slot_town_brothel_num_workers, 3),
+      (party_set_slot, "$current_town", slot_town_brothel_security, 1),
+      (display_message, "@You are now the proprietor of this saloon parlor!", 0xFF22DD22),
+    ]],
+
+  [plyr|anyone, "madam_talk",
+    [
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", 5000),
+      (neg|troop_has_item_equipped, "trp_player", "itm_strapon"),
+    ],
+    "Do you have any private leather accessories for sale? ($50)",
+    "madam_pretalk",
+    [
+      (call_script, "script_troop_add_gold", "trp_player", -5000),
+      (troop_add_item, "trp_player", "itm_strapon"),
+      (display_message, "@Acquired private accessory.", 0xFFFFAA00),
+    ]],
+
+  [plyr|anyone, "madam_talk",
+    [],
+    "I must be going now. Farewell.",
+    "close_window",
+    []],
+
+  [anyone, "start",
+    [
+      (eq, "$g_talk_troop", "trp_prostitute"),
+    ],
+    "Howdy, stranger. Looking to step upstairs for some company? It is just $1 for a private session.",
+    "prostitute_talk",
+    []],
+
+  [plyr|anyone, "prostitute_talk",
+    [
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", 100),
+    ],
+    "Let us head up to the room ($1).",
+    "close_window",
+    [
+      (call_script, "script_troop_add_gold", "trp_player", -100),
+      (call_script, "script_get_town_room_scene", "$current_town"),
+      (call_script, "script_start_fucking", reg0, 0, "trp_prostitute"),
+    ]],
+
+  [plyr|anyone, "prostitute_talk",
+    [],
+    "Not right now, thanks.",
+    "close_window",
+    []],
+
+  [anyone, "start",
+    [
+      (eq, "$g_talk_troop", "trp_courtesan"),
+    ],
+    "Good evening. If you desire refinement and an exclusive suite, my rate is $5.",
+    "courtesan_talk",
+    []],
+
+  [plyr|anyone, "courtesan_talk",
+    [
+      (store_troop_gold, ":gold", "trp_player"),
+      (ge, ":gold", 500),
+    ],
+    "I would be delighted. Let us retire to your suite ($5).",
+    "close_window",
+    [
+      (call_script, "script_troop_add_gold", "trp_player", -500),
+      (call_script, "script_get_town_room_scene", "$current_town"),
+      (call_script, "script_start_fucking", reg0, 1, "trp_courtesan"),
+    ]],
+
+  [plyr|anyone, "courtesan_talk",
+    [],
+    "Another time, perhaps.",
     "close_window",
     []],
 
@@ -24910,6 +25107,169 @@ dialogs = [
     [
       (encounter_attack),
     ]],
+
+  # =========================================================================
+  # Phase 4: Abigail Epic Narrative Dialog System
+  # =========================================================================
+  [anyone, "start",
+    [
+      (eq, "$g_talk_troop", "trp_abigail"),
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (eq, ":stage", 0),
+    ],
+    "Thank heavens you arrived! Those bloodthirsty outlaws were going to torture me to death. I am Abigail... My late husband was a Confederate quartermaster. Please, you must help me get out of here!",
+    "abigail_intro",
+    []],
+
+  [plyr, "abigail_intro",
+    [],
+    "You are safe now, Abigail. What were those men after?",
+    "abigail_intro_2",
+    []],
+
+  [anyone, "abigail_intro_2",
+    [],
+    "They were hunting for the lost Confederate Gold Bonds, hidden before the massacre at the ghost town of Tull! Here... take this cipher map. With your strength and my guidance, we can recover what belongs to us.",
+    "abigail_talk_hub",
+    [
+      (troop_set_slot, "trp_abigail", slot_troop_abigail_stage, 1),
+      (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, 25),
+      (call_script, "script_start_quest", "qst_tull_secret", "trp_abigail"),
+    ]],
+
+  [anyone, "start",
+    [
+      (eq, "$g_talk_troop", "trp_abigail"),
+    ],
+    "It is always a comfort to see you, darling. What do you need from me?",
+    "abigail_talk_hub",
+    []],
+
+  [plyr, "abigail_talk_hub",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (ge, ":stage", 2),
+    ],
+    "The night is young, Abigail. Will you join me upstairs in the private room?",
+    "abigail_intimate_confirm",
+    []],
+
+  [plyr, "abigail_talk_hub",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (ge, ":stage", 5),
+      (troop_slot_eq, "trp_abigail", slot_troop_abigail_role, 0),
+    ],
+    "The frontier is dangerous, Abigail, and I want you at my side. Will you ride with my party as my companion?",
+    "abigail_recruit_confirm",
+    []],
+
+  [plyr, "abigail_talk_hub",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (ge, ":stage", 5),
+      (party_slot_eq, "$current_town", slot_town_has_brothel, 1),
+      (troop_slot_eq, "trp_abigail", slot_troop_abigail_role, 0),
+    ],
+    "I want you to manage my salon and spy network in this town as head madam.",
+    "abigail_manager_confirm",
+    []],
+
+  [plyr, "abigail_talk_hub",
+    [],
+    "Tell me about the next step in our gold investigation.",
+    "abigail_quest_guidance",
+    []],
+
+  [plyr, "abigail_talk_hub",
+    [],
+    "I must go now, Abigail. Stay safe.",
+    "close_window",
+    []],
+
+  [anyone, "abigail_intimate_confirm",
+    [],
+    "I thought you'd never ask... Let us leave the noise of the frontier behind us for tonight.",
+    "abigail_intimate_go",
+    []],
+
+  [plyr, "abigail_intimate_go",
+    [],
+    "[Lead Abigail upstairs to the luxurious private room]",
+    "close_window",
+    [
+      (troop_get_slot, ":aff", "trp_abigail", slot_troop_abigail_affection),
+      (val_add, ":aff", 5),
+      (val_min, ":aff", 100),
+      (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, ":aff"),
+      (troop_get_slot, ":cnt", "trp_abigail", slot_troop_abigail_intimate_count),
+      (val_add, ":cnt", 1),
+      (troop_set_slot, "trp_abigail", slot_troop_abigail_intimate_count, ":cnt"),
+      (call_script, "script_get_town_room_scene", "$current_town"),
+      (call_script, "script_start_fucking", reg0, 1, "trp_abigail"),
+    ]],
+
+  [anyone, "abigail_recruit_confirm",
+    [],
+    "With all my heart! I would follow you into hell and back. My revolver and my life are yours.",
+    "close_window",
+    [
+      (party_add_members, "p_main_party", "trp_abigail", 1),
+      (troop_set_slot, "trp_abigail", slot_troop_abigail_role, 1),
+      (display_message, "@Abigail has joined your party as a legendary companion!", 0x00FF44),
+    ]],
+
+  [anyone, "abigail_manager_confirm",
+    [],
+    "A splendid idea! No secret in this territory will escape my ears, and your salon profits will double under my watch.",
+    "close_window",
+    [
+      (troop_set_slot, "trp_abigail", slot_troop_abigail_role, 2),
+      (party_set_slot, "$current_town", slot_town_brothel_intel_network, 5),
+      (display_message, "@Abigail is now managing the salon and intelligence network in this town!", 0x00FF44),
+    ]],
+
+  [anyone, "abigail_quest_guidance",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (eq, ":stage", 1),
+    ],
+    "We must head to the ruins of Tull (scn_tull) to recover the Confederate Gold Bond matrix. Check your Camp Expeditions menu when you are ready.",
+    "abigail_talk_hub",
+    []],
+
+  [anyone, "abigail_quest_guidance",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (eq, ":stage", 2),
+    ],
+    "Tycoon Vance is throwing a lavish masquerade on the Mississippi Queen paddle steamer (scn_steamboat). We must board and seize the cipher key.",
+    "abigail_talk_hub",
+    []],
+
+  [anyone, "abigail_quest_guidance",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (eq, ":stage", 3),
+    ],
+    "The Federal Gold & Gatling Express will cross Red Rock Canyon (scn_train_heist). We must ambush the train and secure the bullion car.",
+    "abigail_talk_hub",
+    []],
+
+  [anyone, "abigail_quest_guidance",
+    [
+      (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+      (eq, ":stage", 4),
+    ],
+    "Colonel Mortimer and his remnants have retreated to the massive Sad Hill Cemetery (scn_graveyard_1). It's time for the final reckoning.",
+    "abigail_talk_hub",
+    []],
+
+  [anyone, "abigail_quest_guidance",
+    [],
+    "The frontier gold is ours, darling. Now we write our own destiny together.",
+    "abigail_talk_hub",
+    []],
 
   [plyr|anyone, "free",
     [

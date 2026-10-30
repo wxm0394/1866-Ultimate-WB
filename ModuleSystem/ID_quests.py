@@ -49,7 +49,12 @@ qst_train_peasants_against_bandits = 47
 qst_eliminate_bandits_infesting_village = 48
 qst_join_faction = 49
 qst_rebel_against_kingdom = 50
-qst_quests_end = 51
+qst_abigail_rescue = 51
+qst_tull_secret = 52
+qst_steamboat_gambit = 53
+qst_train_heist_ambush = 54
+qst_sad_hill_cemetery = 55
+qst_quests_end = 56
 qsttag_billy_barrett = 504403158265495552
 qsttag_Cottonwood_outlaws = 504403158265495553
 qsttag_graveyard_duel = 504403158265495554
@@ -101,6 +106,11 @@ qsttag_train_peasants_against_bandits = 504403158265495599
 qsttag_eliminate_bandits_infesting_village = 504403158265495600
 qsttag_join_faction = 504403158265495601
 qsttag_rebel_against_kingdom = 504403158265495602
-qsttag_quests_end = 504403158265495603
+qsttag_abigail_rescue = 504403158265495603
+qsttag_tull_secret = 504403158265495604
+qsttag_steamboat_gambit = 504403158265495605
+qsttag_train_heist_ambush = 504403158265495606
+qsttag_sad_hill_cemetery = 504403158265495607
+qsttag_quests_end = 504403158265495608
 
 

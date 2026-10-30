@@ -2100,12 +2100,46 @@ troops = [
   ["cstm_items_arrays_end", "Items End", "Items End", tf_hero|tf_inactive, 0, 0, fac_commoners, [], 0, 0, 0, 0, 0],
 
   ["abigail", "Abigail", "Abigail", tf_beauty_woman|tf_hero|tf_unmoveable_in_party_window|tf_guarantee_armor|tf_guarantee_boots, scn_town_17_center|entry(1), 0, fac_commoners,
-   [itm_woman_rich_dress_1, itm_leather_boots],
-   strength(10)|agility(10)|intellect(10)|charisma(10)|level(10), wp(80), 0,
+   [itm_woman_rich_dress_1, itm_leather_boots, itm_colt_navy_61, itm_cartridges_0],
+   strength(14)|agility(16)|intellect(16)|charisma(18)|level(20), wp(140), 0,
    (1 << 192) | (3584 << 128),
    (1056976901 << 192) | (4077 << 128)],
 
+  # Phase 4: Epic Quest Syndicate Bosses
+  ["quest_outlaw_boss", "Rattlesnake Jake", "Rattlesnake Jake", tf_american_settler|tf_hero|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_ranged, 0, 0, fac_outlaws,
+   [itm_cowboy_shirt_c, itm_leather_boots_spur, itm_hat_brown, itm_coachgun, itm_cartridges_bolts_0, itm_bowie],
+   strength(18)|agility(16)|intellect(12)|charisma(14)|level(24), wp(160), 0,
+   0x0000000000000001000000000000000000000000001c00000000000000000000, 0x00000003bf00a0067ff7fbffefff6dff00000000001f6dbf0000000000000000],
 
+  ["quest_steamboat_boss", "Tycoon Vance", "Tycoon Vance", tf_american_settler|tf_hero|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_ranged, 0, 0, fac_outlaws,
+   [itm_frock_a, itm_black_boots, itm_top_hat_black, itm_remington_deringer, itm_cartridges_0, itm_swordcane],
+   strength(16)|agility(15)|intellect(18)|charisma(16)|level(25), wp(150), 0,
+   0x0000000000000001000000000000000000000000001c00000000000000000000, 0x00000003bf00a0067ff7fbffefff6dff00000000001f6dbf0000000000000000],
+
+  ["quest_cemetery_boss", "Colonel Mortimer", "Colonel Mortimer", tf_american_settler|tf_hero|tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_helmet|tf_guarantee_ranged, 0, 0, fac_outlaws,
+   [itm_csa_uniform_a, itm_steel_toed_boots, itm_csa_hat_a, itm_winchester_rifle, itm_cartridges_bolts_0, itm_colt_navy_61],
+   strength(20)|agility(18)|intellect(16)|charisma(16)|level(30), wp(220), 0,
+   0x0000000000000001000000000000000000000000001c00000000000000000000, 0x00000003bf00a0067ff7fbffefff6dff00000000001f6dbf0000000000000000],
+
+  # Phase 2: Brothel & Scene Camera Troops
+  ["brothel_madam", "Madam", "Madam", tf_american_woman|tf_hero|tf_randomize_face, 0, 0, fac_commoners,
+   [itm_woman_rich_dress_1, itm_leather_boots],
+   def_attrib|level(2), wp(20), 0,
+   0x0000000000000001000000000000000000000000001c00000000000000000000, 0x00000003bf00a0067ff7fbffefff6dff00000000001f6dbf0000000000000000],
+
+  ["prostitute", "Prostitute", "Prostitutes", tf_american_woman|tf_guarantee_armor|tf_guarantee_boots, 0, 0, fac_commoners,
+   [itm_dress, itm_leather_boots],
+   def_attrib|level(2), wp(20), 0,
+   0x0000000000000001000000000000000000000000001c00000000000000000000, 0x00000003bf00a0067ff7fbffefff6dff00000000001f6dbf0000000000000000],
+
+  ["courtesan", "Courtesan", "Courtesans", tf_beauty_woman|tf_guarantee_boots|tf_guarantee_armor, 0, 0, fac_commoners,
+   [itm_woman_rich_dress_1, itm_leather_boots],
+   def_attrib|level(5), wp(30), 0,
+   (1 << 192) | (3584 << 128), (1056976901 << 192) | (4077 << 128)],
+
+  ["sex_cam_dummy", "Camera Dummy", "Camera Dummy", tf_hero|tf_inactive, 0, 0, fac_commoners,
+   [],
+   def_attrib|level(1), wp(0), 0, 0, 0],
 ]
 upgrade2(troops,"recruit","infantry_recruit","cavalry_recruit")
 upgrade2(troops,"cavalry_recruit","light_scout","dragoon")

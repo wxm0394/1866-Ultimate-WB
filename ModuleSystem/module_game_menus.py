@@ -2509,6 +2509,30 @@ game_menus = [
     "none",
     [],
     [
+      ("mod_options",
+      [],
+      "Mod Options & Content Settings.",
+      [
+        (jump_to_menu, "mnu_mod_options"),
+      ]
+      ),
+
+      ("camp_epic_quests",
+      [],
+      "Frontier Legends & Story Expeditions.",
+      [
+        (jump_to_menu, "mnu_epic_quest_adventures"),
+      ]
+      ),
+
+      ("camp_talk_companion",
+      [],
+      "Talk to a companion.",
+      [
+        (jump_to_menu, "mnu_talk_to_companion"),
+      ]
+      ),
+
       ("kingdom_options",
       [],
       "Access_Kingdom_Options.",
@@ -9142,6 +9166,18 @@ game_menus = [
       ]
 ,
       "Hand_over_your_weapons_and_step_in."
+      ),
+
+      ("town_brothel",
+      [
+        (party_slot_eq, "$current_town", 0, 3),
+        (this_or_next|eq, "$entry_to_town_forbidden", 0),
+        (eq, "$sneaked_into_town", 1),
+      ],
+      "Visit the saloon second-floor brothel.",
+      [
+        (jump_to_menu, "mnu_town_brothel"),
+      ]
       ),
 
       ("town_castle_2",
@@ -23119,5 +23155,474 @@ game_menus = [
         (jump_to_menu, "mnu_acw_castles_list"),
       ]),
    ]
+  ),
+
+  # -------------------------------------------------------------------------
+  # Phase 3: Saloon Brothel & Companion / Option Menus
+  # -------------------------------------------------------------------------
+  (
+    "town_brothel", 0,
+    "You ascend the stairs to the saloon second floor. A long hallway with red-tinted lamps and velvet drapes leads to private guest rooms. Madam oversees the parlor, while saloon girls and courtesans welcome guests.",
+    "none",
+    [
+      (try_begin),
+        (party_slot_eq, "$current_town", slot_town_has_brothel, 1),
+        (party_get_slot, reg1, "$current_town", slot_town_brothel_num_workers),
+        (party_get_slot, reg2, "$current_town", slot_town_brothel_security),
+        (str_store_string, s1, "@You are the deed holder of this establishment ({reg1} girls, security lvl {reg2})."),
+      (else_try),
+        (str_store_string, s1, "@This parlor is privately managed by the Madam."),
+      (try_end),
+    ],
+    [
+      ("brothel_prostitute",
+      [
+        (store_troop_gold, ":gold", "trp_player"),
+        (ge, ":gold", 100),
+      ],
+      "Spend private time with a saloon entertainer ($1 / 100 cents).",
+      [
+        (jump_to_menu, "mnu_town_brothel_position_prostitute"),
+      ]),
+
+      ("brothel_courtesan",
+      [
+        (store_troop_gold, ":gold", "trp_player"),
+        (ge, ":gold", 500),
+      ],
+      "Engage the luxury suite of a high-class courtesan ($5 / 500 cents).",
+      [
+        (jump_to_menu, "mnu_town_brothel_position_courtesan"),
+      ]),
+
+      ("brothel_talk_madam",
+      [],
+      "Speak with the Madam.",
+      [
+        (change_screen_map_conversation, "trp_brothel_madam"),
+      ]),
+
+      ("brothel_manage",
+      [
+        (party_slot_eq, "$current_town", slot_town_has_brothel, 1),
+      ],
+      "Manage this establishment.",
+      [
+        (jump_to_menu, "mnu_town_brothel_manage"),
+      ]),
+
+      ("brothel_buy",
+      [
+        (party_slot_eq, "$current_town", slot_town_has_brothel, 0),
+        (store_troop_gold, ":gold", "trp_player"),
+        (ge, ":gold", 200000),
+      ],
+      "Purchase the saloon brothel deed ($2,000).",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -200000),
+        (party_set_slot, "$current_town", slot_town_has_brothel, 1),
+        (party_set_slot, "$current_town", slot_town_brothel_num_workers, 3),
+        (party_set_slot, "$current_town", slot_town_brothel_security, 1),
+        (display_message, "@You bought the saloon brothel!", 0xFF22DD22),
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+
+      ("brothel_leave",
+      [],
+      "Return downstairs to the saloon.",
+      [
+        (jump_to_menu, "mnu_town"),
+      ]),
+    ]
+  ),
+
+  (
+    "town_brothel_position_prostitute", 0,
+    "The saloon entertainer invites you into the bedroom. Choose your preferred encounter style:",
+    "none",
+    [],
+    [
+      ("pos_0", [], "Cowgirl / On Top (女上位)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -100),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 0, "trp_prostitute"),
+      ]),
+
+      ("pos_1", [], "Missionary / Classic (传教士)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -100),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 1, "trp_prostitute"),
+      ]),
+
+      ("pos_2", [], "From Behind / Doggy (后入式)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -100),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 2, "trp_prostitute"),
+      ]),
+
+      ("pos_3", [], "Intimate Oral (口角温存)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -100),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 3, "trp_prostitute"),
+      ]),
+
+      ("pos_4", [], "Private Dance & Climax (私密艳舞与激情)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -100),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 4, "trp_prostitute"),
+      ]),
+
+      ("pos_back", [], "Change your mind and step back.",
+      [
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+    ]
+  ),
+
+  (
+    "town_brothel_position_courtesan", 0,
+    "The courtesan leads you into a plush velvet suite with fine wine and candlelight. Choose your encounter style:",
+    "none",
+    [],
+    [
+      ("cpos_0", [], "Cowgirl / On Top (女上位)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -500),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 0, "trp_courtesan"),
+      ]),
+
+      ("cpos_1", [], "Missionary / Classic (传教士)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -500),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 1, "trp_courtesan"),
+      ]),
+
+      ("cpos_2", [], "From Behind / Doggy (后入式)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -500),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 2, "trp_courtesan"),
+      ]),
+
+      ("cpos_3", [], "Intimate Oral (口角温存)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -500),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 3, "trp_courtesan"),
+      ]),
+
+      ("cpos_4", [], "Private Dance & Climax (私密艳舞与激情)",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -500),
+        (call_script, "script_get_town_room_scene", "$current_town"),
+        (call_script, "script_start_fucking", reg0, 4, "trp_courtesan"),
+      ]),
+
+      ("cpos_back", [], "Change your mind and step back.",
+      [
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+    ]
+  ),
+
+  (
+    "town_brothel_manage", 0,
+    "Establishment Management - {s2}^Staff: {reg1} girls^Security Level: {reg2}/5^Estimated Weekly Revenue: ${reg4}.{reg5}",
+    "none",
+    [
+      (str_store_party_name, s2, "$current_town"),
+      (party_get_slot, reg1, "$current_town", slot_town_brothel_num_workers),
+      (party_get_slot, reg2, "$current_town", slot_town_brothel_security),
+      (store_mul, ":base_inc", reg1, 500),
+      (party_get_slot, ":prosp", "$current_town", 41),
+      (val_clamp, ":prosp", 10, 100),
+      (val_mul, ":base_inc", ":prosp"),
+      (val_div, ":base_inc", 50),
+      (store_div, reg4, ":base_inc", 100),
+      (store_mod, reg5, ":base_inc", 100),
+    ],
+    [
+      ("manage_hire_girl",
+      [
+        (store_troop_gold, ":gold", "trp_player"),
+        (ge, ":gold", 10000),
+        (party_get_slot, ":w", "$current_town", slot_town_brothel_num_workers),
+        (lt, ":w", 12),
+      ],
+      "Hire an additional saloon entertainer ($100).",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -10000),
+        (party_get_slot, ":w", "$current_town", slot_town_brothel_num_workers),
+        (val_add, ":w", 1),
+        (party_set_slot, "$current_town", slot_town_brothel_num_workers, ":w"),
+        (display_message, "@Hired new entertainer.", 0xFF22DD22),
+        (jump_to_menu, "mnu_town_brothel_manage"),
+      ]),
+
+      ("manage_fire_girl",
+      [
+        (party_get_slot, ":w", "$current_town", slot_town_brothel_num_workers),
+        (gt, ":w", 1),
+      ],
+      "Dismiss one girl from staff.",
+      [
+        (party_get_slot, ":w", "$current_town", slot_town_brothel_num_workers),
+        (val_sub, ":w", 1),
+        (party_set_slot, "$current_town", slot_town_brothel_num_workers, ":w"),
+        (display_message, "@Dismissed one entertainer.", 0xFFFFAA00),
+        (jump_to_menu, "mnu_town_brothel_manage"),
+      ]),
+
+      ("manage_upgrade_sec",
+      [
+        (store_troop_gold, ":gold", "trp_player"),
+        (ge, ":gold", 20000),
+        (party_get_slot, ":sec", "$current_town", slot_town_brothel_security),
+        (lt, ":sec", 5),
+      ],
+      "Hire more bouncers to raise parlor security ($200).",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", -20000),
+        (party_get_slot, ":sec", "$current_town", slot_town_brothel_security),
+        (val_add, ":sec", 1),
+        (party_set_slot, "$current_town", slot_town_brothel_security, ":sec"),
+        (display_message, "@Security enhanced.", 0xFF22DD22),
+        (jump_to_menu, "mnu_town_brothel_manage"),
+      ]),
+
+      ("manage_sell_brothel",
+      [],
+      "Sell parlor ownership deed back to local syndicate ($1,500).",
+      [
+        (call_script, "script_troop_add_gold", "trp_player", 150000),
+        (party_set_slot, "$current_town", slot_town_has_brothel, 0),
+        (display_message, "@You sold the establishment deed for $1,500.", 0xFF22DD22),
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+
+      ("manage_back",
+      [],
+      "Return to parlor hall.",
+      [
+        (jump_to_menu, "mnu_town_brothel"),
+      ]),
+    ]
+  ),
+
+  (
+    "mod_options", 0,
+    "Mod Configuration & Options:^Sexual / Intimate Content Level: {s1}",
+    "none",
+    [
+      (try_begin),
+        (eq, "$g_sexual_content", 0),
+        (str_store_string, s1, "@[Off] (Text only, fade-to-black)"),
+      (else_try),
+        (eq, "$g_sexual_content", 1),
+        (str_store_string, s1, "@[Soft] (Nude without explicit anatomy)"),
+      (else_try),
+        (str_store_string, s1, "@[Full R18] (Fully uncensored with explicit anatomy)"),
+      (try_end),
+    ],
+    [
+      ("opt_toggle_content",
+      [],
+      "Toggle Content Level (Click to cycle 0 -> 1 -> 2 -> 0).",
+      [
+        (val_add, "$g_sexual_content", 1),
+        (try_begin),
+          (gt, "$g_sexual_content", 2),
+          (assign, "$g_sexual_content", 0),
+        (try_end),
+        (jump_to_menu, "mnu_mod_options"),
+      ]),
+
+      ("opt_back",
+      [],
+      "Back to camp actions.",
+      [
+        (jump_to_menu, "mnu_camp_action"),
+      ]),
+    ]
+  ),
+
+  (
+    "talk_to_companion", 0,
+    "Select a companion in your party to speak with:",
+    "none",
+    [],
+    [
+      ("talk_c_1", [(main_party_has_troop, "trp_npc1")], "Talk to John 'Doc' Holliday", [(change_screen_map_conversation, "trp_npc1")]),
+      ("talk_c_2", [(main_party_has_troop, "trp_npc2")], "Talk to Morgan Earp", [(change_screen_map_conversation, "trp_npc2")]),
+      ("talk_c_3", [(main_party_has_troop, "trp_npc3")], "Talk to Virgil Earp", [(change_screen_map_conversation, "trp_npc3")]),
+      ("talk_c_4", [(main_party_has_troop, "trp_npc4")], "Talk to Wyatt Earp", [(change_screen_map_conversation, "trp_npc4")]),
+      ("talk_c_5", [(main_party_has_troop, "trp_npc5")], "Talk to Bat Masterson", [(change_screen_map_conversation, "trp_npc5")]),
+      ("talk_c_6", [(main_party_has_troop, "trp_npc6")], "Talk to Charlie Bassett", [(change_screen_map_conversation, "trp_npc6")]),
+      ("talk_c_7", [(main_party_has_troop, "trp_npc7")], "Talk to Luke Short", [(change_screen_map_conversation, "trp_npc7")]),
+      ("talk_c_8", [(main_party_has_troop, "trp_npc8")], "Talk to Bill Tilghman", [(change_screen_map_conversation, "trp_npc8")]),
+      ("talk_c_9", [(main_party_has_troop, "trp_npc9")], "Talk to Heck Thomas", [(change_screen_map_conversation, "trp_npc9")]),
+      ("talk_c_10", [(main_party_has_troop, "trp_npc10")], "Talk to Chris Madsen", [(change_screen_map_conversation, "trp_npc10")]),
+      ("talk_c_11", [(main_party_has_troop, "trp_npc11")], "Talk to Pat Garrett", [(change_screen_map_conversation, "trp_npc11")]),
+      ("talk_c_12", [(main_party_has_troop, "trp_npc12")], "Talk to Wild Bill Hickok", [(change_screen_map_conversation, "trp_npc12")]),
+      ("talk_c_13", [(main_party_has_troop, "trp_npc13")], "Talk to Calamity Jane", [(change_screen_map_conversation, "trp_npc13")]),
+      ("talk_c_14", [(main_party_has_troop, "trp_npc14")], "Talk to Buffalo Bill Cody", [(change_screen_map_conversation, "trp_npc14")]),
+      ("talk_c_15", [(main_party_has_troop, "trp_npc15")], "Talk to Texas Jack Omohundro", [(change_screen_map_conversation, "trp_npc15")]),
+      ("talk_c_16", [(main_party_has_troop, "trp_npc16")], "Talk to Annie Oakley", [(change_screen_map_conversation, "trp_npc16")]),
+      ("talk_c_abigail", [(main_party_has_troop, "trp_abigail")], "Talk to Abigail", [(change_screen_map_conversation, "trp_abigail")]),
+      ("talk_c_back", [], "Return to camp.", [(jump_to_menu, "mnu_camp_action")]),
+    ]
+  ),
+
+  (
+    "epic_quest_adventures", 0,
+    "The frontier holds dark secrets and lost treasures. Choose your expedition destination:",
+    "none",
+    [],
+    [
+      ("act_ghost_town",
+      [
+        (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+        (eq, ":stage", 0),
+      ],
+      "Assault the Ghost Town plaza to rescue Abigail from the Rattlesnake Gang (scn_town_17_center).",
+      [
+        (call_script, "script_start_epic_quest_battle", "scn_town_17_center", 1),
+      ]),
+
+      ("act_tull_ruins",
+      [
+        (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+        (eq, ":stage", 1),
+      ],
+      "Investigate the massacre ruins of Tull to retrieve the Confederate Gold Bond matrix (scn_tull).",
+      [
+        (call_script, "script_start_epic_quest_battle", "scn_tull", 2),
+      ]),
+
+      ("act_steamboat",
+      [
+        (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+        (eq, ":stage", 2),
+      ],
+      "Infiltrate the luxury paddle steamer 'Mississippi Queen' and confront Tycoon Vance (scn_steamboat).",
+      [
+        (call_script, "script_start_epic_quest_battle", "scn_steamboat", 3),
+      ]),
+
+      ("act_train_heist",
+      [
+        (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+        (eq, ":stage", 3),
+      ],
+      "Ambush the Federal Gold & Gatling Express in Red Rock Canyon (scn_train_heist).",
+      [
+        (call_script, "script_start_epic_quest_battle", "scn_train_heist", 4),
+      ]),
+
+      ("act_graveyard",
+      [
+        (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+        (eq, ":stage", 4),
+      ],
+      "Confront the remnants of the syndicate at Sad Hill Graveyard in the final shootout (scn_graveyard_1).",
+      [
+        (call_script, "script_start_epic_quest_battle", "scn_graveyard_1", 5),
+      ]),
+
+      ("act_completed_review",
+      [
+        (troop_get_slot, ":stage", "trp_abigail", slot_troop_abigail_stage),
+        (ge, ":stage", 5),
+      ],
+      "All major frontier expeditions have been conquered with Abigail.",
+      [
+        (display_message, "@You and Abigail have uncovered the greatest treasure on the frontier.", 0x00FF44),
+      ]),
+
+      ("act_back", [], "Return.", [(jump_to_menu, "mnu_camp_action")]),
+    ]
+  ),
+
+  (
+    "quest_battle_victory", 0,
+    "{s1}",
+    "none",
+    [
+      (try_begin),
+        (eq, "$g_quest_battle_won", 1),
+        (try_begin),
+          (eq, "$g_current_quest_stage", 1),
+          (str_store_string, s1, "@Victory! The Rattlesnake outlaws have been slain! Abigail falls into your arms in relief, thanking you for saving her life. She hands you a bloodstained parchment revealing the secret Confederate Gold Matrix buried in Tull ruins! (Gained 5,000 cents & 25 Abigail affection)"),
+          (troop_add_gold, "trp_player", 5000),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_stage, 1),
+          (troop_get_slot, ":aff", "trp_abigail", slot_troop_abigail_affection),
+          (val_add, ":aff", 25),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, ":aff"),
+          (call_script, "script_succeed_quest", "qst_abigail_rescue"),
+          (call_script, "script_start_quest", "qst_tull_secret", "trp_abigail"),
+        (else_try),
+          (eq, "$g_current_quest_stage", 2),
+          (str_store_string, s1, "@Victory! You swept the Tull ruins clear of scavengers and unearthed the Gold Matrix cylinder! Back at the saloon, Abigail gazes at you with deep affection and invites you to her private quarters upstairs! (Gained 10,000 cents & 25 Abigail affection)"),
+          (troop_add_gold, "trp_player", 10000),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_stage, 2),
+          (troop_get_slot, ":aff", "trp_abigail", slot_troop_abigail_affection),
+          (val_add, ":aff", 25),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, ":aff"),
+          (call_script, "script_succeed_quest", "qst_tull_secret"),
+          (call_script, "script_start_quest", "qst_steamboat_gambit", "trp_abigail"),
+        (else_try),
+          (eq, "$g_current_quest_stage", 3),
+          (str_store_string, s1, "@Victory! Tycoon Vance and his thugs lie dead across the paddle steamer deck! You claimed the master gold vault key and train timetables. You and Abigail retreat to the luxury stateroom for an unforgettable night! (Gained 20,000 cents & 25 Abigail affection)"),
+          (troop_add_gold, "trp_player", 20000),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_stage, 3),
+          (troop_get_slot, ":aff", "trp_abigail", slot_troop_abigail_affection),
+          (val_add, ":aff", 25),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, ":aff"),
+          (call_script, "script_succeed_quest", "qst_steamboat_gambit"),
+          (call_script, "script_start_quest", "qst_train_heist_ambush", "trp_abigail"),
+        (else_try),
+          (eq, "$g_current_quest_stage", 4),
+          (str_store_string, s1, "@Victory! The ambush at Red Rock Canyon was a resounding triumph! The Federal bullion cars were cracked open and the gold convoy escorted to safety! (Gained 30,000 cents & 25 Abigail affection)"),
+          (troop_add_gold, "trp_player", 30000),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_stage, 4),
+          (troop_get_slot, ":aff", "trp_abigail", slot_troop_abigail_affection),
+          (val_add, ":aff", 25),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, ":aff"),
+          (call_script, "script_succeed_quest", "qst_train_heist_ambush"),
+          (call_script, "script_start_quest", "qst_sad_hill_cemetery", "trp_abigail"),
+        (else_try),
+          (eq, "$g_current_quest_stage", 5),
+          (str_store_string, s1, "@Victory! Colonel Mortimer has fallen in the circular cemetery standoff! You and Abigail dug up the legendary stash containing 100,000 cents! Abigail has sworn her eternal loyalty to you! (Gained 100,000 cents & max affection)"),
+          (troop_add_gold, "trp_player", 100000),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_stage, 5),
+          (troop_set_slot, "trp_abigail", slot_troop_abigail_affection, 100),
+          (call_script, "script_succeed_quest", "qst_sad_hill_cemetery"),
+        (try_end),
+      (else_try),
+        (str_store_string, s1, "@You were forced to retreat from the firefight. Tend your wounds and try again when you are prepared."),
+      (try_end),
+    ],
+    [
+      ("vic_talk_abigail",
+      [
+        (eq, "$g_quest_battle_won", 1),
+      ],
+      "Speak with Abigail.",
+      [
+        (change_screen_map_conversation, "trp_abigail"),
+      ]),
+
+      ("vic_leave", [], "Continue your journey.",
+      [
+        (change_screen_return),
+      ]),
+    ]
   ),
 ]
