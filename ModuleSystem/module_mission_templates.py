@@ -225,10 +225,32 @@ common_wagon_fort_reset_trigger = (
     [
       (assign, "$g_fanning_mode", 0),
       (assign, "$g_dynamite_fuse_timer", 0),
+      (assign, "$g_infantry_square_active", 0),
       (try_begin),
         (neq, "$g_wagon_fort_active", 1),
         (assign, "$g_wagon_fort_active", 0),
       (try_end),
+    ])
+
+# ---------------------------------------------------------
+# Phase 6+: Infantry Square Tactics (J-Key Toggle & Anti-Cav Tick)
+# ---------------------------------------------------------
+common_infantry_square_trigger = (
+    0, 0, 0,
+    [
+      (key_clicked, key_j),
+    ],
+    [
+      (call_script, "script_cf_toggle_infantry_square"),
+    ])
+
+common_infantry_square_tick_trigger = (
+    0.3, 0, 0,
+    [
+      (eq, "$g_infantry_square_active", 1),
+    ],
+    [
+      (call_script, "script_cf_infantry_square_anti_cavalry_tick"),
     ])
 
 # ---------------------------------------------------------
@@ -6350,6 +6372,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -7000,6 +7024,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -7670,6 +7696,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -8342,6 +8370,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -9020,6 +9050,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -9667,6 +9699,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -10359,6 +10393,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -10983,6 +11019,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -11747,6 +11785,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -12598,6 +12638,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -13328,6 +13370,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -14093,6 +14137,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -14862,6 +14908,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -15637,6 +15685,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -16412,6 +16462,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -17328,6 +17380,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -28940,6 +28994,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -29749,6 +29805,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -30507,6 +30565,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -31282,6 +31342,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -32185,6 +32247,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -33122,6 +33186,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     common_horse_knockdown_trigger,
 
@@ -36877,6 +36943,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
       common_weapon_switch_trigger,
     common_revolver_fanning_toggle_trigger,
@@ -36886,6 +36954,8 @@ mission_templates = [
     common_wagon_fort_reset_trigger,
     common_dynamite_plant_trigger,
     common_dynamite_fuse_tick_trigger,
+    common_infantry_square_trigger,
+    common_infantry_square_tick_trigger,
     common_scalping_field_trigger,
     ]
   ),

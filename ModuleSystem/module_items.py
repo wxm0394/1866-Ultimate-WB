@@ -2326,5 +2326,36 @@ items = [
   # Phase 6 Feature 3: Scalping System Trophy
   ["scalp_trophy", "Scalp Trophy", [("raw_meat", 0)], itp_type_goods|itp_merchandise, 0, 180, weight(0.5)|abundance(0), imodbits_none, []],
 
+  # Phase 6+: IND_CHILE_5 Indigenous Ponchos, Chief War Garb & Woven Headbands
+  ["mapuche_chief_poncho_1", "Chieftain Totem War Poncho (Crimson)", [("armor1mapu", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 1320, weight(2.5)|abundance(75)|head_armor(0)|body_armor(32)|leg_armor(14), imodbits_cloth, []],
+  ["mapuche_chief_poncho_2", "Chieftain Totem War Poncho (Ochre)", [("armor2mapu", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 1450, weight(2.5)|abundance(75)|head_armor(0)|body_armor(33)|leg_armor(14), imodbits_cloth, []],
+  ["mapuche_chief_poncho_3", "Chieftain Totem War Poncho (Indigo)", [("armor3mapu", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 1420, weight(2.5)|abundance(75)|head_armor(0)|body_armor(33)|leg_armor(13), imodbits_cloth, []],
+  ["mapuche_chief_poncho_4", "Chieftain Totem War Poncho (Obsidian)", [("armor4mapu", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 1580, weight(2.5)|abundance(70)|head_armor(0)|body_armor(35)|leg_armor(16), imodbits_cloth, []],
+  ["mapuche_chief_poncho_5", "Chieftain Totem War Poncho (Earth)", [("armor5mapu", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 1520, weight(2.5)|abundance(70)|head_armor(0)|body_armor(34)|leg_armor(15), imodbits_cloth, []],
+
+  ["mapuche_short_poncho_1", "Tribal Short Woven Poncho", [("manta_corta", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 310, weight(1.2)|abundance(95)|head_armor(0)|body_armor(16)|leg_armor(8), imodbits_cloth, []],
+  ["mapuche_short_poncho_2", "Striped Frontier Short Poncho", [("manta_corta2", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 360, weight(1.2)|abundance(95)|head_armor(0)|body_armor(17)|leg_armor(10), imodbits_cloth, []],
+
+  ["mapuche_ruca_poncho_1", "Tribal Elder Woven Poncho (Dark)", [("trajeruca1", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 440, weight(1.5)|abundance(90)|head_armor(0)|body_armor(19)|leg_armor(10), imodbits_cloth, []],
+  ["mapuche_ruca_poncho_2", "Tribal Elder Woven Poncho (Red-Stripe)", [("trajeruca2", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 480, weight(1.5)|abundance(90)|head_armor(0)|body_armor(20)|leg_armor(10), imodbits_cloth, []],
+  ["mapuche_ruca_poncho_3", "Tribal Elder Woven Poncho (Sand)", [("trajeruca3", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 490, weight(1.5)|abundance(90)|head_armor(0)|body_armor(21)|leg_armor(10), imodbits_cloth, []],
+
+  ["mapuche_warrior_manta_1", "Braves Woven War Manta", [("tropamapu1", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 640, weight(1.8)|abundance(85)|head_armor(0)|body_armor(24)|leg_armor(13), imodbits_cloth, []],
+  ["mapuche_warrior_manta_2", "Bandolier War Poncho (Charcoal)", [("tropamapu2b", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 680, weight(2.0)|abundance(85)|head_armor(0)|body_armor(25)|leg_armor(13), imodbits_cloth, []],
+  ["mapuche_warrior_manta_3", "Bandolier War Poncho (Canyon)", [("tropamapu7", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 720, weight(2.0)|abundance(80)|head_armor(0)|body_armor(27)|leg_armor(15), imodbits_cloth, []],
+  ["mapuche_warrior_manta_4", "Bandolier War Poncho (Night)", [("tropamapu8", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 760, weight(2.0)|abundance(80)|head_armor(0)|body_armor(29)|leg_armor(16), imodbits_cloth, []],
+
+  ["mapuche_scout_gear_1", "Tribal Outrider Half-Poncho & Pouch", [("morral1", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 280, weight(1.0)|abundance(90)|head_armor(0)|body_armor(14)|leg_armor(8), imodbits_cloth, []],
+  ["mapuche_scout_gear_2", "Tribal Totem Scout Strap & Breeches", [("morral3", 0)], itp_type_body_armor|itp_merchandise|itp_covers_legs, 0, 340, weight(1.1)|abundance(90)|head_armor(0)|body_armor(16)|leg_armor(9), imodbits_cloth, []],
+
+  ["mapuche_shaman_robe", "Medicine Woman Silver-Pinned Robe", [("machi", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 520, weight(1.4)|abundance(75)|head_armor(0)|body_armor(18)|leg_armor(10), imodbits_cloth, []],
+  ["mapuche_woven_dress", "Indigenous Ceremonial Woven Dress", [("vestido_mapucha3", 0)], itp_type_body_armor|itp_merchandise|itp_civilian|itp_covers_legs, 0, 460, weight(1.3)|abundance(80)|head_armor(0)|body_armor(16)|leg_armor(9), imodbits_cloth, []],
+
+  ["mapuche_headband_1", "Trarilonko Woven War Headband (Red)", [("trarilonko1", 0)], itp_type_head_armor|itp_merchandise|itp_fit_to_head, 0, 260, weight(0.4)|abundance(90)|head_armor(12)|body_armor(0)|leg_armor(0), imodbits_cloth, []],
+  ["mapuche_headband_2", "Trarilonko Woven War Headband (Black)", [("trarilonko2", 0)], itp_type_head_armor|itp_merchandise|itp_fit_to_head, 0, 260, weight(0.4)|abundance(90)|head_armor(13)|body_armor(0)|leg_armor(0), imodbits_cloth, []],
+  ["mapuche_headband_3", "Trarilonko Woven War Headband (Blue)", [("trarilonko3", 0)], itp_type_head_armor|itp_merchandise|itp_fit_to_head, 0, 260, weight(0.4)|abundance(90)|head_armor(12)|body_armor(0)|leg_armor(0), imodbits_cloth, []],
+  ["mapuche_headband_4", "Trarilonko Woven War Headband (Ochre)", [("trarilonko4", 0)], itp_type_head_armor|itp_merchandise|itp_fit_to_head, 0, 280, weight(0.4)|abundance(85)|head_armor(14)|body_armor(0)|leg_armor(0), imodbits_cloth, []],
+  ["mapuche_headband_5", "Trarilonko Woven War Headband (Patterned)", [("trarilonko5", 0)], itp_type_head_armor|itp_merchandise|itp_fit_to_head, 0, 280, weight(0.4)|abundance(85)|head_armor(14)|body_armor(0)|leg_armor(0), imodbits_cloth, []],
+
   ["items_end", "Items End", [("nothing", 0)], itp_type_hand_armor, 0, 0, 0, 0, []],
 ]

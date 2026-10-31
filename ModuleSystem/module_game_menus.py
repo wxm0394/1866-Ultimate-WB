@@ -9270,6 +9270,18 @@ game_menus = [
       ]
       ),
 
+      ("town_gamble_3card",
+      [
+        (party_slot_eq, "$current_town", 0, 3),
+        (this_or_next|eq, "$entry_to_town_forbidden", 0),
+        (eq, "$sneaked_into_town", 1),
+      ],
+      "Play Three-Card Monte at the Saloon table.",
+      [
+        (start_presentation, "prsnt_three_card_monte"),
+      ]
+      ),
+
       ("town_castle_2",
       [
         (eq, "$current_town", "p_town_2"),
@@ -23290,6 +23302,13 @@ game_menus = [
       "Speak with the Madam.",
       [
         (change_screen_map_conversation, "trp_brothel_madam"),
+      ]),
+
+      ("brothel_gamble_3card",
+      [],
+      "Try your luck at the Three-Card Monte table in the parlor.",
+      [
+        (start_presentation, "prsnt_three_card_monte"),
       ]),
 
       ("brothel_manage",

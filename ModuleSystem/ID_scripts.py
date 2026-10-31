@@ -470,5 +470,7 @@ script_spawn_wagon_fort = 468
 script_cf_player_plant_dynamite = 469
 script_cf_player_scalp_nearest_dead = 470
 script_sell_all_scalps_for_bounty = 471
+script_cf_toggle_infantry_square = 472
+script_cf_infantry_square_anti_cavalry_tick = 473
 
 

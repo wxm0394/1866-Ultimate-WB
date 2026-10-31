@@ -530,5 +530,11 @@ mesh_loading_background = 528
 mesh_inv_slot = 529
 mesh_mp_inventory_choose = 530
 mesh_note_window = 531
+mesh_3card_back = 532
+mesh_3card_qoh = 533
+mesh_3card_kos = 534
+mesh_3card_koc = 535
+mesh_3card_table = 536
+mesh_3card_window = 537
 
 

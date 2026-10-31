@@ -116,5 +116,8 @@ slot_agent_crouched                = 95
 slot_agent_fanning_last_shot       = 96
 slot_agent_fanning_mode            = 97
 slot_agent_is_scalped              = 98
+slot_agent_in_square               = 99
+slot_agent_horse_reared_cooldown   = 100
+
 
 
