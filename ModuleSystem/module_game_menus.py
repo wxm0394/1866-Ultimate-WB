@@ -18977,21 +18977,14 @@ game_menus = [
        (jump_to_scene, "scn_bt_chacabuco"),
        (change_screen_mission),
      ]),
-     ("island", [], "4. Coastal Island Fortress & Port (scn_island - 675 KB, Bastions & Pier)",
-     [
-       (set_passage_menu, "mnu_ind_chile_scenes"),
-       (set_jump_mission, "mt_town_default"),
-       (jump_to_scene, "scn_island"),
-       (change_screen_mission),
-     ]),
-     ("cancharayada", [], "5. Cancharayada Plain Encampment (scn_bt_cancharayada - 222 KB, Night Raid)",
+     ("cancharayada", [], "4. Cancharayada Plain Encampment (scn_bt_cancharayada - 222 KB, Night Raid)",
      [
        (set_passage_menu, "mnu_ind_chile_scenes"),
        (set_jump_mission, "mt_town_default"),
        (jump_to_scene, "scn_bt_cancharayada"),
        (change_screen_mission),
      ]),
-     ("maipu", [], "6. Maipu Arid Plains (scn_bt_maipu - 163 KB, Big Battle Open Ground)",
+     ("maipu", [], "5. Maipu Arid Plains (scn_bt_maipu - 163 KB, Big Battle Open Ground)",
      [
        (set_passage_menu, "mnu_ind_chile_scenes"),
        (set_jump_mission, "mt_town_default"),

@@ -93,6 +93,22 @@ def step1_copy_brfs():
                 dst = os.path.join(d, bf)
                 if not os.path.exists(dst):
                     shutil.copy2(src, dst)
+
+    # Sanitize custom DirectX Windows shaders (e.g. Swyter flag shader) in banners3.brf for Linux OpenGL
+    for d in [os.path.join(REPO, "Resource"), os.path.join(ULT, "Resource")]:
+        b3_path = os.path.join(d, "banners3.brf")
+        if os.path.exists(b3_path):
+            with open(b3_path, "rb") as f:
+                bdata = f.read()
+            old_str = b"standart_shader_bump_nospec_high_swy_flag"
+            new_str = b"standart_shader_bump_nospec_high"
+            old_pat = struct.pack("<I", len(old_str)) + old_str
+            new_pat = struct.pack("<I", len(new_str)) + new_str
+            if old_pat in bdata:
+                bdata = bdata.replace(old_pat, new_pat)
+                with open(b3_path, "wb") as f:
+                    f.write(bdata)
+                print("  [OK] Sanitized banners3.brf shader to standart_shader_bump_nospec_high for Linux Native.")
             print(f"  [OK] Copied {bf} ({os.path.getsize(src)//1024} KB)")
 
 def step2_build_sanitized_materials():
