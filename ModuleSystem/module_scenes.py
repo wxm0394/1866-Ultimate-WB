@@ -628,4 +628,12 @@ scenes = [
   ("town_8_room", sf_indoors, "interior_house_b", "bo_interior_house_b", (-100, -100), (100, 100), -100, "0", [], []),
   ("town_10_room", sf_indoors, "interior_town_house_steppe_g", "bo_interior_town_house_steppe_g", (-100, -100), (100, 100), -100, "0", [], []),
   ("town_19_room", sf_indoors, "interior_town_house_steppe_c", "bo_interior_town_house_steppe_c", (-100, -100), (100, 100), -100, "0", [], []),
+
+  # --- IND_CHILE_5 Historical Battlefields ---
+  ("bt_rancagua", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000300005000006cd3b0000780800005c67000030db", [], [], "outer_terrain_plain"),
+  ("bt_toma_de_talca", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x0000000030024e108003fd0100007bd300006c31000061aa", [], [], "outer_terrain_steppe"),
+  ("bt_chacabuco", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000200005000006653b0000780800005c67000030db", [], [], "outer_terrain_steppe"),
+  ("island", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000200005000006cd3b0000780800005c67000030db", [], [], "outer_terrain_plain"),
+  ("bt_cancharayada", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000200005000006cd3b0000780800005c67000030db", [], [], "outer_terrain_plain2"),
+  ("bt_maipu", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000200005000006653b0000780800005c67000030db", [], [], "outer_terrain_steppe"),
 ]

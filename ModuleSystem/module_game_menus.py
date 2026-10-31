@@ -263,6 +263,14 @@ game_menus = [
       ]
       ),
 
+      ("choose_ind_chile_scenes",
+      [],
+      "Historical_Battlefields_(IND_CHILE)",
+      [
+        (jump_to_menu, "mnu_ind_chile_scenes"),
+      ]
+      ),
+
       ("go_back",
       [],
       "Go_back",
@@ -13269,7 +13277,14 @@ game_menus = [
     "none",
     [],
     [
-      ("leave",
+            ("scene_enter_ind_chile",
+      [],
+      "=== Chile Independence: Historical Battlefields (IND CHILE 5) ===",
+      [
+        (jump_to_menu, "mnu_ind_chile_scenes"),
+      ]
+      ),
+("leave",
       [],
       "Leave",
       [
@@ -18928,6 +18943,65 @@ game_menus = [
       [
         (jump_to_menu, "mnu_acw_native_hub"),
       ]),
+       ("ind_chile_hub", [], "13. Chile Independence: Historical Battlefields (IND CHILE 5)...",
+       [
+         (jump_to_menu, "mnu_ind_chile_scenes"),
+       ]),
+
+   ]
+  ),
+
+  ("ind_chile_scenes", 0,
+   "Chile Independence War: Master Historical Battlegrounds (IND CHILE 5): Select a battleground to explore.",
+   "none",
+   [],
+   [
+     ("rancagua", [], "1. Rancagua Urban Siege (scn_bt_rancagua - 432 KB, Streets, Barricades & Church)",
+     [
+       (set_passage_menu, "mnu_ind_chile_scenes"),
+       (set_jump_mission, "mt_town_default"),
+       (jump_to_scene, "scn_bt_rancagua"),
+       (change_screen_mission),
+     ]),
+     ("talca", [], "2. Talca Fortress Assault (scn_bt_toma_de_talca - 232 KB, Earthworks & Cannons)",
+     [
+       (set_passage_menu, "mnu_ind_chile_scenes"),
+       (set_jump_mission, "mt_town_default"),
+       (jump_to_scene, "scn_bt_toma_de_talca"),
+       (change_screen_mission),
+     ]),
+     ("chacabuco", [], "3. Chacabuco Mountain Pass (scn_bt_chacabuco - 181 KB, Andean Canyon & Riverbed)",
+     [
+       (set_passage_menu, "mnu_ind_chile_scenes"),
+       (set_jump_mission, "mt_town_default"),
+       (jump_to_scene, "scn_bt_chacabuco"),
+       (change_screen_mission),
+     ]),
+     ("island", [], "4. Coastal Island Fortress & Port (scn_island - 675 KB, Bastions & Pier)",
+     [
+       (set_passage_menu, "mnu_ind_chile_scenes"),
+       (set_jump_mission, "mt_town_default"),
+       (jump_to_scene, "scn_island"),
+       (change_screen_mission),
+     ]),
+     ("cancharayada", [], "5. Cancharayada Plain Encampment (scn_bt_cancharayada - 222 KB, Night Raid)",
+     [
+       (set_passage_menu, "mnu_ind_chile_scenes"),
+       (set_jump_mission, "mt_town_default"),
+       (jump_to_scene, "scn_bt_cancharayada"),
+       (change_screen_mission),
+     ]),
+     ("maipu", [], "6. Maipu Arid Plains (scn_bt_maipu - 163 KB, Big Battle Open Ground)",
+     [
+       (set_passage_menu, "mnu_ind_chile_scenes"),
+       (set_jump_mission, "mt_town_default"),
+       (jump_to_scene, "scn_bt_maipu"),
+       (change_screen_mission),
+     ]),
+     ("ind_chile_back", [], "Back to Scene Viewer.",
+     [
+       (jump_to_menu, "mnu_unimplemented_scenes"),
+     ]),
    ]
   ),
 
