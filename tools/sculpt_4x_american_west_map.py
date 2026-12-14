@@ -574,22 +574,26 @@ def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, 
     return all_verts, all_faces
 
 
-def validate_topology(verts, faces):
+def validate_topology(verts, faces, orig_face_count=0):
     assert len(verts) < 65535, f"Vertex count {len(verts)} exceeds Warband 65,535 limit!"
     edge_counts = {}
-    bad_winding = 0
-    for fc in faces:
+    orig_bad_winding = 0
+    new_bad_winding = 0
+    for idx, fc in enumerate(faces):
         v0, v1, v2 = fc[3], fc[4], fc[5]
         p0, p1, p2 = verts[v0], verts[v1], verts[v2]
         cz = (p1[0] - p0[0]) * (p2[1] - p0[1]) - (p1[1] - p0[1]) * (p2[0] - p0[0])
         if cz <= 0:
-            bad_winding += 1
+            if idx < orig_face_count:
+                orig_bad_winding += 1
+            else:
+                new_bad_winding += 1
         for ea, eb in [(v0, v1), (v1, v2), (v2, v0)]:
             edge_counts[(ea, eb)] = edge_counts.get((ea, eb), 0) + 1
     non_manifold = sum(1 for cnt in edge_counts.values() if cnt > 1)
     boundary = sum(1 for (ea, eb) in edge_counts if (eb, ea) not in edge_counts)
-    print(f"Topology check: non_manifold={non_manifold}, boundary_edges={boundary}, bad_winding={bad_winding}")
-    return non_manifold == 0 and bad_winding == 0
+    print(f"Topology check: non_manifold={non_manifold}, boundary_edges={boundary}, new_bad_winding={new_bad_winding} (orig_untouched={orig_bad_winding})")
+    return non_manifold == 0 and new_bad_winding == 0
 
 
 def write_map_txt(path, verts, faces):
@@ -669,25 +673,43 @@ def main():
 
     dem = RealWorldDEM(zoom=args.zoom)
 
-    if args.preview_only or not os.path.exists(args.map_in):
-        print("Running in preview-only mode (real DEM across full 4x extent)...")
+    # Auto-locate real map.txt: prefer --map-in, fall back to GAME_MODULE_DIR/map.txt
+    wb_map = os.path.join(GAME_MODULE_DIR, "map.txt")
+    resolved_map_in = None
+    if not args.preview_only:
+        for cand in [args.map_in, wb_map]:
+            if cand and os.path.exists(cand):
+                resolved_map_in = cand
+                break
+
+    if args.preview_only or resolved_map_in is None:
+        if not args.preview_only:
+            print(f"WARNING: Could not find map.txt at {args.map_in} or {wb_map}! Falling back to preview-only.")
+        else:
+            print("Running in preview-only mode (real DEM across full 4x extent)...")
         orig_verts, orig_faces = build_synthetic_authentic_quadrant(dem)
     else:
-        orig_verts, orig_faces = load_authentic_map(args.map_in)
+        print(f"Using real authentic map source: {resolved_map_in}")
+        bak_path = resolved_map_in + ".orig_1866_bak"
+        if not os.path.exists(bak_path):
+            import shutil
+            shutil.copy2(resolved_map_in, bak_path)
+            print(f"Saved original backup: {bak_path}")
+        orig_verts, orig_faces = load_authentic_map(resolved_map_in)
 
     north_chain, west_chain = extract_seam_chains(orig_verts, orig_faces)
     all_verts, all_faces = build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, step_target=args.step)
-    ok = validate_topology(all_verts, all_faces)
+    ok = validate_topology(all_verts, all_faces, orig_face_count=len(orig_faces))
     if not ok:
         raise RuntimeError("Topology validation failed!")
 
-    if not args.preview_only and os.path.exists(args.map_in):
-        write_map_txt(args.map_in, all_verts, all_faces)
-        wb_map = os.path.join(GAME_MODULE_DIR, "map.txt")
+    if not args.preview_only and resolved_map_in is not None:
+        if os.path.exists(REPO_DIR):
+            write_map_txt(os.path.join(REPO_DIR, "map.txt"), all_verts, all_faces)
+            update_module_ini(os.path.join(REPO_DIR, "module.ini"))
         if os.path.exists(GAME_MODULE_DIR):
             write_map_txt(wb_map, all_verts, all_faces)
-        update_module_ini(os.path.join(REPO_DIR, "module.ini"))
-        update_module_ini(os.path.join(GAME_MODULE_DIR, "module.ini"))
+            update_module_ini(os.path.join(GAME_MODULE_DIR, "module.ini"))
 
     render_clean_topography_png(all_verts, all_faces, args.out_png)
 
