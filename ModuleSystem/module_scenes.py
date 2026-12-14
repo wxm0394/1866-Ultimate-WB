@@ -635,4 +635,8 @@ scenes = [
   ("bt_chacabuco", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000200005000006653b0000780800005c67000030db", [], [], "outer_terrain_steppe"),
   ("bt_cancharayada", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000300005000006653b0000780800005c67000030db", [], [], "outer_terrain_plain2"),
   ("bt_maipu", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x00000000200005000006653b0000780800005c67000030db", [], [], "outer_terrain_steppe"),
+
+  # --- [RVR_PORT_SIG] Roverside 1920s & Coastal Whaling Town (2026-11-28 / 11-29) ---
+  ("roverside_1_summer", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x0000000030000000000fafaf7fffffff000000005ea00000", [], [], "outer_terrain_plain"),
+  ("coastal_whaling_town", sf_generate, "none", "none", (0, 0), (100, 100), -100, "0x0000000030000a630005c16e00005d41000000000000080b", [], [], "outer_terrain_plain"),
 ]

@@ -18915,9 +18915,9 @@ game_menus = [
       [
         (jump_to_menu, "mnu_oa_hidden_scenes_p2"),
       ]),
-      ("oa_16t", [], "7. 1860s Reorganized 16 Cultural Towns (8 Subscenes each)",
+      ("oa_16t", [], "7. 1860s Reorganized 17 Cultural Towns (8 Subscenes each)",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_14c", [], "8. 1860s 14 Independent Fortresses & Castles (3 Subscenes each)",
       [
@@ -18946,6 +18946,10 @@ game_menus = [
        ("ind_chile_hub", [], "13. Chile Independence: Historical Battlefields (IND CHILE 5)...",
        [
          (jump_to_menu, "mnu_ind_chile_scenes"),
+       ]),
+       ("rvr_hub", [], "14. Roverside 1920s Derby City: 14 Subscene Teleports (Police, Factory, Basement, Fight Club, World) [RVR]...",
+       [
+         (jump_to_menu, "mnu_roverside_scenes"),
        ]),
 
    ]
@@ -19538,8 +19542,8 @@ game_menus = [
    ]
   ),
 
-  ("oa_16towns_list", 0,
-   "1860s Reorganized 16 Cultural Towns: Select a town to explore its 8 internal subscenes.",
+  ("oa_17towns_list", 0,
+   "1860s Reorganized 17 Cultural Towns: Select a town to explore its 8 internal subscenes.",
    "none",
    [],
    [
@@ -19611,6 +19615,10 @@ game_menus = [
       [
         (jump_to_menu, "mnu_oa_town_16_sub"),
       ]),
+      ("oa_town_17", [], "Whaling Town (Coastal Whaling Town)",
+      [
+        (jump_to_menu, "mnu_oa_town_17_sub"),
+      ]),
    ]
   ),
 
@@ -19619,9 +19627,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_nyc", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_nyc", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_nyc_1", [], "1. Explore Town Center (Street View)",
       [
@@ -19687,9 +19695,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_boston", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_boston", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_boston_1", [], "1. Explore Town Center (Street View)",
       [
@@ -19755,9 +19763,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_cincinnati", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_cincinnati", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_cincinnati_1", [], "1. Explore Town Center (Street View)",
       [
@@ -19823,9 +19831,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_richmond", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_richmond", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_richmond_1", [], "1. Explore Town Center (Street View)",
       [
@@ -19891,9 +19899,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_st_louis", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_st_louis", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_st_louis_1", [], "1. Explore Town Center (Street View)",
       [
@@ -19959,9 +19967,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_denver", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_denver", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_denver_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20027,9 +20035,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_santa_fe", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_santa_fe", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_santa_fe_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20095,9 +20103,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_lakota", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_lakota", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_lakota_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20163,9 +20171,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_cheyenne", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_cheyenne", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_cheyenne_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20231,9 +20239,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_dakota", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_dakota", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_dakota_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20299,9 +20307,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_mexico_city", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_mexico_city", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_mexico_city_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20367,9 +20375,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_puebla", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_puebla", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_puebla_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20435,9 +20443,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_veracruz", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_veracruz", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_veracruz_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20503,9 +20511,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_hijote", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_hijote", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_hijote_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20571,9 +20579,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_peten", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_peten", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_peten_1", [], "1. Explore Town Center (Street View)",
       [
@@ -20639,9 +20647,9 @@ game_menus = [
    "none",
    [],
    [
-      ("oa_tsub_back_cancun", [], "Back to 16 Towns List.",
+      ("oa_tsub_back_cancun", [], "Back to 17 Towns List.",
       [
-        (jump_to_menu, "mnu_oa_16towns_list"),
+        (jump_to_menu, "mnu_oa_17towns_list"),
       ]),
       ("oa_tsub_cancun_1", [], "1. Explore Town Center (Street View)",
       [
@@ -23895,5 +23903,148 @@ game_menus = [
         (change_screen_return),
       ]),
     ]
+  ),
+
+  ("oa_town_17_sub", 0,
+   "Whaling Town (Coastal Whaling Town): Select a subscene to enter and inspect.",
+   "none",
+   [],
+   [
+      ("oa_tsub_back_whaling", [], "Back to 17 Towns List.",
+      [
+        (jump_to_menu, "mnu_oa_17towns_list"),
+      ]),
+      ("oa_tsub_whaling_1", [], "1. Explore Town Center (Street View)",
+      [
+        (set_passage_menu, "mnu_oa_town_17_sub"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_coastal_whaling_town"),
+        (change_screen_mission),
+      ]),
+   ]
+  ),
+
+  ("roverside_scenes", 0,
+   "Roverside 1920s Derby City Subscene Teleporter [RVR_PORT_SIG]: Select a district or interior in scn_roverside_1_summer to inspect (ep=0 unchanged).",
+   "none",
+   [],
+   [
+      ("rvr_sub_1_toilet", [], "1. Public Toilet (Original Spawn ep=0, 330.1, 375.1, 2.1) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 1),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_2_world", [], "2. Derby City Diorama (High-Altitude Miniature World Z=172.1) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 2),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_3_police", [], "3. Police Station (spr_city_police_01, ep=16) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 3),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_4_basement1", [], "4. Basement Moonshine Distillery #1 (spr_city_basement) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 4),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_5_basement2", [], "5. Basement Distillery & Quarters #2 (spr_city_basement) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 5),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_6_factory", [], "6. Factory & Steam Stills (spr_city_factory) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 6),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_7_fightclub", [], "7. Underground Fight Club (spr_city_fight_club_01) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 7),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_8_flat1a", [], "8. Apartment Building 1F (spr_city_flat_01) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 8),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_9_flat1b", [], "9. Freddy Apartment 2F (spr_city_flat_01) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 9),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_10_flat2", [], "10. Apartment Stove Room (spr_city_flat_02) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 10),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_11_shop", [], "11. Corner Shop (spr_city_shop_01) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 11),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_12_store", [], "12. Storehouse (spr_city_storehouse_01) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 12),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_13_barracks", [], "13. Workers Barracks (spr_city_barracks) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 13),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_14_shelter", [], "14. Hideout Shelter (spr_city_shelter_01, ep=21) [RVR]",
+      [
+        (troop_set_slot, "trp_player", 499, 14),
+        (set_passage_menu, "mnu_roverside_scenes"),
+        (set_jump_mission, "mt_town_default"),
+        (jump_to_scene, "scn_roverside_1_summer"),
+        (change_screen_mission),
+      ]),
+      ("rvr_sub_back", [], "Back to Unimplemented Scenes Menu.",
+      [
+        (jump_to_menu, "mnu_unimplemented_scenes"),
+      ]),
+   ]
   ),
 ]

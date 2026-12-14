@@ -624,3 +624,5 @@ scn_bt_toma_de_talca = 622
 scn_bt_chacabuco = 623
 scn_bt_cancharayada = 624
 scn_bt_maipu = 625
+scn_roverside_1_summer = 626
+scn_coastal_whaling_town = 627
