@@ -96,11 +96,11 @@ parties = [
  ("village_17b", "Salvation Hotel", icon_usa_village_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-31.98, -1.79), [], 35),
 
   # Phase 2: Town Placeholders (Buffer Slots for Future Expansion)
-  ("town_placeholder_01", "Town Placeholder 1", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
-  ("town_placeholder_02", "Town Placeholder 2", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
-  ("town_placeholder_03", "Town Placeholder 3", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
-  ("town_placeholder_04", "Town Placeholder 4", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
-  ("town_placeholder_05", "Town Placeholder 5", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
+  ("town_placeholder_01", "Monterey", icon_usa_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-626.46, 245.20), [], 170),
+  ("town_placeholder_02", "San Francisco", icon_usa_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-646.59, 317.44), [], 170),
+  ("town_placeholder_03", "Omaha", icon_usa_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (200.57, 525.15), [], 170),
+  ("town_placeholder_04", "Wichita", icon_teepee_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (216.67, 320.45), [], 170),
+  ("town_placeholder_05", "Black Hills Camp", icon_teepee_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (114.05, 678.66), [], 170),
   ("town_placeholder_06", "Town Placeholder 6", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
   ("town_placeholder_07", "Town Placeholder 7", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
   ("town_placeholder_08", "Town Placeholder 8", icon_usa_town_a|pf_town|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
@@ -121,9 +121,9 @@ parties = [
  ("castle_12", "Fuerte Impenetrable", icon_castle_d|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-50, -35.08), [], 275),
 
   # Phase 2: Castle Placeholders (Buffer Slots for Future Expansion)
-  ("castle_placeholder_01", "Castle Placeholder 1", icon_fort|pf_castle|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
-  ("castle_placeholder_02", "Castle Placeholder 2", icon_fort|pf_castle|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
-  ("castle_placeholder_03", "Castle Placeholder 3", icon_fort|pf_castle|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
+  ("castle_placeholder_01", "Fort Laramie", icon_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (65.75, 582.34), [], 170),
+  ("castle_placeholder_02", "Fort Yuma", icon_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-336.70, 13.42), [], 170),
+  ("castle_placeholder_03", "Fuerte de Sonora", icon_castle_d|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-270.29, -103.98), [], 170),
   ("castle_placeholder_04", "Castle Placeholder 4", icon_fort|pf_castle|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
   ("castle_placeholder_05", "Castle Placeholder 5", icon_fort|pf_castle|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
   ("castle_placeholder_06", "Castle Placeholder 6", icon_fort|pf_castle|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (0, 0), [], 180),
