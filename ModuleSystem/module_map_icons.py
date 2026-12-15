@@ -54,8 +54,6 @@ map_icons = [
   ("mexican_town_a", mcn_no_shadow, "icon_mexican_town_a", 0.5, 0, 0, 0, 0),
   ("mexican_town_hotel", mcn_no_shadow, "icon_mexican_town_hotel", 0.2, 0, 0, 0, 0),
   ("mexican_town_bank", mcn_no_shadow, "icon_mexican_town_bank", 0.2, 0, 0, 0, 0),
-  ("bridge_a", mcn_no_shadow, "icon_bridge_a", 0.5, 0, 0, 0, 0),
-  ("bridge_b", mcn_no_shadow, "icon_bridge_b", 0.5, 0, 0, 0, 0),
   ("bridge_c", mcn_no_shadow, "icon_bridge_c", 0.5, 0, 0, 0, 0),
   ("teepee_town", mcn_no_shadow, "icon_teepee_town", 0.5, 0, 0, 0, 0),
   ("teepee", mcn_no_shadow, "icon_teepee", 0.5, 0, 0, 0, 0),
