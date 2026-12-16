@@ -11,6 +11,17 @@ New Major Kingdoms (total 8 Kingdoms):
   - kingdom_7 (fac_culture_10): Sioux Confederation   (苏族联盟)     -> Capital: Bozeman        (-195.44, 791.85)
   - kingdom_8 (fac_culture_11): State of Deseret      (摩门教团)     -> Capital: Salt Lake City (-229.65, 495.65)
 USA retains San Francisco (-646.59, 318.65) & Denver (48.04, 434.24) + original El Paso/Texas towns.
+
+P0 fix (v2):
+  - The 6 Western towns get their OWN merchant/mayor troops trp_town_19..24_* (they previously
+    borrowed trp_town_10..15_*, which belong to the hotels town_1b..town_6b).
+  - trp_town_18_* is added for Salvation Hotel (village_17b), whose loop offset (17) used to
+    overflow into the next merchant block.
+  - Invariant (asserted in verify_merchant_offsets): for every party P in
+    [p_town_1, p_town_placeholder_07), trp_town_1_<kind> + (P - p_town_1) is P's own <kind>.
+    This keeps the generic offset loop in game_start AND the weaponsmith restock trigger
+    (module_triggers.py maps weaponsmith -> town by the same offset) correct.
+  - Weaponsmith restock branches for fac_kingdom_5..8 (their weapon shops used to stay empty).
 """
 
 import os
@@ -31,13 +42,81 @@ MARK_START = "# === [1866-4KINGDOMS-START] ==="
 MARK_END = "# === [1866-4KINGDOMS-END] ==="
 
 SIX_TOWNS = [
-    ("town_placeholder_01", "San Francisco",  "旧 金 山", -646.59, 318.65, "scn_roverside_1_summer",          "scn_acw_town_omaha",       10, "trp_knight_1_3",     75, "pt_kingdom_1_reinforcements"),
-    ("town_placeholder_02", "Monterey",       "蒙 特 雷", -626.46, 245.20, "scn_coastal_whaling_town",        "scn_acw_town_omaha",       11, "trp_kingdom_6_lord", 65, "pt_kingdom_9_reinforcements"),
-    ("town_placeholder_03", "Salt Lake City", "盐 湖 城", -229.65, 495.65, "scn_acw_town_oklahoma_center",    "scn_acw_town_oklahoma",    12, "trp_kingdom_8_lord", 65, "pt_kingdom_11_reinforcements"),
-    ("town_placeholder_04", "Denver",         "丹 佛",      48.04, 434.24, "scn_acw_town_wichita_center",     "scn_acw_town_wichita",     13, "trp_knight_1_6",     65, "pt_kingdom_1_reinforcements"),
-    ("town_placeholder_05", "Bozeman",        "博 兹 曼", -195.44, 791.85, "scn_acw_town_sioux_falls_center", "scn_acw_town_sioux_falls", 14, "trp_kingdom_7_lord", 60, "pt_kingdom_10_reinforcements"),
-    ("town_placeholder_06", "Fort Vancouver", "温 哥 华 堡", -663.09, 788.84, "scn_acw_town_omaha_center",    "scn_acw_town_omaha",       15, "trp_kingdom_5_lord", 65, "pt_kingdom_8_reinforcements"),
+    ("town_placeholder_01", "San Francisco",  "旧 金 山", -646.59, 318.65, "scn_roverside_1_summer",          "scn_acw_town_omaha",       19, "trp_knight_1_3",     75, "pt_kingdom_1_reinforcements"),
+    ("town_placeholder_02", "Monterey",       "蒙 特 雷", -626.46, 245.20, "scn_coastal_whaling_town",        "scn_acw_town_omaha",       20, "trp_kingdom_6_lord", 65, "pt_kingdom_9_reinforcements"),
+    ("town_placeholder_03", "Salt Lake City", "盐 湖 城", -229.65, 495.65, "scn_acw_town_oklahoma_center",    "scn_acw_town_oklahoma",    21, "trp_kingdom_8_lord", 65, "pt_kingdom_11_reinforcements"),
+    ("town_placeholder_04", "Denver",         "丹 佛",      48.04, 434.24, "scn_acw_town_wichita_center",     "scn_acw_town_wichita",     22, "trp_knight_1_6",     65, "pt_kingdom_1_reinforcements"),
+    ("town_placeholder_05", "Bozeman",        "博 兹 曼", -195.44, 791.85, "scn_acw_town_sioux_falls_center", "scn_acw_town_sioux_falls", 23, "trp_kingdom_7_lord", 60, "pt_kingdom_10_reinforcements"),
+    ("town_placeholder_06", "Fort Vancouver", "温 哥 华 堡", -663.09, 788.84, "scn_acw_town_omaha_center",    "scn_acw_town_omaha",       24, "trp_kingdom_5_lord", 65, "pt_kingdom_8_reinforcements"),
 ]
+
+# ---------------------------------------------------------------------------
+# P0 fix: dedicated merchant/mayor troops for village_17b + the 6 Western towns.
+# N == the N in trp_town_N_<kind>. N = 18 is Salvation Hotel (village_17b);
+# N = 19..24 follow SIX_TOWNS order (8th field of each SIX_TOWNS row).
+# Row: (N, mayor_name, mayor_cns, face_flag, template_town, tavern_scene, store_scene)
+# ---------------------------------------------------------------------------
+MERCHANT_KINDS = ["armorer", "weaponsmith", "tavernkeeper", "merchant", "horse_merchant", "mayor"]
+# Each new block goes right before the first entry of the NEXT block in module_troops.py,
+# so the new troops stay inside every existing is_between / try_for_range merchant range.
+MERCHANT_BLOCK_NEXT = {
+    "armorer": "town_1_weaponsmith",
+    "weaponsmith": "town_1_tavernkeeper",
+    "tavernkeeper": "town_1_merchant",
+    "merchant": "salt_mine_merchant",
+    "horse_merchant": "town_1_mayor",
+    "mayor": "village_1_elder",
+}
+MERCHANT_KIND_CNS = {
+    "armorer": "装 备 商 人", "weaponsmith": "军 火 商 人", "tavernkeeper": "酒 吧 老 板",
+    "merchant": "供 应 商", "horse_merchant": "马 贩",
+}
+_WEST_MAYORS = {
+    19: ("San Francisco Sheriff",       "旧 金 山 治 安 官",    "tf_american_settler", 17),
+    20: ("Monterey Prefect",            "蒙 特 雷 军 政 长 官", "tf_mexican_man",      17),
+    21: ("Salt Lake Bishop",            "盐 湖 城 主 教",       "tf_american_settler", 17),
+    22: ("Denver Marshal",              "丹 佛 执 法 官",       "tf_american_settler", 17),
+    23: ("Bozeman Chief",               "博 兹 曼 酋 长",       "tf_indian_man",        7),
+    24: ("Fort Vancouver Chief Factor", "温 哥 华 堡 代 理 商", "tf_american_settler", 17),
+}
+NEW_MERCHANT_TOWNS = [(18, "Guild Master", "镇 长", None, 17, "scn_town_18_tavern", None)]
+for _row in SIX_TOWNS:
+    _n, _sub = _row[7], _row[6]
+    _mn, _mc, _flag, _tpl = _WEST_MAYORS[_n]
+    NEW_MERCHANT_TOWNS.append((_n, _mn, _mc, _flag, _tpl, _sub + "_tavern", _sub + "_store"))
+
+
+def _troop_entry(src, tid):
+    """Full source text of troop entry `tid` (from its '[' line up to the next entry)."""
+    m = re.search(rf'^[ \t]*\["{tid}",.*?(?=^[ \t]*\[")', src, re.S | re.M)
+    if not m:
+        raise RuntimeError(f"Could not find troop template {tid} in module_troops.py")
+    return m.group(0)
+
+
+def build_merchant_blocks(src):
+    """Clone town_17_* (town_7_* for native towns) into trp_town_18..24_* for each merchant kind."""
+    blocks = {}
+    for kind in MERCHANT_KINDS:
+        parts = []
+        for n, mayor_name, _mc, flag, tpl_town, tavern_scn, store_scn in NEW_MERCHANT_TOWNS:
+            entry = _troop_entry(src, f"town_{tpl_town}_{kind}")
+            head, rest = entry.split("\n", 1)
+            m = re.match(r'^([ \t]*\[)"[^"]+", "([^"]*)", "([^"]*)", ([^,]+), ([^,]+), (.*)$', head)
+            if not m:
+                raise RuntimeError(f"Unexpected troop header format: {head[:80]}")
+            indent, name, plural, flags, scene, tail = m.groups()
+            if kind == "mayor":
+                name = mayor_name
+            if flag:
+                flags = re.sub(r'tf_(?:american_settler|american_woman|indian_man|mexican_man)', flag, flags, count=1)
+            if scene.startswith("scn_"):
+                new_scn = tavern_scn if kind == "tavernkeeper" else store_scn
+                scene = f"{new_scn}|entry(9)" if new_scn else "0"
+            parts.append(f'{indent}"town_{n}_{kind}", "{name}", "{plural}", {flags}, {scene}, {tail}\n{rest}')
+        blocks[kind] = f"  {MARK_START}\n" + "".join(parts) + f"  {MARK_END}\n"
+    return blocks
+
 
 
 def strip_marked_blocks(txt):
@@ -92,6 +171,14 @@ def patch_module_troops():
     path = os.path.join(MS, "module_troops.py")
     with open(path, "r", encoding="utf-8") as f:
         src = strip_marked_blocks(f.read())
+
+    # P0: dedicated merchants for village_17b + 6 Western towns (trp_town_18..24_*)
+    for kind, block in build_merchant_blocks(src).items():
+        nxt = MERCHANT_BLOCK_NEXT[kind]
+        pat_next = re.compile(rf'^([ \t]*\["{nxt}",)', re.M)
+        if not pat_next.search(src):
+            raise RuntimeError(f"Could not find {nxt} anchor in module_troops.py")
+        src = pat_next.sub(lambda mm, b=block: b + mm.group(1), src, count=1)
 
     kings_block = f"""  {MARK_START}
   ["kingdom_5_lord", "General Sir Fenwick Williams", "Kingdom 5 Lord", tf_hero, 0, 0, fac_kingdom_5,
@@ -488,6 +575,66 @@ def patch_module_scripts():
     print(f"Updated module_scripts.py: verified {hits}/84 scene/NPC slots + 4 new kingdoms & trade routes.")
 
 
+def patch_module_triggers():
+    """Weaponsmith restock: add branches for fac_kingdom_5..8, copied from the culturally closest
+    existing kingdom (tune the numbers later). Without them the new kingdoms' weapon shops stay empty."""
+    path = os.path.join(MS, "module_triggers.py")
+    with open(path, "r", encoding="utf-8") as f:
+        src = strip_marked_blocks(f.read())
+
+    def pat_k(fac):
+        return re.compile(rf'[ \t]*\(eq, ":var1", "{fac}"\),\n((?:[ \t]*\(troop_add_merchandise, reg2, [^\n]+\n)+)')
+
+    profiles = {}
+    for fac in ("fac_kingdom_1", "fac_kingdom_2", "fac_kingdom_3"):
+        m = pat_k(fac).search(src)
+        if not m:
+            raise RuntimeError(f"Could not find weaponsmith branch for {fac} in module_triggers.py")
+        profiles[fac] = m.group(1)
+
+    copy_from = [  # (new kingdom, closest existing profile)
+        ("fac_kingdom_5", "fac_kingdom_1"),  # British North America <- USA (rifle-heavy)
+        ("fac_kingdom_6", "fac_kingdom_2"),  # French Empire         <- Mexico (sabres + carbines)
+        ("fac_kingdom_7", "fac_kingdom_3"),  # Sioux Confederation   <- Apache (bows + thrown)
+        ("fac_kingdom_8", "fac_kingdom_1"),  # State of Deseret      <- USA
+    ]
+    block = [f"      {MARK_START}\n"]
+    for new_fac, old_fac in copy_from:
+        block.append("      (else_try),\n")
+        block.append(f'        (eq, ":var1", "{new_fac}"),\n')
+        block.append(profiles[old_fac])
+    block.append(f"      {MARK_END}\n")
+
+    m1 = pat_k("fac_kingdom_1").search(src)
+    src = src[:m1.end()] + "".join(block) + src[m1.end():]
+
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(src)
+    print("Updated module_triggers.py: weaponsmith restock branches for fac_kingdom_5..8.")
+
+
+def verify_merchant_offsets():
+    """Assert the offset invariant used by game_start and the weaponsmith trigger:
+    trp_town_1_<kind> + (P - p_town_1) is P's own <kind> for P in [p_town_1, p_town_placeholder_07)."""
+    with open(os.path.join(MS, "module_troops.py"), "r", encoding="utf-8") as f:
+        tids = re.findall(r'^[ \t]*\["([^"]+)",\s*"[^"]*"', f.read(), re.M)
+    with open(os.path.join(MS, "module_parties.py"), "r", encoding="utf-8") as f:
+        pids = re.findall(r'^[ \t]*\("([^"]+)",\s*"[^"]*"', f.read(), re.M)
+    t = {tid: i for i, tid in enumerate(tids)}
+    p = {pid: i for i, pid in enumerate(pids)}
+    expected = {"village_17b": 18}
+    expected.update({row[0]: row[7] for row in SIX_TOWNS})
+    for kind in MERCHANT_KINDS:
+        base = t[f"town_1_{kind}"]
+        for n in range(1, 25):
+            got = t.get(f"town_{n}_{kind}")
+            assert got == base + n - 1, f"trp_town_{n}_{kind} is not contiguous (index {got})"
+        for pid, n in expected.items():
+            off = p[pid] - p["town_1"]
+            assert off == n - 1, f"p_{pid} offset {off} != trp_town_{n}_{kind} offset {n - 1}"
+    print(f"Verified merchant offsets: {len(MERCHANT_KINDS)} kinds x town_1..24; village_17b + 6 Western towns aligned.")
+
+
 def regenerate_id_files():
     """Pre-regenerate ID_factions.py, ID_troops.py, and ID_party_templates.py to break circular import on pass 1."""
     # 1. ID_factions.py
@@ -523,6 +670,12 @@ def patch_cns_csv():
         "fac_kingdom_8": "摩 门 教 团",
     }
     party_entries = {f"p_{pid}": cns for pid, _name, cns, *_ in SIX_TOWNS}
+    troop_entries = {}
+    for n, _mn, mayor_cns, *_ in NEW_MERCHANT_TOWNS:
+        for kind in MERCHANT_KINDS:
+            name = mayor_cns if kind == "mayor" else MERCHANT_KIND_CNS[kind]
+            troop_entries[f"trp_town_{n}_{kind}"] = name
+            troop_entries[f"trp_town_{n}_{kind}_pl"] = name
     for base in [REPO_DIR, GAME_MODULE_DIR]:
         fcsv = os.path.join(base, "languages", "cns", "factions.csv")
         if os.path.exists(fcsv):
@@ -546,6 +699,17 @@ def patch_cns_csv():
                 f.write("\n".join(lines) + "\n")
             print(f"Updated {pcsv}")
 
+        tcsv = os.path.join(base, "languages", "cns", "troops.csv")
+        if os.path.exists(tcsv):
+            with open(tcsv, "r", encoding="utf-8", errors="ignore") as f:
+                lines = f.read().splitlines()
+            lines = [l for l in lines if l.split("|", 1)[0] not in troop_entries]
+            for k, v in troop_entries.items():
+                lines.append(f"{k}|{v}")
+            with open(tcsv, "w", encoding="utf-8") as f:
+                f.write("\n".join(lines) + "\n")
+            print(f"Updated {tcsv}")
+
 
 def main():
     patch_module_factions()
@@ -553,7 +717,9 @@ def main():
     patch_module_party_templates()
     patch_module_parties()
     patch_module_scripts()
+    patch_module_triggers()
     regenerate_id_files()
+    verify_merchant_offsets()
     patch_cns_csv()
     print("SUCCESS! All 4 new kingdoms & 6 Western towns ready. Now run: bash ModuleSystem/build_module.sh")
 
