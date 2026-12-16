@@ -111,4 +111,18 @@ party_templates = [
   ("kingdom_7_reinforcements_b", "kingdom_4_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_burglar, 2, 4),(trp_stagecoach_robber, 2, 4),(trp_thug, 2, 4),(trp_train_robber, 2, 4)]),
   ("kingdom_7_reinforcements_c", "kingdom_4_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_gunslinger, 2, 4),(trp_bank_robber, 2, 4)]),
   ("kingdom_7_reinforcements_d", "kingdom_4_reinforcements_d", 0, 0, fac_commoners, 0, [(trp_dynamite_thrower, 1, 1)]),
+  # === [1866-4KINGDOMS-START] ===
+  ("kingdom_8_reinforcements_a", "kingdom_8_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_can_militia, 6, 14),(trp_can_regular, 4, 8)]),
+  ("kingdom_8_reinforcements_b", "kingdom_8_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_can_regular, 4, 8),(trp_can_toronto_rifle, 3, 6)]),
+  ("kingdom_8_reinforcements_c", "kingdom_8_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_can_redcoat_vet, 2, 5),(trp_can_mounted_rifle, 3, 6)]),
+  ("kingdom_9_reinforcements_a", "kingdom_9_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_fr_voltigeur, 6, 14),(trp_fr_ligne_81, 4, 8)]),
+  ("kingdom_9_reinforcements_b", "kingdom_9_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_fr_ligne_81, 4, 8),(trp_fr_legion_inf, 3, 6)]),
+  ("kingdom_9_reinforcements_c", "kingdom_9_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_fr_legion_cav, 2, 5),(trp_fr_hussar, 3, 6)]),
+  ("kingdom_10_reinforcements_a", "kingdom_10_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_sioux_hunter, 6, 12),(trp_sioux_brave, 4, 8)]),
+  ("kingdom_10_reinforcements_b", "kingdom_10_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_sioux_brave, 4, 8),(trp_sioux_rider, 3, 7)]),
+  ("kingdom_10_reinforcements_c", "kingdom_10_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_sioux_dog_soldier, 2, 5),(trp_sioux_war_chief, 2, 4)]),
+  ("kingdom_11_reinforcements_a", "kingdom_11_reinforcements_a", 0, 0, fac_commoners, 0, [(trp_deseret_settler, 6, 14),(trp_deseret_militia, 4, 8)]),
+  ("kingdom_11_reinforcements_b", "kingdom_11_reinforcements_b", 0, 0, fac_commoners, 0, [(trp_deseret_militia, 4, 8),(trp_deseret_rifleman, 3, 6)]),
+  ("kingdom_11_reinforcements_c", "kingdom_11_reinforcements_c", 0, 0, fac_commoners, 0, [(trp_deseret_nauvoo_guard, 2, 5),(trp_deseret_danite_rider, 3, 6)]),
+  # === [1866-4KINGDOMS-END] ===
 ]

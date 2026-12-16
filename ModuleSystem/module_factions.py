@@ -43,6 +43,12 @@ factions = [
   ("kingdom_2", "Mexico", 0, 0.0, [("outlaws", -0.05),("deserters", -0.02),("kingdom_2", 0.9),("confederate_renegades", 0.1),("imperialists", -0.1),("scalphunters", 0.1),("indian_raiders", -0.1),("peasant_rebels", -0.1)], [], 0x8000),
   ("kingdom_3", "Apaches", 0, 0.0, [("outlaws", -0.05),("deserters", -0.02),("kingdom_3", 0.9),("scalphunters", -0.1),("indian_raiders", 0.1),("peasant_rebels", -0.1)], [], 0x9E0508),
   ("kingdom_4", "Comanches", 0, 0.0, [("outlaws", -0.05),("deserters", -0.02),("kingdom_4", 0.9),("scalphunters", -0.1),("indian_raiders", 0.1),("peasant_rebels", -0.1)], [], 0xFFFF00),
+  # === [1866-4KINGDOMS-START] ===
+  ("kingdom_5", "British_North_America", 0, 0.9, [("outlaws", -0.05),("deserters", -0.02),("kingdom_1", -0.1),("kingdom_5", 0.9),("kingdom_7", -0.15),("indian_raiders", -0.1),("peasant_rebels", -0.1)], [], 0xC82828),
+  ("kingdom_6", "French_Empire", 0, 0.9, [("outlaws", -0.05),("deserters", -0.02),("kingdom_1", -0.15),("kingdom_2", -0.6),("kingdom_6", 0.9),("imperialists", 0.5),("indian_raiders", -0.1),("peasant_rebels", -0.1)], [], 0x2048A8),
+  ("kingdom_7", "Sioux_Confederation", 0, 0.9, [("outlaws", -0.05),("deserters", -0.02),("kingdom_1", -0.65),("kingdom_3", 0.15),("kingdom_4", 0.2),("kingdom_5", -0.15),("kingdom_7", 0.9),("kingdom_8", -0.3),("scalphunters", -0.3),("indian_raiders", 0.1)], [], 0xD4882A),
+  ("kingdom_8", "State_of_Deseret", 0, 0.9, [("outlaws", -0.05),("deserters", -0.02),("kingdom_1", -0.1),("kingdom_3", -0.2),("kingdom_7", -0.3),("kingdom_8", 0.9),("indian_raiders", -0.2),("peasant_rebels", -0.1)], [], 0x7A49A5),
+  # === [1866-4KINGDOMS-END] ===
   ("unused_1", "none_1", 0, 0.0, [("unused_1", 0.9)], []),
   ("unused_2", "none_2", 0, 0.0, [("unused_2", 0.9)], []),
   ("unused_3", "none_3", 0, 0.0, [("unused_3", 0.9)], []),
@@ -77,4 +83,10 @@ factions = [
   ("noble_refugees", "Noble_Refugees", 0, 0.0, [("peasant_rebels", -1),("noble_refugees", 0.5)], []),
   ("bounty_hunters", "Bounty_Hunters", 0, 0.0, [("commoners", 1),("outlaws", 1),("deserters", 1),("player_faction", 1),("player_supporters_faction", 1),("peasant_rebels", 1),("bounty_hunters", 0.5)], []),
   ("ccoop_all_stars", "Coop All Stars", 0, 0.9, [], []),
+  # === [1866-4KINGDOMS-START] ===
+  ("culture_8", "British_North_America", 0, 0.9, [], []),
+  ("culture_9", "French_Empire", 0, 0.9, [], []),
+  ("culture_10", "Sioux_Confederation", 0, 0.9, [], []),
+  ("culture_11", "State_of_Deseret", 0, 0.9, [], []),
+  # === [1866-4KINGDOMS-END] ===
 ]
