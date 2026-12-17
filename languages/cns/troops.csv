@@ -1284,8 +1284,8 @@ trp_town_19_merchant|供 应 商
 trp_town_19_merchant_pl|供 应 商
 trp_town_19_horse_merchant|马 贩
 trp_town_19_horse_merchant_pl|马 贩
-trp_town_19_mayor|旧 金 山 治 安 官
-trp_town_19_mayor_pl|旧 金 山 治 安 官
+trp_town_19_mayor|蒙 特 雷 军 政 长 官
+trp_town_19_mayor_pl|蒙 特 雷 军 政 长 官
 trp_town_20_armorer|装 备 商 人
 trp_town_20_armorer_pl|装 备 商 人
 trp_town_20_weaponsmith|军 火 商 人
@@ -1296,8 +1296,8 @@ trp_town_20_merchant|供 应 商
 trp_town_20_merchant_pl|供 应 商
 trp_town_20_horse_merchant|马 贩
 trp_town_20_horse_merchant_pl|马 贩
-trp_town_20_mayor|蒙 特 雷 军 政 长 官
-trp_town_20_mayor_pl|蒙 特 雷 军 政 长 官
+trp_town_20_mayor|旧 金 山 治 安 官
+trp_town_20_mayor_pl|旧 金 山 治 安 官
 trp_town_21_armorer|装 备 商 人
 trp_town_21_armorer_pl|装 备 商 人
 trp_town_21_weaponsmith|军 火 商 人
@@ -1308,8 +1308,8 @@ trp_town_21_merchant|供 应 商
 trp_town_21_merchant_pl|供 应 商
 trp_town_21_horse_merchant|马 贩
 trp_town_21_horse_merchant_pl|马 贩
-trp_town_21_mayor|盐 湖 城 主 教
-trp_town_21_mayor_pl|盐 湖 城 主 教
+trp_town_21_mayor|奥 马 哈 市 长
+trp_town_21_mayor_pl|奥 马 哈 市 长
 trp_town_22_armorer|装 备 商 人
 trp_town_22_armorer_pl|装 备 商 人
 trp_town_22_weaponsmith|军 火 商 人
@@ -1320,8 +1320,8 @@ trp_town_22_merchant|供 应 商
 trp_town_22_merchant_pl|供 应 商
 trp_town_22_horse_merchant|马 贩
 trp_town_22_horse_merchant_pl|马 贩
-trp_town_22_mayor|丹 佛 执 法 官
-trp_town_22_mayor_pl|丹 佛 执 法 官
+trp_town_22_mayor|威 奇 托 酋 长
+trp_town_22_mayor_pl|威 奇 托 酋 长
 trp_town_23_armorer|装 备 商 人
 trp_town_23_armorer_pl|装 备 商 人
 trp_town_23_weaponsmith|军 火 商 人
@@ -1332,8 +1332,8 @@ trp_town_23_merchant|供 应 商
 trp_town_23_merchant_pl|供 应 商
 trp_town_23_horse_merchant|马 贩
 trp_town_23_horse_merchant_pl|马 贩
-trp_town_23_mayor|博 兹 曼 酋 长
-trp_town_23_mayor_pl|博 兹 曼 酋 长
+trp_town_23_mayor|黑 山 营 地 长 老
+trp_town_23_mayor_pl|黑 山 营 地 长 老
 trp_town_24_armorer|装 备 商 人
 trp_town_24_armorer_pl|装 备 商 人
 trp_town_24_weaponsmith|军 火 商 人
@@ -1344,5 +1344,141 @@ trp_town_24_merchant|供 应 商
 trp_town_24_merchant_pl|供 应 商
 trp_town_24_horse_merchant|马 贩
 trp_town_24_horse_merchant_pl|马 贩
-trp_town_24_mayor|温 哥 华 堡 代 理 商
-trp_town_24_mayor_pl|温 哥 华 堡 代 理 商
+trp_town_24_mayor|萨 克 拉 门 托 市 长
+trp_town_24_mayor_pl|萨 克 拉 门 托 市 长
+trp_town_25_armorer|装 备 商 人
+trp_town_25_armorer_pl|装 备 商 人
+trp_town_25_weaponsmith|军 火 商 人
+trp_town_25_weaponsmith_pl|军 火 商 人
+trp_town_25_tavernkeeper|酒 吧 老 板
+trp_town_25_tavernkeeper_pl|酒 吧 老 板
+trp_town_25_merchant|供 应 商
+trp_town_25_merchant_pl|供 应 商
+trp_town_25_horse_merchant|马 贩
+trp_town_25_horse_merchant_pl|马 贩
+trp_town_25_mayor|盐 湖 城 主 教
+trp_town_25_mayor_pl|盐 湖 城 主 教
+trp_town_26_armorer|装 备 商 人
+trp_town_26_armorer_pl|装 备 商 人
+trp_town_26_weaponsmith|军 火 商 人
+trp_town_26_weaponsmith_pl|军 火 商 人
+trp_town_26_tavernkeeper|酒 吧 老 板
+trp_town_26_tavernkeeper_pl|酒 吧 老 板
+trp_town_26_merchant|供 应 商
+trp_town_26_merchant_pl|供 应 商
+trp_town_26_horse_merchant|马 贩
+trp_town_26_horse_merchant_pl|马 贩
+trp_town_26_mayor|丹 佛 执 法 官
+trp_town_26_mayor_pl|丹 佛 执 法 官
+trp_town_27_armorer|装 备 商 人
+trp_town_27_armorer_pl|装 备 商 人
+trp_town_27_weaponsmith|军 火 商 人
+trp_town_27_weaponsmith_pl|军 火 商 人
+trp_town_27_tavernkeeper|酒 吧 老 板
+trp_town_27_tavernkeeper_pl|酒 吧 老 板
+trp_town_27_merchant|供 应 商
+trp_town_27_merchant_pl|供 应 商
+trp_town_27_horse_merchant|马 贩
+trp_town_27_horse_merchant_pl|马 贩
+trp_town_27_mayor|温 哥 华 堡 代 理 商
+trp_town_27_mayor_pl|温 哥 华 堡 代 理 商
+trp_town_28_armorer|装 备 商 人
+trp_town_28_armorer_pl|装 备 商 人
+trp_town_28_weaponsmith|军 火 商 人
+trp_town_28_weaponsmith_pl|军 火 商 人
+trp_town_28_tavernkeeper|酒 吧 老 板
+trp_town_28_tavernkeeper_pl|酒 吧 老 板
+trp_town_28_merchant|供 应 商
+trp_town_28_merchant_pl|供 应 商
+trp_town_28_horse_merchant|马 贩
+trp_town_28_horse_merchant_pl|马 贩
+trp_town_28_mayor|博 兹 曼 酋 长
+trp_town_28_mayor_pl|博 兹 曼 酋 长
+trp_kingdom_5_lord|芬 威 克 · 威 廉 姆 斯 将 军
+trp_kingdom_5_lord_pl|芬 威 克 · 威 廉 姆 斯 将 军
+trp_kingdom_6_lord|弗 朗 索 瓦 · 巴 赞 元 帅
+trp_kingdom_6_lord_pl|弗 朗 索 瓦 · 巴 赞 元 帅
+trp_kingdom_7_lord|红 云 酋 长
+trp_kingdom_7_lord_pl|红 云 酋 长
+trp_kingdom_8_lord|杨 百 翰 总 督
+trp_kingdom_8_lord_pl|杨 百 翰 总 督
+trp_lord_k5_1|加 尼 特 · 沃 尔 斯 利 上 校
+trp_lord_k5_1_pl|加 尼 特 · 沃 尔 斯 利 上 校
+trp_lord_k5_2|帕 特 里 克 · 罗 伯 逊 - 罗 斯 少 校
+trp_lord_k5_2_pl|帕 特 里 克 · 罗 伯 逊 - 罗 斯 少 校
+trp_lord_k5_3|威 廉 · 巴 特 勒 上 尉
+trp_lord_k5_3_pl|威 廉 · 巴 特 勒 上 尉
+trp_lord_k5_4|塞 缪 尔 · 贾 维 斯 上 校
+trp_lord_k5_4_pl|塞 缪 尔 · 贾 维 斯 上 校
+trp_lord_k5_5|亚 瑟 · 雷 德 弗 斯 上 尉
+trp_lord_k5_5_pl|亚 瑟 · 雷 德 弗 斯 上 尉
+trp_lord_k6_1|夏 尔 · 杜 埃 将 军
+trp_lord_k6_1_pl|夏 尔 · 杜 埃 将 军
+trp_lord_k6_2|皮 埃 尔 · 让 宁 格 罗 斯 上 校
+trp_lord_k6_2_pl|皮 埃 尔 · 让 宁 格 罗 斯 上 校
+trp_lord_k6_3|夏 尔 · 杜 潘 上 尉
+trp_lord_k6_3_pl|夏 尔 · 杜 潘 上 尉
+trp_lord_k6_4|奥 古 斯 特 · 德 · 卡 斯 塔 尼 上 校
+trp_lord_k6_4_pl|奥 古 斯 特 · 德 · 卡 斯 塔 尼 上 校
+trp_lord_k6_5|米 格 尔 · 米 拉 蒙 将 军
+trp_lord_k6_5_pl|米 格 尔 · 米 拉 蒙 将 军
+trp_lord_k7_1|疯 马
+trp_lord_k7_1_pl|疯 马
+trp_lord_k7_2|坐 牛
+trp_lord_k7_2_pl|坐 牛
+trp_lord_k7_3|高 尔 酋 长
+trp_lord_k7_3_pl|高 尔 酋 长
+trp_lord_k7_4|罗 马 鼻 酋 长
+trp_lord_k7_4_pl|罗 马 鼻 酋 长
+trp_lord_k7_5|斑 尾 酋 长
+trp_lord_k7_5_pl|斑 尾 酋 长
+trp_lord_k8_1|丹 尼 尔 · 韦 尔 斯 将 军
+trp_lord_k8_1_pl|丹 尼 尔 · 韦 尔 斯 将 军
+trp_lord_k8_2|波 特 · 罗 克 韦 尔
+trp_lord_k8_2_pl|波 特 · 罗 克 韦 尔
+trp_lord_k8_3|洛 特 · 史 密 斯 上 校
+trp_lord_k8_3_pl|洛 特 · 史 密 斯 上 校
+trp_lord_k8_4|沃 伦 · 斯 诺 少 校
+trp_lord_k8_4_pl|沃 伦 · 斯 诺 少 校
+trp_lord_k8_5|罗 伯 特 · 伯 顿 上 尉
+trp_lord_k8_5_pl|罗 伯 特 · 伯 顿 上 尉
+trp_can_militia|加 拿 大 民 兵
+trp_can_militia_pl|加 拿 大 民 兵
+trp_can_regular|加 拿 大 线 列 步 兵
+trp_can_regular_pl|加 拿 大 线 列 步 兵
+trp_can_toronto_rifle|皇 家 多 伦 多 步 枪 手
+trp_can_toronto_rifle_pl|皇 家 多 伦 多 步 枪 手
+trp_can_redcoat_vet|红 衫 军 精 锐 近 卫
+trp_can_redcoat_vet_pl|红 衫 军 精 锐 近 卫
+trp_can_mounted_rifle|加 拿 大 骑 马 步 枪 兵
+trp_can_mounted_rifle_pl|加 拿 大 骑 马 步 枪 兵
+trp_fr_voltigeur|法 军 轻 步 兵
+trp_fr_voltigeur_pl|法 军 轻 步 兵
+trp_fr_ligne_81|第 81 线 列 团 步 枪 兵
+trp_fr_ligne_81_pl|第 81 线 列 团 步 枪 兵
+trp_fr_legion_inf|法 国 外 籍 军 团 步 兵
+trp_fr_legion_inf_pl|法 国 外 籍 军 团 步 兵
+trp_fr_legion_cav|法 国 外 籍 军 团 骑 兵
+trp_fr_legion_cav_pl|法 国 外 籍 军 团 骑 兵
+trp_fr_hussar|法 兰 西 帝 国 骠 骑 兵
+trp_fr_hussar_pl|法 兰 西 帝 国 骠 骑 兵
+trp_sioux_hunter|拉 科 塔 猎 手
+trp_sioux_hunter_pl|拉 科 塔 猎 手
+trp_sioux_brave|拉 科 塔 勇 士
+trp_sioux_brave_pl|拉 科 塔 勇 士
+trp_sioux_rider|拉 科 塔 连 发 枪 骑 手
+trp_sioux_rider_pl|拉 科 塔 连 发 枪 骑 手
+trp_sioux_dog_soldier|夏 延 狗 战 士
+trp_sioux_dog_soldier_pl|夏 延 狗 战 士
+trp_sioux_war_chief|拉 科 塔 战 争 领 袖
+trp_sioux_war_chief_pl|拉 科 塔 战 争 领 袖
+trp_deseret_settler|德 瑟 雷 特 志 愿 兵
+trp_deseret_settler_pl|德 瑟 雷 特 志 愿 兵
+trp_deseret_militia|纳 府 军 团 民 兵
+trp_deseret_militia_pl|纳 府 军 团 民 兵
+trp_deseret_rifleman|纳 府 军 团 步 枪 手
+trp_deseret_rifleman_pl|纳 府 军 团 步 枪 手
+trp_deseret_nauvoo_guard|纳 府 军 团 神 射 手
+trp_deseret_nauvoo_guard_pl|纳 府 军 团 神 射 手
+trp_deseret_danite_rider|丹 奈 特 游 骑 兵
+trp_deseret_danite_rider_pl|丹 奈 特 游 骑 兵

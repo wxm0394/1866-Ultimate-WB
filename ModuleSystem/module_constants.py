@@ -135,11 +135,11 @@ main_towns_end        = "p_town_1b"
 hotels_begin          = "p_town_1b"
 hotels_end            = "p_castle_1"
 frontier_towns_begin  = "p_town_placeholder_01"
-frontier_towns_end    = "p_town_placeholder_07"
+frontier_towns_end    = "p_castle_1"
 
 # Max distance (map units) for quest destinations; the original Texas map spans ~215 units.
 quest_target_max_distance = 250
 
 # Bump whenever faction/troop/party IDs shift (old saves become incompatible).
 # 2 = 8-kingdom update (commit 987f1eb) + P0 merchant fix.
-mod_save_version = 2
+mod_save_version = 3
