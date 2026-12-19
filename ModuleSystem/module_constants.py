@@ -120,4 +120,26 @@ slot_agent_in_square               = 99
 slot_agent_horse_reared_cooldown   = 100
 
 
+# ---------------------------------------------------------------------------------------------
+# [P0 1866-v2] Town ranges
+#   p_town_1 .. p_town_9            : main towns (original 1866)
+#   p_town_1b .. p_village_17b      : hotels (minor walled centres, gang-owned)
+#   p_town_placeholder_01 .. _06    : Western frontier towns of kingdoms 5-8 (FULL towns)
+#   p_town_placeholder_07 .. _10    : disabled placeholders (legacy: still treated like hotels)
+# Legacy code used [p_town_1b, p_castle_1) to mean "hotel"; that range now also contains the
+# frontier towns, so every such check MUST be paired with
+#   (neg|is_between, <party>, frontier_towns_begin, frontier_towns_end)
+# ---------------------------------------------------------------------------------------------
+main_towns_begin      = "p_town_1"
+main_towns_end        = "p_town_1b"
+hotels_begin          = "p_town_1b"
+hotels_end            = "p_castle_1"
+frontier_towns_begin  = "p_town_placeholder_01"
+frontier_towns_end    = "p_castle_1"
 
+# Max distance (map units) for quest destinations; the original Texas map spans ~215 units.
+quest_target_max_distance = 250
+
+# Bump whenever faction/troop/party IDs shift (old saves become incompatible).
+# 2 = 8-kingdom update (commit 987f1eb) + P0 merchant fix.
+mod_save_version = 3

@@ -472,5 +472,7 @@ script_cf_player_scalp_nearest_dead = 470
 script_sell_all_scalps_for_bounty = 471
 script_cf_toggle_infantry_square = 472
 script_cf_infantry_square_anti_cavalry_tick = 473
+script_get_random_major_town = 474
+script_get_random_major_town_near = 475
 
 

@@ -255,7 +255,8 @@ simple_triggers = [
       (party_get_slot, ":var3", ":var2", 49),
       (party_get_slot, ":var4", ":var2", 50),
       (try_begin),
-        (is_between, ":var2", "p_town_1b", "p_castle_1"),
+        (is_between, ":var2", hotels_begin, hotels_end),
+        (neg|is_between, ":var2", frontier_towns_begin, frontier_towns_end), # [P0] frontier towns earn full-town income
         (store_mul, ":var5", ":var4", 7),
         (val_add, ":var5", 300),
       (else_try),
@@ -2836,5 +2837,14 @@ simple_triggers = [
       (assign, reg3, ":total_brothels"),
       (display_message, "@[Saloon Brothels] Weekly dividend from your {reg3} establishments: ${reg1}.{reg2}", 0xFF22DD22),
     (try_end),
+  ]),
+
+  # [P0] Old-save guard: "$g_1866_save_version" is set in game_start; saves made before the
+  # 8-kingdom update read 0 here. IDs have shifted, so tell the player once to start a new game.
+  (0.1,
+  [
+    (lt, "$g_1866_save_version", mod_save_version),
+    (assign, "$g_1866_save_version", mod_save_version),
+    (dialog_box, "@This save was created with an older version of 1866 Ultimate WB. Faction, troop and town IDs changed in the 8-kingdom update, so this campaign will be unstable. Please start a new game.", "@Incompatible save"),
   ]),
 ]
