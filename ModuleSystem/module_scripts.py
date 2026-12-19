@@ -150,6 +150,12 @@ scripts = [
     (faction_set_slot, "fac_kingdom_2", 90, 1),
     (faction_set_slot, "fac_kingdom_3", 90, 1),
     (faction_set_slot, "fac_kingdom_4", 90, 1),
+    # === [1866-4KINGDOMS-START] ===
+    (faction_set_slot, "fac_kingdom_5", 90, 1),
+    (faction_set_slot, "fac_kingdom_6", 90, 1),
+    (faction_set_slot, "fac_kingdom_7", 90, 1),
+    (faction_set_slot, "fac_kingdom_8", 90, 1),
+    # === [1866-4KINGDOMS-END] ===
     (faction_set_slot, "fac_confederate_renegades", 90, 1),
     (faction_set_slot, "fac_imperialists", 90, 1),
     (faction_set_slot, "fac_scalphunters", 90, -1),
@@ -18083,6 +18089,20 @@ scripts = [
     (else_try),
       (eq, ":var1", "fac_kingdom_4"),
       (assign, ":var2", 8),
+      # === [1866-4KINGDOMS-START] ===
+    (else_try),
+      (eq, ":var1", "fac_kingdom_5"),
+      (assign, ":var2", 1),
+    (else_try),
+      (eq, ":var1", "fac_kingdom_6"),
+      (assign, ":var2", 2),
+    (else_try),
+      (eq, ":var1", "fac_kingdom_7"),
+      (assign, ":var2", 8),
+    (else_try),
+      (eq, ":var1", "fac_kingdom_8"),
+      (assign, ":var2", 1),
+      # === [1866-4KINGDOMS-END] ===
     (else_try),
       (assign, ":var2", 0),
     (try_end),

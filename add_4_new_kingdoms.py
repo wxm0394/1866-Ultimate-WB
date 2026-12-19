@@ -428,6 +428,40 @@ def patch_module_scripts():
     with open(path, "r", encoding="utf-8") as f:
         src = strip_marked_blocks(f.read())
 
+    # 0a. Lawful/regular faction flag (slot 90 = 1) for kingdom_5..8 (matching kingdom_1..4)
+    s90_block = f"""    {MARK_START}
+    (faction_set_slot, "fac_kingdom_5", 90, 1),
+    (faction_set_slot, "fac_kingdom_6", 90, 1),
+    (faction_set_slot, "fac_kingdom_7", 90, 1),
+    (faction_set_slot, "fac_kingdom_8", 90, 1),
+    {MARK_END}
+"""
+    pat_s90 = re.compile(r'([ \t]*\(faction_set_slot, "fac_kingdom_4", 90, 1\),\n)')
+    if not pat_s90.search(src):
+        raise RuntimeError("Could not find fac_kingdom_4 slot 90 anchor")
+    src = pat_s90.sub(r"\1" + s90_block, src, count=1)
+
+    # 0b. Music culture mapping for kingdom_5..8 in get_culture_with_party_faction_for_music
+    music_block = f"""      {MARK_START}
+    (else_try),
+      (eq, ":var1", "fac_kingdom_5"),
+      (assign, ":var2", 1),
+    (else_try),
+      (eq, ":var1", "fac_kingdom_6"),
+      (assign, ":var2", 2),
+    (else_try),
+      (eq, ":var1", "fac_kingdom_7"),
+      (assign, ":var2", 8),
+    (else_try),
+      (eq, ":var1", "fac_kingdom_8"),
+      (assign, ":var2", 1),
+      {MARK_END}
+"""
+    pat_music = re.compile(r'([ \t]*\(eq, ":var1", "fac_kingdom_4"\),\n[ \t]*\(assign, ":var2", 8\),\n)')
+    if not pat_music.search(src):
+        raise RuntimeError("Could not find fac_kingdom_4 music culture anchor")
+    src = pat_music.sub(r"\1" + music_block, src, count=1)
+
     # 1. Tier-1 troop slots for culture_8..11
     t1_block = f"""    {MARK_START}
     (faction_set_slot, "fac_culture_8", slot_faction_tier_1_troop, "trp_can_militia"),
