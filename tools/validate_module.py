@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-1866-Ultimate-WB Automated 6-Layer Module Validator (tools/validate_module.py)
+1866-Ultimate-WB Automated 7-Layer Module Validator (tools/validate_module.py)
 Verifies recruitment, economy, field battles, P0 merchant invariants, 40 frontier
 settlements, ID alignment, and Simplified Chinese (languages/cns) coverage.
 
@@ -377,6 +377,66 @@ def check_layer6_cns_localization():
         ok(f"languages/cns/troops.csv covers all {len(req_trp)} new kings, lords, troops & dedicated merchants")
 
 
+
+def check_layer7_phase1_6_and_lore():
+    print("\n[Layer 7] Phase 1-6 Mechanics Wiring, Lore Hygiene & Western Bows")
+    mt_src = read_ms("module_mission_templates.py")
+    st_src = read_ms("module_strings.py")
+    it_src = read_ms("module_items.py")
+
+    # 1. All 14 Phase 1-6 reusable triggers wired inside lead_charge
+    required_triggers = [
+        "common_revolver_fanning_toggle_trigger",
+        "common_revolver_fanning_fire_trigger",
+        "common_wagon_fort_spawn_trigger",
+        "common_wagon_fort_ammo_resupply_trigger",
+        "common_wagon_fort_reset_trigger",
+        "common_infantry_square_trigger",
+        "common_infantry_square_tick_trigger",
+        "common_dynamite_plant_trigger",
+        "common_dynamite_fuse_tick_trigger",
+        "common_scalping_field_trigger",
+        "common_1866_deathcam_init",
+        "common_1866_deathcam_start",
+        "common_1866_deathcam_move",
+        "common_1866_deathcam_rotate",
+    ]
+    m_lc = re.search(r'\("lead_charge",.*?(?=\n  \("[a-z0-9_]+",\s*mtf_|\Z)', mt_src, re.S)
+    if not m_lc:
+        fail("Could not locate lead_charge template in module_mission_templates.py")
+    else:
+        lc = m_lc.group(0)
+        missing_tr = [t for t in required_triggers if t not in lc]
+        if missing_tr:
+            fail(f"Phase 1-6 triggers missing from lead_charge: {missing_tr}")
+        else:
+            ok(f"All {len(required_triggers)}/{len(required_triggers)} Phase 1-6 triggers wired in lead_charge")
+
+    # 2. Zero leaked Calradia / pretender lore terms in module_strings.py
+    calradia_pat = re.compile(
+        r'\b(Swadian|Swadians|Swadia|Vaegir|Vaegirs|Khergit|Khergits|Nord|Nords|Rhodok|Rhodoks|'
+        r'Isolla|Valdym|Dustum|Lethwin|Kastor|Harlaus|Graveth|Sanjar|Yaroglek|Ragnar|Calradia|Calradian)\b',
+        re.I,
+    )
+    leaks = sorted(set(calradia_pat.findall(st_src)))
+    if leaks:
+        fail(f"Residual Calradia/pretender terms in module_strings.py: {leaks}")
+    else:
+        ok("Zero residual Calradia/pretender terms in module_strings.py")
+
+    # 3. Native bows re-cored to 1866-era thresholds
+    bow_ids = ["hunting_bow", "short_bow", "nomad_bow", "long_bow", "khergit_bow", "strong_bow", "war_bow"]
+    weak_bows = []
+    for bid in bow_ids:
+        m = re.search(rf'^\s*\["{bid}",[^\n]*shoot_speed\((\d+)\)\|thrust_damage\((\d+),\s*pierce\)', it_src, re.M)
+        if not m or int(m.group(1)) < 56 or int(m.group(2)) < 28:
+            weak_bows.append(bid)
+    if weak_bows:
+        fail(f"Bows below 1866-era thresholds (shoot_speed>=56, damage>=28p): {weak_bows}")
+    else:
+        ok(f"All {len(bow_ids)}/{len(bow_ids)} purchasable bows re-cored to 1866-era ballistic thresholds")
+
+
 def main():
     print(f"=== 1866-Ultimate-WB Automated Validator ({REPO_DIR}) ===")
     check_layer1_syntax_and_ids()
@@ -385,6 +445,7 @@ def main():
     check_layer4_settlements_and_battles()
     check_layer5_polish_advisories()
     check_layer6_cns_localization()
+    check_layer7_phase1_6_and_lore()
 
     print("\n=== SUMMARY ===")
     print(f"  PASS: {len(passes)} | WARN: {len(warnings)} | FAIL: {len(failures)}")

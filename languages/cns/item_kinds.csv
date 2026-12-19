@@ -960,19 +960,12 @@ itm_iron_throwing_tomahawks|印 第 安 铁 制 投 斧
 itm_iron_throwing_tomahawks_pl|印 第 安 铁 制 投 斧 
 itm_stone_throwing_tomahawks|印 第 安 石 投 斧 
 itm_stone_throwing_tomahawks_pl|印 第 安 石 投 斧 
-itm_hunting_bow|猎 弓 
 itm_hunting_bow_pl|猎 弓 
-itm_short_bow|短 弓 
 itm_short_bow_pl|短 弓 
-itm_nomad_bow|游 牧 弓 
 itm_nomad_bow_pl|游 牧 弓 
-itm_long_bow|长 弓 
 itm_long_bow_pl|长 弓 
-itm_khergit_bow|反 曲 弓 
 itm_khergit_bow_pl|反 曲 弓 
-itm_strong_bow|硬 弓 
 itm_strong_bow_pl|硬 弓 
-itm_war_bow|战 弓 
 itm_war_bow_pl|战 弓 
 itm_dynamite|炸 药 
 itm_dynamite_pl|炸 药 
@@ -1234,3 +1227,10 @@ itm_henry_a_melee_pl|亨利连发步枪 (枪托近战模式)
 itm_winchester_carbine_melee|温彻斯特卡宾枪 (枪托近战模式)
 itm_winchester_carbine_melee_pl|温彻斯特卡宾枪 (枪托近战模式)
 itm_coachgun_melee|马车霰弹枪 (枪托近战模式)
+itm_hunting_bow|平 原 猎 弓
+itm_short_bow|边 疆 短 弓
+itm_nomad_bow|科 曼 奇 骑 弓
+itm_long_bow|欧 塞 奇 长 弓
+itm_khergit_bow|阿 帕 奇 反 曲 弓
+itm_strong_bow|拉 科 塔 角 弓
+itm_war_bow|大 平 原 战 弓
