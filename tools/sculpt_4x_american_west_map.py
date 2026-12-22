@@ -2,9 +2,10 @@
 # -*- coding: utf-8 -*-
 """
 sculpt_4x_american_west_map.py
-Real-DEM 1866 American West 4x Topographic Map Sculptor for 1866-Ultimate-WB.
+HD Real-DEM 1866 American West 4x Topographic Map Sculptor for 1866-Ultimate-WB.
 
-Uses REAL Earth elevation data (AWS Open Data / Mapzen Terrarium DEM tiles, USGS/SRTM/GEBCO)
+Refined against OpenTopoMap (https://opentopomap.org/#map=5/37.632/-107.754) using
+REAL Earth elevation data (AWS Open Data / Mapzen Terrarium DEM tiles, Zoom 6 by default)
 georeferenced directly to the authentic 1866 map's real-world coordinates:
   - Authentic 1866 bottom-right quadrant (5,492 verts, 10,708 faces, 100% untouched):
       X in [-234.074, 248.866] <-> Longitude 112.0°W .. 100.0°W
@@ -13,14 +14,19 @@ georeferenced directly to the authentic 1866 map's real-world coordinates:
       X in [-717.014, 248.866] <-> Longitude 124.0°W .. 100.0°W
       Y in [-272.550, 811.112] <-> Latitude   28.0°N ..  46.0°N
 
-Features:
-  - True Pacific Ocean coastline, Baja California, Gulf of California, San Francisco Bay,
-    Monterey Bay, California Central Valley, Sierra Nevada, Cascade Range, Great Basin,
-    Wasatch Range, Great Salt Lake, Colorado Plateau, Rocky Mountains, Black Hills, and Great Plains.
-  - Real GPS-referenced major Western rivers (Colorado, Sacramento, San Joaquin, Snake,
-    Platte, Arkansas, Missouri) with navigable river fords.
+HD OpenTopoMap Refinements:
+  - Zoom-6 Terrarium DEM (~1.8 km/px) + local ridge-prominence extraction so corrugated
+    Great Basin ranges, Sierra Nevada, Cascades, Rockies, Black Hills, California Central
+    Valley, Willamette Valley, and Snake River Plain crescent match OpenTopoMap relief.
+  - High-density 4.0-unit mesh (~55k verts / ~108k faces, safely under Warband's 65,535 cap).
+  - 9 GPS-accurate inland lakes (Great Salt Lake, Utah Lake, Lake Tahoe, Pyramid Lake,
+    Mono Lake, Upper Klamath Lake, Bear Lake, Salton Sea, Yellowstone Lake).
+  - 12 major Western rivers (Colorado, Sacramento, San Joaquin, Columbia, Willamette,
+    Snake, Green, Humboldt, Platte, Arkansas, Upper Missouri/Yellowstone, Upper Rio Grande)
+    with 15 navigable historical river fords.
+  - 7 passable historic mountain passes (Donner, Cajon, South, Bozeman, Columbia Gorge,
+    Siskiyou/Klamath, Raton) + automatic 40/40 frontier settlement dry/walkable landing pads.
   - Zipper-stitched seamlessly onto the original 1866 map (0 non-manifold edges, upward normals).
-  - Caches downloaded DEM tiles in tools/.dem_cache/ for instant subsequent runs.
 
 Usage:
   # Run on your real local 1866_Ultimate_WB repo (reads map.txt, updates map.txt + module.ini):
@@ -31,7 +37,6 @@ Usage:
 """
 
 import argparse
-import io
 import math
 import os
 import re
@@ -44,32 +49,35 @@ REPO_DIR = "/home/wxm/项目/1011-1866/1866_ultimate_reboot"
 GAME_MODULE_DIR = "/home/wxm/GOG Games/Mount Blade Warband/game/Modules/1866_Ultimate_WB"
 
 # Warband 1866 terrain IDs (matching tools/render_map_to_png.py)
-RT_WATER = 0            # Deep Water / Pacific Ocean / Gulf of California / Great Salt Lake
+RT_WATER = 0            # Deep Water / Pacific Ocean / Gulf of California / Inland Lakes
 RT_MOUNTAIN = 1         # Western Red Sandstone / Impassable Mountain Ridge
-RT_STEPPE = 2           # Steppe Plateau (Great Basin / High Plains)
-RT_PLAINS = 3           # Great Plains / Central Valley
+RT_STEPPE = 2           # Steppe Plateau (Great Basin / High Plains / Snake River Plain)
+RT_PLAINS = 3           # Great Plains / California Central Valley / Willamette Valley
 RT_SNOW = 4             # High Alpine Snow Peaks (Sierra / Rockies / Cascades)
-RT_DESERT = 5           # Sonoran / Mojave / Great Basin Desert
+RT_DESERT = 5           # Sonoran / Mojave / Baja / Great Basin Desert
 RT_FORD = 7             # River Ford (passable crossing)
 RT_RIVER = 8            # Major River Channel
 RT_MTN_FOREST = 9       # Mountain Pine Forest (Sierra, Rockies, Cascades, Black Hills)
-RT_STEPPE_FOREST = 10   # Steppe Woodland / Foothills
-RT_FOREST = 11          # Valley & Coastal Forest (Pacific NW, River Valleys)
+RT_STEPPE_FOREST = 10   # Steppe Woodland / Basin-and-Range Ridges / Foothills
+RT_FOREST = 11          # Lush Coastal & Valley Forest (Pacific NW, River Valleys)
 RT_SNOW_FOREST = 12     # Sub-alpine Snow Forest
 
+IMPASSABLE_TERRAINS = {RT_WATER, RT_MOUNTAIN, RT_RIVER, RT_SNOW}
+
+# OpenTopoMap-inspired hypsometric preview palette (for visual verification PNG only)
 PALETTE_RGB = {
-    0: (24, 58, 104),
-    1: (176, 82, 46),
-    2: (196, 176, 128),
-    3: (166, 162, 104),
-    4: (242, 245, 248),
-    5: (224, 194, 132),
-    7: (106, 182, 228),
-    8: (40, 114, 178),
-    9: (60, 104, 54),
-    10: (122, 138, 80),
-    11: (70, 126, 54),
-    12: (202, 216, 224),
+    0: (18, 66, 124),       # Deep Pacific / Gulf / Lakes
+    1: (166, 74, 42),       # Steep Alpine / Red Sandstone Mountain
+    2: (204, 174, 122),     # High Plateau / Steppe
+    3: (126, 176, 94),      # Lush Lowland Plains / Central Valley / Willamette
+    4: (242, 246, 250),     # Alpine Snow Peaks
+    5: (228, 198, 140),     # Sonoran / Mojave / Baja Desert
+    7: (116, 192, 232),     # Navigable River Ford
+    8: (42, 126, 192),      # Major River Channel
+    9: (124, 92, 52),       # Mountain Conifer Slopes (warm brownish-olive relief)
+    10: (172, 126, 76),     # Basin-and-Range Ridges / Foothills
+    11: (66, 138, 64),      # Pacific NW & Valley Forest
+    12: (204, 218, 228),    # Sub-Alpine Snow Forest
 }
 
 # Authentic 1866 bottom-right quadrant bounding box <-> Real-World Geographic Extent
@@ -102,7 +110,7 @@ def lonlat_to_xy(lon, lat):
 
 
 # ---------------------------------------------------------------------------
-# Real-World DEM Loader (AWS Open Data Mapzen Terrarium Tiles, Zoom 6)
+# Real-World DEM Loader (AWS Open Data Mapzen Terrarium Tiles, Zoom 6 Default)
 # ---------------------------------------------------------------------------
 def lonlat_to_tile_xy(lon, lat, z):
     n = 2 ** z
@@ -113,9 +121,9 @@ def lonlat_to_tile_xy(lon, lat, z):
 
 
 class RealWorldDEM:
-    """Downloads, caches, and bilinearly interpolates real Earth elevation (meters)."""
+    """Downloads, caches, and bilinearly interpolates real Earth elevation + local relief."""
 
-    def __init__(self, zoom=5, cache_dir=None):
+    def __init__(self, zoom=6, cache_dir=None):
         self.zoom = zoom
         self.cache_dir = cache_dir or os.path.join(os.path.dirname(os.path.abspath(__file__)), ".dem_cache")
         os.makedirs(self.cache_dir, exist_ok=True)
@@ -126,7 +134,7 @@ class RealWorldDEM:
         if not os.path.exists(fname):
             url = f"https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{self.zoom}/{x}/{y}.png"
             last_err = None
-            for attempt in range(4):
+            for _attempt in range(4):
                 try:
                     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
                     with urllib.request.urlopen(req, timeout=20) as resp:
@@ -157,73 +165,168 @@ class RealWorldDEM:
             for cx, tx in enumerate(range(self.ix0, self.ix1 + 1)):
                 tile = self._fetch_tile(tx, ty)
                 self.mosaic[ry * 256:(ry + 1) * 256, cx * 256:(cx + 1) * 256] = tile
-        # Light land-only 3x3 smoothing (2 passes) to eliminate single-triangle DEM noise while preserving sharp coastlines
-        land_mask = self.mosaic > 1.0
-        for _ in range(2):
-            m = self.mosaic
-            padded = np.pad(m, 1, mode="edge")
-            smooth = (
-                padded[:-2, :-2] + 2 * padded[:-2, 1:-1] + padded[:-2, 2:]
-                + 2 * padded[1:-1, :-2] + 4 * padded[1:-1, 1:-1] + 2 * padded[1:-1, 2:]
-                + padded[2:, :-2] + 2 * padded[2:, 1:-1] + padded[2:, 2:]
-            ) / 16.0
-            self.mosaic = np.where(land_mask, smooth, m)
-        print(f"DEM mosaic ready: shape={self.mosaic.shape}, elev=[{self.mosaic.min():.1f}m, {self.mosaic.max():.1f}m]")
 
-    def sample_meters(self, lon, lat):
+        # Single light land-only 3x3 smoothing pass to remove pixel jitter while preserving sharp ridges & bays
+        land_mask = self.mosaic > 1.0
+        padded = np.pad(self.mosaic, 1, mode="edge")
+        smooth = (
+            padded[:-2, :-2] + 2 * padded[:-2, 1:-1] + padded[:-2, 2:]
+            + 2 * padded[1:-1, :-2] + 4 * padded[1:-1, 1:-1] + 2 * padded[1:-1, 2:]
+            + padded[2:, :-2] + 2 * padded[2:, 1:-1] + padded[2:, 2:]
+        ) / 16.0
+        self.mosaic = np.where(land_mask, smooth, self.mosaic)
+
+        # Compute local topographic prominence (elev - broad regional mean) for Basin-and-Range & ridge clarity
+        r_px = max(6, int(round(12 * (2 ** (self.zoom - 5)))))
+        cs = np.cumsum(np.pad(self.mosaic, ((r_px + 1, r_px), (r_px + 1, r_px)), mode="edge"), axis=0)
+        cs = np.cumsum(cs, axis=1)
+        h, w = self.mosaic.shape
+        area = float((2 * r_px + 1) ** 2)
+        local_mean = (
+            cs[2 * r_px + 1:2 * r_px + 1 + h, 2 * r_px + 1:2 * r_px + 1 + w]
+            - cs[:h, 2 * r_px + 1:2 * r_px + 1 + w]
+            - cs[2 * r_px + 1:2 * r_px + 1 + h, :w]
+            + cs[:h, :w]
+        ) / area
+        self.prominence = np.where(land_mask, self.mosaic - local_mean, 0.0).astype(np.float32)
+
+        print(
+            f"DEM mosaic ready: shape={self.mosaic.shape}, "
+            f"elev=[{self.mosaic.min():.1f}m, {self.mosaic.max():.1f}m]"
+        )
+
+    def _bilinear(self, grid, lon, lat):
         tx, ty = lonlat_to_tile_xy(lon, lat, self.zoom)
         px = (tx - self.ix0) * 256.0
         py = (ty - self.iy0) * 256.0
-        h, w = self.mosaic.shape
+        h, w = grid.shape
         px = max(0.0, min(w - 1.001, px))
         py = max(0.0, min(h - 1.001, py))
         x0, y0 = int(px), int(py)
         dx, dy = px - x0, py - y0
-        v00 = self.mosaic[y0, x0]
-        v10 = self.mosaic[y0, x0 + 1]
-        v01 = self.mosaic[y0 + 1, x0]
-        v11 = self.mosaic[y0 + 1, x0 + 1]
+        v00 = grid[y0, x0]
+        v10 = grid[y0, x0 + 1]
+        v01 = grid[y0 + 1, x0]
+        v11 = grid[y0 + 1, x0 + 1]
         return float((v00 * (1 - dx) + v10 * dx) * (1 - dy) + (v01 * (1 - dx) + v11 * dx) * dy)
 
+    def sample_meters(self, lon, lat):
+        return self._bilinear(self.mosaic, lon, lat)
+
+    def sample_prominence(self, lon, lat):
+        return self._bilinear(self.prominence, lon, lat)
+
 
 # ---------------------------------------------------------------------------
-# Real-World GPS Polylines for Major Western Rivers & Fords (lon, lat)
+# GPS-Accurate Inland Lakes, Major Western Rivers, Fords & Historic Passes
 # ---------------------------------------------------------------------------
+# (name, lon_min, lon_max, lat_min, lat_max, max_elev_m)
+INLAND_LAKES = [
+    ("Great Salt Lake",   -113.15, -111.95, 40.65, 41.72, 1300.0),
+    ("Utah Lake",         -111.94, -111.70, 40.04, 40.38, 1390.0),
+    ("Lake Tahoe",        -120.20, -119.90, 38.90, 39.26, 1930.0),
+    ("Pyramid Lake",      -119.72, -119.40, 39.82, 40.22, 1210.0),
+    ("Mono Lake",         -119.16, -118.84, 37.92, 38.09, 1980.0),
+    ("Upper Klamath Lake",-122.10, -121.74, 42.18, 42.56, 1285.0),
+    ("Bear Lake",         -111.43, -111.24, 41.84, 42.16, 1835.0),
+    ("Salton Sea",        -116.16, -115.54, 33.08, 33.56,  -25.0),
+    ("Yellowstone Lake",  -110.56, -110.18, 44.28, 44.58, 2385.0),
+]
+
 RIVERS_LONLAT = [
     # Colorado River (Rockies -> Grand Canyon -> Yuma -> Gulf of California)
     ([(-105.8, 40.3), (-107.3, 39.6), (-108.6, 39.1), (-109.6, 38.5), (-110.5, 37.5),
       (-111.5, 36.8), (-112.1, 36.1), (-113.5, 35.8), (-114.6, 36.0), (-114.6, 34.8),
-      (-114.5, 33.6), (-114.6, 32.7), (-114.9, 31.8)], 5.6),
+      (-114.5, 33.6), (-114.6, 32.7), (-114.9, 31.8)], 4.4),
+    # Green River (Wyoming -> Eastern Utah -> Colorado River confluence)
+    ([(-109.9, 43.1), (-110.0, 41.9), (-109.5, 40.9), (-109.6, 39.9), (-110.1, 38.9), (-109.9, 38.2)], 3.4),
     # Sacramento & San Joaquin Rivers (California Central Valley -> SF Bay)
-    ([(-122.4, 41.2), (-122.2, 40.1), (-121.8, 39.2), (-121.5, 38.6), (-122.1, 38.05)], 4.8),
-    ([(-119.8, 36.8), (-120.8, 37.3), (-121.3, 37.95), (-122.0, 38.05)], 4.4),
+    ([(-122.4, 41.2), (-122.2, 40.1), (-121.8, 39.2), (-121.5, 38.6), (-122.1, 38.05)], 4.0),
+    ([(-119.8, 36.8), (-120.8, 37.3), (-121.3, 37.95), (-122.0, 38.05)], 3.6),
+    # Columbia River (Oregon/Washington border -> Columbia Gorge -> Pacific Ocean)
+    ([(-118.9, 46.0), (-119.6, 45.9), (-120.7, 45.7), (-121.5, 45.7), (-122.6, 45.65),
+      (-123.3, 46.15), (-124.0, 46.25)], 4.6),
+    # Willamette River (Eugene -> Fort Vancouver)
+    ([(-123.1, 44.0), (-123.2, 44.6), (-123.0, 45.0), (-122.7, 45.55)], 3.4),
     # Snake River (Yellowstone/Teton -> Southern Idaho Plain -> Oregon/Idaho border)
     ([(-110.7, 43.5), (-112.1, 43.5), (-112.9, 42.7), (-114.5, 42.6), (-116.0, 43.0),
-      (-117.0, 43.8), (-116.8, 45.2), (-117.0, 46.1)], 5.0),
+      (-117.0, 43.8), (-116.8, 45.2), (-117.0, 46.1)], 4.2),
+    # Humboldt River (Northern Nevada emigrant corridor)
+    ([(-115.2, 41.1), (-115.8, 40.8), (-116.8, 40.7), (-117.7, 40.95), (-118.5, 40.2)], 3.0),
     # North & South Platte Rivers (Wyoming/Colorado Rockies -> Nebraska Great Plains)
-    ([(-106.5, 41.2), (-106.3, 42.8), (-104.5, 42.2), (-102.5, 41.4), (-100.0, 41.1)], 5.0),
+    ([(-106.5, 41.2), (-106.3, 42.8), (-104.5, 42.2), (-102.5, 41.4), (-100.0, 41.1)], 4.2),
     # Arkansas River (Colorado Rockies -> Kansas Great Plains)
-    ([(-106.3, 39.2), (-105.2, 38.4), (-103.5, 38.1), (-101.8, 38.0), (-100.0, 37.75)], 4.8),
+    ([(-106.3, 39.2), (-105.2, 38.4), (-103.5, 38.1), (-101.8, 38.0), (-100.0, 37.75)], 4.0),
     # Upper Missouri / Yellowstone River (Montana -> North Dakota)
-    ([(-111.0, 45.7), (-109.5, 45.6), (-107.8, 46.0), (-105.8, 46.4), (-104.0, 47.9)], 5.2),
-    ([(-104.2, 45.8), (-102.5, 45.2), (-100.3, 44.4), (-99.8, 43.5)], 5.0),
+    ([(-111.0, 45.7), (-109.5, 45.6), (-107.8, 46.0), (-105.8, 46.4), (-104.0, 47.9)], 4.2),
+    ([(-104.2, 45.8), (-102.5, 45.2), (-100.3, 44.4), (-99.8, 43.5)], 4.0),
+    # Upper Rio Grande (Southern Colorado Rockies -> New Mexico seam)
+    ([(-107.3, 37.8), (-106.0, 37.5), (-105.7, 36.8)], 3.4),
 ]
 
 # Navigable historical river fords (lon, lat, radius_in_map_units)
 FORDS_LONLAT = [
-    (-114.6, 32.72, 14.0),  # Yuma Crossing (Colorado River)
-    (-114.6, 34.84, 14.0),  # Needles / Beale's Crossing (Colorado River)
-    (-111.5, 36.86, 14.0),  # Lee's Ferry (Colorado River)
-    (-121.5, 38.58, 13.0),  # Sacramento Crossing
-    (-114.5, 42.60, 14.0),  # Thousand Springs / Shoshone Falls Ford (Snake River)
-    (-104.5, 42.20, 14.0),  # Fort Laramie Crossing (Platte River)
-    (-101.2, 41.20, 14.0),  # North Platte Crossing (Oregon Trail)
-    (-100.2, 37.76, 14.0),  # Dodge City / Cimarron Crossing (Arkansas River)
-    (-103.5, 38.10, 14.0),  # Bent's Fort Crossing (Arkansas River)
+    (-114.6, 32.72, 13.0),  # Yuma Crossing (Colorado River)
+    (-114.6, 34.84, 13.0),  # Needles / Beale's Crossing (Colorado River)
+    (-111.5, 36.86, 13.0),  # Lee's Ferry (Colorado River)
+    (-109.6, 39.00, 12.0),  # Grand Junction / Green River Crossing
+    (-121.5, 38.58, 12.0),  # Sacramento Crossing
+    (-122.6, 45.65, 13.0),  # Fort Vancouver / Columbia Crossing
+    (-121.2, 45.65, 13.0),  # The Dalles Crossing (Columbia)
+    (-123.1, 44.55, 11.0),  # Willamette Valley Crossing
+    (-114.5, 42.60, 13.0),  # Shoshone Falls / Twin Falls Ford (Snake River)
+    (-112.5, 43.10, 13.0),  # Fort Hall Crossing (Snake River)
+    (-117.7, 40.95, 12.0),  # Winnemucca Crossing (Humboldt River)
+    (-104.5, 42.20, 13.0),  # Fort Laramie Crossing (Platte River)
+    (-101.2, 41.20, 13.0),  # North Platte Crossing (Oregon Trail)
+    (-100.2, 37.76, 13.0),  # Dodge City / Cimarron Crossing (Arkansas River)
+    (-103.5, 38.10, 13.0),  # Bent's Fort Crossing (Arkansas River)
+    (-109.5, 45.60, 13.0),  # Yellowstone Bozeman Trail Crossing
+]
+
+# Historic passable mountain pass corridors (polyline_lonlat, corridor_half_width_map_units)
+MOUNTAIN_PASSES_LONLAT = [
+    # Donner Pass (Sacramento -> Truckee/Reno -> Winnemucca across Sierra Nevada)
+    ([(-121.2, 38.8), (-120.3, 39.32), (-119.5, 39.55)], 11.0),
+    # Cajon / Tehachapi Pass (Los Angeles -> Mojave / Bakersfield)
+    ([(-118.4, 34.3), (-117.5, 34.4), (-116.8, 34.9)], 11.0),
+    # South Pass (Fort Laramie -> South Pass -> Fort Bridger -> Salt Lake City)
+    ([(-106.5, 42.4), (-108.9, 42.37), (-110.4, 41.32), (-111.7, 40.76)], 12.0),
+    # Bozeman Pass (Yellowstone -> Bozeman -> Missoula)
+    ([(-109.8, 45.65), (-110.9, 45.67), (-112.2, 45.85), (-113.8, 46.0)], 11.5),
+    # Columbia River Gorge (Fort Vancouver -> The Dalles -> Eastern Oregon)
+    ([(-122.6, 45.65), (-121.6, 45.70), (-120.6, 45.70)], 11.0),
+    # Siskiyou / Klamath Pass (Redding -> Ashland -> Eugene / Fort Klamath)
+    ([(-122.4, 40.9), (-122.6, 42.05), (-122.7, 42.3), (-122.0, 42.6)], 11.0),
+    # Raton Pass (Pueblo -> Trinidad -> New Mexico)
+    ([(-104.6, 38.1), (-104.5, 37.0)], 11.0),
 ]
 
 RIVERS_XY = [([lonlat_to_xy(lon, lat) for lon, lat in pts], w) for pts, w in RIVERS_LONLAT]
 FORDS_XY = [(*lonlat_to_xy(lon, lat), r) for lon, lat, r in FORDS_LONLAT]
+PASSES_XY = [([lonlat_to_xy(lon, lat) for lon, lat in pts], w) for pts, w in MOUNTAIN_PASSES_LONLAT]
+
+
+def load_frontier_settlements():
+    """Reads all 40 frontier settlement (id, name, x, y) directly from ModuleSystem/module_parties.py."""
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    candidates = [
+        os.path.join(os.path.dirname(script_dir), "ModuleSystem", "module_parties.py"),
+        os.path.join(REPO_DIR, "ModuleSystem", "module_parties.py"),
+    ]
+    pat = re.compile(
+        r'\("(town_placeholder_\d+|castle_placeholder_\d+|village_placeholder_\d+)"'
+        r'\s*,\s*"([^"]+)"[^[]*\(\s*([-0-9.]+)\s*,\s*([-0-9.]+)\s*\)'
+    )
+    for path in candidates:
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8", errors="replace") as f:
+                txt = f.read()
+            found = [(pid, name, float(x), float(y)) for pid, name, x, y in pat.findall(txt)]
+            if found:
+                print(f"Loaded {len(found)} frontier settlements from {path}")
+                return found
+    return []
 
 
 def smoothstep(edge0, edge1, x):
@@ -251,93 +354,132 @@ def seam_blend_factor(x, y):
     dx = max(0.0, X_SEAM - x) if y <= Y_SEAM else 1e6
     dy = max(0.0, y - Y_SEAM) if x >= X_SEAM else 1e6
     d = math.hypot(X_SEAM - x, y - Y_SEAM) if (x < X_SEAM and y > Y_SEAM) else min(dx, dy)
-    return smoothstep(0.0, 52.0, d)
+    return smoothstep(0.0, 46.0, d)
 
 
-def meters_to_warband_z(elev_m):
-    """Maps real Earth elevation (meters) to balanced Warband world-map Z relief."""
+def in_mountain_pass(cx, cy):
+    for pts, half_w in PASSES_XY:
+        if dist_to_polyline(cx, cy, pts) < half_w:
+            return True
+    return False
+
+
+def nearest_settlement_dist(cx, cy, settlements):
+    best = 1e9
+    for _pid, _name, sx, sy in settlements:
+        d = math.hypot(cx - sx, cy - sy)
+        if d < best:
+            best = d
+    return best
+
+
+def meters_to_warband_z(elev_m, prominence_m=0.0):
+    """Maps real Earth elevation + local ridge prominence to crisp OpenTopoMap-like 3D relief."""
     if elev_m <= 0.0:
-        # Ocean / Sea of Cortez shelf
-        return max(-4.0, -0.8 + elev_m * 0.0012)
-    # Gentle low-elevation land up to crisp 3D mountain relief (~38m max at 4000m Rockies/Sierra)
-    return 1.2 + (elev_m / 115.0) + 0.0000012 * (elev_m ** 2)
+        return max(-4.5, -0.9 + elev_m * 0.0012)
+    # Base elevation curve (~40 units at 4000m Rockies/Sierra) + subtle prominence boost for corrugated ridges
+    base_z = 1.2 + (elev_m / 110.0) + 0.0000013 * (elev_m ** 2)
+    ridge_boost = max(-0.8, min(3.2, prominence_m * 0.0032))
+    return max(1.1, base_z + ridge_boost)
 
 
-def classify_real_biome(cx, cy, elev_m, slope_z):
-    """Classifies real-world Western US/Mexico geography with smooth organic climate zones."""
+def classify_real_biome(cx, cy, elev_m, slope_z, prominence_m, settlements):
+    """Classifies real-world Western US/Mexico geography aligned with OpenTopoMap landforms."""
     lon, lat = xy_to_lonlat(cx, cy)
+    d_settle = nearest_settlement_dist(cx, cy, settlements) if settlements else 1e9
+    on_settlement_pad = d_settle < 8.5
 
     # 1. Pacific Ocean & Gulf of California (Sea of Cortez)
     if elev_m <= 1.0:
+        if on_settlement_pad:
+            return RT_PLAINS
         return RT_WATER
 
-    # Great Salt Lake (Utah: ~112.5°W, 41.15°N, flat lake floor ~1280m)
-    if -113.15 <= lon <= -111.95 and 40.65 <= lat <= 41.70 and elev_m < 1300.0:
-        return RT_WATER
+    # 2. GPS-Accurate Inland Lakes (Great Salt Lake, Tahoe, Pyramid, Utah, Klamath, Yellowstone, etc.)
+    for _lname, lon0, lon1, lat0, lat1, max_em in INLAND_LAKES:
+        if lon0 <= lon <= lon1 and lat0 <= lat <= lat1 and elev_m < max_em:
+            if not on_settlement_pad:
+                return RT_WATER
 
-    # 2. Major Western Rivers & Fords (outside original 1866 seam transition)
-    if seam_blend_factor(cx, cy) > 0.25:
+    # 3. Major Western Rivers & Navigable Fords (outside original 1866 seam transition)
+    if seam_blend_factor(cx, cy) > 0.22:
         for pts, half_w in RIVERS_XY:
             if dist_to_polyline(cx, cy, pts) < half_w:
+                if on_settlement_pad:
+                    return RT_FORD
                 for fx, fy, fr in FORDS_XY:
                     if math.hypot(cx - fx, cy - fy) < fr:
                         return RT_FORD
                 return RT_RIVER
 
-    # 3. High Alpine Snow & Sub-Alpine Snow Forest (Sierra Nevada, Rockies, Cascades)
-    snowline = 3180.0 - 95.0 * max(0.0, lat - 36.0)
-    if elev_m > snowline:
+    # 4. Passable Historic Mountain Pass Corridors (prevents AI/player deadlock across Sierra/Rockies)
+    on_pass = in_mountain_pass(cx, cy)
+
+    # 5. High Alpine Snow & Sub-Alpine Snow Forest (Sierra Nevada, Rockies, Cascades)
+    snowline = 3150.0 - 92.0 * max(0.0, lat - 36.0)
+    if elev_m > snowline and not on_pass and not on_settlement_pad:
         return RT_SNOW
-    if elev_m > snowline - 360.0 and lat > 35.5:
+    if elev_m > snowline - 360.0 and lat > 35.5 and not on_pass:
         return RT_SNOW_FOREST
 
-    # 4. High Impassable Mountain Ridges & Red Sandstone Escarpments
-    if elev_m > 2650.0 or (elev_m > 1800.0 and slope_z < 0.72):
-        # Colorado Plateau / Utah / Northern Arizona red sandstone country
+    # 6. High Impassable Mountain Ridges & Red Sandstone Escarpments
+    if (elev_m > 2600.0 or (elev_m > 1750.0 and slope_z < 0.76) or (elev_m > 1900.0 and prominence_m > 380.0)):
+        if on_pass or on_settlement_pad:
+            return RT_STEPPE if elev_m < 2300.0 else RT_STEPPE_FOREST
         cp_dist = math.hypot((lon + 110.8) / 3.4, (lat - 36.8) / 2.6)
         if cp_dist < 1.15:
             return RT_MOUNTAIN
-        return RT_MOUNTAIN if (elev_m > 2900.0 or slope_z < 0.66) else RT_MTN_FOREST
+        return RT_MOUNTAIN if (elev_m > 2820.0 or slope_z < 0.70) else RT_MTN_FOREST
 
-    # 5. Smooth Pacific Northwest & Northern California Coastal Forest (follows coast diagonally)
-    # Coastal rainbelt boundary shifts east as latitude increases (Cascades/Northern Sierra)
-    pnw_east_limit = -123.0 + 0.62 * max(0.0, lat - 36.8)
+    # 7. Pacific Northwest (Willamette Valley, Puget/Columbia Lowlands & Coastal Forest)
+    pnw_east_limit = -122.9 + 0.65 * max(0.0, lat - 36.8)
     if lon < pnw_east_limit and lat > 37.5:
-        return RT_MTN_FOREST if elev_m > 750.0 else RT_FOREST
+        if -123.5 <= lon <= -122.4 and 43.6 <= lat <= 46.0 and elev_m < 240.0:
+            return RT_PLAINS  # Willamette / Lower Columbia green trough
+        return RT_MTN_FOREST if elev_m > 720.0 else RT_FOREST
 
-    # 6. California Central Valley & Coastal Plains (low elevation west of Sierra crest)
+    # 8. California Central Valley & Coastal Lowlands (distinct bright green trough on OpenTopoMap)
     sierra_crest_lon = -118.2 - 0.52 * max(0.0, lat - 35.0)
-    if lon < sierra_crest_lon and 33.8 <= lat <= 40.6 and elev_m < 450.0:
+    if lon < sierra_crest_lon and 33.8 <= lat <= 40.6 and elev_m < 420.0:
         return RT_PLAINS
 
-    # 7. Mountain Conifer Forests (Sierra flanks, Rockies, Cascades, Idaho, Black Hills)
-    if elev_m > 2050.0 and lat > 34.0:
+    # 9. Snake River Plain Crescent (curving across southern Idaho: Boise -> Twin Falls -> Fort Hall)
+    if -117.2 <= lon <= -111.5 and 42.2 <= lat <= 44.1 and elev_m < 1520.0 and prominence_m < 140.0:
+        return RT_PLAINS if elev_m < 1050.0 else RT_STEPPE
+
+    # 10. Black Hills Isolated Pine Massif (rising sharply out of the Great Plains near 103.8°W, 44.0°N)
+    if math.hypot((lon + 103.8) * 1.15, lat - 44.0) < 1.20 and (elev_m > 1250.0 or prominence_m > 140.0):
+        if on_settlement_pad:
+            return RT_STEPPE_FOREST
         return RT_MTN_FOREST
-    if math.hypot((lon + 103.8) * 1.1, lat - 44.0) < 1.25 and elev_m > 1250.0:
+
+    # 11. Mountain Conifer Forests (Sierra flanks, Rockies, Cascades, Idaho Batholith)
+    if elev_m > 2020.0 and lat > 34.0:
         return RT_MTN_FOREST
     if lon < -111.5 and lat > 43.2 and elev_m > 1400.0:
         return RT_MTN_FOREST
 
-    # 8. Smooth Aridity Index for Southwest Deserts (Baja, Sonoran, Mojave) vs Steppe
-    # Hot arid core below ~35.8°N west of 110.5°W, tapering smoothly north into Great Basin
+    # 12. Southwest Deserts (Baja, Sonoran, Mojave)
     aridity_lat = 35.8 + 0.35 * max(0.0, -114.0 - lon)
     if lat < aridity_lat and lon < -109.5 and elev_m < 1300.0:
         return RT_DESERT
 
-    # 9. Colorado Plateau (red mesas & dry steppe)
+    # 13. Colorado Plateau (red sandstone mesas & canyonlands)
     cp_dist = math.hypot((lon + 110.8) / 3.2, (lat - 37.2) / 2.4)
     if cp_dist < 1.0:
-        if elev_m > 2050.0:
+        if elev_m > 2020.0:
             return RT_MTN_FOREST
-        return RT_MOUNTAIN if slope_z < 0.85 else RT_STEPPE
+        if (slope_z < 0.86 or prominence_m > 220.0) and not on_settlement_pad and not on_pass:
+            return RT_MOUNTAIN
+        return RT_STEPPE
 
-    # 10. Great Plains (East of Rockies Front Range: smooth transition around 105°W)
-    plains_west = -105.0 - 0.15 * max(0.0, lat - 37.0)
-    if lon > plains_west and elev_m < 1750.0:
+    # 14. Great Plains (smooth golden-tan slope east of Rockies Front Range)
+    plains_west = -105.0 - 0.16 * max(0.0, lat - 37.0)
+    if lon > plains_west and elev_m < 1780.0:
         return RT_PLAINS if elev_m < 1450.0 else RT_STEPPE
 
-    # 11. Great Basin & Snake River Plain (Nevada, Utah, SE Oregon, Southern Idaho)
-    if elev_m > 1950.0:
+    # 15. Corrugated Great Basin (Nevada/Utah N-S Basin-and-Range ridges vs desert basins)
+    if prominence_m > 165.0 or elev_m > 1920.0:
         return RT_STEPPE_FOREST
     if elev_m < 1260.0 and lat < 40.5 and lon < -112.0:
         return RT_DESERT
@@ -345,7 +487,7 @@ def classify_real_biome(cx, cy, elev_m, slope_z):
 
 
 # ---------------------------------------------------------------------------
-# Authentic Map I/O, Zipper Stitching & Topology Validation
+# Authentic Map I/O, Zipper Stitching, Topology & 40-Settlement Validation
 # ---------------------------------------------------------------------------
 def load_authentic_map(map_path):
     with open(map_path, "r") as f:
@@ -359,19 +501,22 @@ def load_authentic_map(map_path):
     return orig_verts, orig_faces
 
 
-def build_synthetic_authentic_quadrant(dem):
+def build_synthetic_authentic_quadrant(dem, settlements):
     """Uses real DEM even for the bottom-right quadrant in --preview-only mode."""
-    nx, ny = 60, 66
+    nx, ny = 80, 88
     xs = np.linspace(ORIG_X_MIN, ORIG_X_MAX, nx)
     ys = np.linspace(ORIG_Y_MIN, ORIG_Y_MAX, ny)
     verts = []
     elevs = []
+    proms = []
     for y in ys:
         for x in xs:
             lon, lat = xy_to_lonlat(float(x), float(y))
             em = dem.sample_meters(lon, lat)
+            pm = dem.sample_prominence(lon, lat)
             elevs.append(em)
-            verts.append([float(x), float(y), meters_to_warband_z(em)])
+            proms.append(pm)
+            verts.append([float(x), float(y), meters_to_warband_z(em, pm)])
     faces = []
     for r in range(ny - 1):
         for c in range(nx - 1):
@@ -384,11 +529,12 @@ def build_synthetic_authentic_quadrant(dem):
                 cx = (p0[0] + p1[0] + p2[0]) / 3.0
                 cy = (p0[1] + p1[1] + p2[1]) / 3.0
                 em = (elevs[i0] + elevs[i1] + elevs[i2]) / 3.0
+                pm = (proms[i0] + proms[i1] + proms[i2]) / 3.0
                 e1 = np.array(p1) - np.array(p0)
                 e2 = np.array(p2) - np.array(p0)
                 n = np.cross(e1, e2)
                 nl = float(np.linalg.norm(n)) or 1e-6
-                mat = classify_real_biome(cx, cy, em, abs(float(n[2])) / nl)
+                mat = classify_real_biome(cx, cy, em, abs(float(n[2])) / nl, pm, settlements)
                 faces.append([mat, 0, 3, i0, i1, i2])
     return verts, faces
 
@@ -431,7 +577,7 @@ def extract_seam_chains(orig_verts, orig_faces):
     return north_chain, west_chain
 
 
-def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, step_target=5.8):
+def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, settlements, step_target=4.0):
     nx_west = max(48, int(round((X_SEAM - X_NEW_MIN) / step_target)) + 1)
     nx_east = max(48, int(round((ORIG_X_MAX - X_SEAM) / step_target)) + 1)
     xs_west = np.linspace(X_NEW_MIN, X_SEAM, nx_west)
@@ -466,7 +612,6 @@ def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, 
         return north_coords[int(np.argmin([abs(p[0] - x) for p in north_coords]))][2]
 
     new_verts = []
-    new_elevs_m = {}
     grid_v_idx = {}
     curr_idx = len(orig_verts)
 
@@ -475,28 +620,34 @@ def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, 
             if c > nx_west - 1 and r < ny_south - 1:
                 continue
 
-            lon, lat = xy_to_lonlat(float(x), float(y))
+            fx, fy = float(x), float(y)
+            lon, lat = xy_to_lonlat(fx, fy)
             elev_m = dem.sample_meters(lon, lat)
-            dem_z = meters_to_warband_z(elev_m)
-            blend = seam_blend_factor(float(x), float(y))
+            prom_m = dem.sample_prominence(lon, lat)
+            dem_z = meters_to_warband_z(elev_m, prom_m)
+
+            # Ensure dry ground elevation on settlement pads
+            if settlements and nearest_settlement_dist(fx, fy, settlements) < 8.5:
+                dem_z = max(1.5, dem_z)
+
+            blend = seam_blend_factor(fx, fy)
 
             if c == nx_west - 1 and r <= ny_south - 1:
-                z = get_seam_west_z(float(y))
+                z = get_seam_west_z(fy)
             elif r == ny_south - 1 and c >= nx_west - 1:
-                z = get_seam_north_z(float(x))
+                z = get_seam_north_z(fx)
             elif blend < 1.0:
                 if c < nx_west - 1 and r <= ny_south - 1:
-                    seam_z = get_seam_west_z(float(y))
+                    seam_z = get_seam_west_z(fy)
                 elif r > ny_south - 1 and c >= nx_west - 1:
-                    seam_z = get_seam_north_z(float(x))
+                    seam_z = get_seam_north_z(fx)
                 else:
                     seam_z = 0.5 * (get_seam_west_z(Y_SEAM) + get_seam_north_z(X_SEAM))
                 z = (1.0 - blend) * seam_z + blend * dem_z
             else:
                 z = dem_z
 
-            new_verts.append([float(x), float(y), float(z)])
-            new_elevs_m[curr_idx] = elev_m
+            new_verts.append([fx, fy, float(z)])
             grid_v_idx[(c, r)] = curr_idx
             curr_idx += 1
 
@@ -518,7 +669,8 @@ def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, 
         cy = (p0[1] + p1[1] + p2[1]) / 3.0
         lon, lat = xy_to_lonlat(cx, cy)
         elev_m = dem.sample_meters(lon, lat)
-        mat = classify_real_biome(cx, cy, elev_m, slope_z)
+        prom_m = dem.sample_prominence(lon, lat)
+        mat = classify_real_biome(cx, cy, elev_m, slope_z, prom_m, settlements)
         return [mat, 0, 3, i0, i1, i2]
 
     new_faces = []
@@ -570,7 +722,7 @@ def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, 
     new_faces.extend(zipper_stitch(grid_north_seam, orig_north_seam))
 
     all_faces = orig_faces + new_faces
-    print(f"Built real-DEM 4x map: {len(all_verts)} verts, {len(all_faces)} faces (grid {NX_TOTAL}x{NY_TOTAL}).")
+    print(f"Built HD real-DEM 4x map: {len(all_verts)} verts, {len(all_faces)} faces (grid {NX_TOTAL}x{NY_TOTAL}).")
     return all_verts, all_faces
 
 
@@ -592,8 +744,33 @@ def validate_topology(verts, faces, orig_face_count=0):
             edge_counts[(ea, eb)] = edge_counts.get((ea, eb), 0) + 1
     non_manifold = sum(1 for cnt in edge_counts.values() if cnt > 1)
     boundary = sum(1 for (ea, eb) in edge_counts if (eb, ea) not in edge_counts)
-    print(f"Topology check: non_manifold={non_manifold}, boundary_edges={boundary}, new_bad_winding={new_bad_winding} (orig_untouched={orig_bad_winding})")
+    print(
+        f"Topology check: non_manifold={non_manifold}, boundary_edges={boundary}, "
+        f"new_bad_winding={new_bad_winding} (orig_untouched={orig_bad_winding})"
+    )
     return non_manifold == 0 and new_bad_winding == 0
+
+
+def validate_settlements_walkable(verts, faces, settlements):
+    """Verifies every frontier settlement sits on dry, walkable terrain."""
+    if not settlements:
+        return True
+    va = np.array(verts, dtype=np.float32)
+    f_idx = np.array([[fc[3], fc[4], fc[5]] for fc in faces], dtype=np.int32)
+    f_mat = np.array([fc[0] for fc in faces], dtype=np.int32)
+    centers = va[f_idx].mean(axis=1)[:, :2]
+
+    bad = []
+    for pid, name, sx, sy in settlements:
+        dists = (centers[:, 0] - sx) ** 2 + (centers[:, 1] - sy) ** 2
+        nearest = int(np.argmin(dists))
+        mat = int(f_mat[nearest])
+        if mat in IMPASSABLE_TERRAINS:
+            bad.append((pid, name, sx, sy, mat))
+    print(f"Settlement terrain check: {len(settlements) - len(bad)}/{len(settlements)} dry & walkable.")
+    for pid, name, sx, sy, mat in bad:
+        print(f"  WARN: {pid} ({name}) at ({sx:.2f}, {sy:.2f}) nearest terrain={mat} (impassable!)")
+    return len(bad) == 0
 
 
 def write_map_txt(path, verts, faces):
@@ -625,17 +802,18 @@ def update_module_ini(ini_path):
     print(f"Updated camera bounds in {ini_path}")
 
 
-def render_clean_topography_png(verts, faces, out_png, width=1800):
-    """Renders a pure, clean hillshaded topographic map with ZERO boxes or callout text."""
+def render_clean_topography_png(verts, faces, out_png, settlements=None, show_settlements=False, width=2200):
+    """Renders a crisp OpenTopoMap-style hillshaded topographic preview PNG."""
     va = np.array(verts, dtype=np.float32)
     min_x, max_x = float(va[:, 0].min()), float(va[:, 0].max())
     min_y, max_y = float(va[:, 1].min()), float(va[:, 1].max())
     height = int(round(width * (max_y - min_y) / (max_x - min_x)))
 
-    img = Image.new("RGB", (width, height), (24, 58, 104))
+    img = Image.new("RGB", (width, height), (18, 66, 124))
     draw = ImageDraw.Draw(img)
 
-    sun = np.array([-0.55, 0.50, 0.67], dtype=np.float32)
+    # Classic NW sun azimuth (OpenTopoMap relief style)
+    sun = np.array([-0.62, 0.56, 0.55], dtype=np.float32)
     sun /= np.linalg.norm(sun)
 
     sx = (width - 1) / (max_x - min_x)
@@ -652,25 +830,48 @@ def render_clean_topography_png(verts, faces, out_png, width=1800):
             n = -n
         nl = float(np.linalg.norm(n)) or 1e-6
         n /= nl
-        shade = 1.0 if mat in (RT_WATER, RT_RIVER, RT_FORD) else (0.42 + 0.58 * max(0.0, float(np.dot(n, sun))))
+        if mat in (RT_WATER, RT_RIVER, RT_FORD):
+            shade = 1.0
+        else:
+            # Stronger directional hillshade contrast to accentuate ridges and valleys
+            dot = max(0.0, float(np.dot(n, sun)))
+            shade = 0.36 + 0.72 * dot
         base = PALETTE_RGB.get(mat, (180, 165, 115))
         col = tuple(int(min(255, max(0, c * shade))) for c in base)
         pts = [to_px(p0[0], p0[1]), to_px(p1[0], p1[1]), to_px(p2[0], p2[1])]
         draw.polygon(pts, fill=col)
 
+    if show_settlements and settlements:
+        for pid, _name, px_w, py_w in settlements:
+            ux, uy = to_px(px_w, py_w)
+            if pid.startswith("town_"):
+                r = 6
+                fill = (255, 220, 60)
+            elif pid.startswith("castle_"):
+                r = 5
+                fill = (255, 110, 70)
+            else:
+                r = 3
+                fill = (245, 245, 245)
+            draw.ellipse((ux - r - 1, uy - r - 1, ux + r + 1, uy + r + 1), fill=(20, 20, 20))
+            draw.ellipse((ux - r, uy - r, ux + r, uy + r), fill=fill)
+
+    os.makedirs(os.path.dirname(os.path.abspath(out_png)), exist_ok=True)
     img.save(out_png)
-    print(f"Rendered pure topography PNG: {out_png} ({width}x{height})")
+    print(f"Rendered HD topography PNG: {out_png} ({width}x{height})")
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Real-DEM 1866 American West 4x map sculptor.")
+    parser = argparse.ArgumentParser(description="HD Real-DEM 1866 American West 4x map sculptor (OpenTopoMap-refined).")
     parser.add_argument("--map-in", default=os.path.join(REPO_DIR, "map.txt"))
-    parser.add_argument("--step", type=float, default=5.8, help="Grid step in map units (default 5.8)")
-    parser.add_argument("--zoom", type=int, default=5, help="Terrarium DEM tile zoom (default 5)")
+    parser.add_argument("--step", type=float, default=4.0, help="Grid step in map units (default 4.0, ~55k verts)")
+    parser.add_argument("--zoom", type=int, default=6, help="Terrarium DEM tile zoom (default 6)")
     parser.add_argument("--preview-only", action="store_true", help="Render pure real-DEM preview without writing map.txt")
+    parser.add_argument("--show-settlements", action="store_true", help="Overlay subtle 40-settlement markers on preview PNG")
     parser.add_argument("--out-png", default="american_west_4x_real_dem_topography.png")
     args = parser.parse_args()
 
+    settlements = load_frontier_settlements()
     dem = RealWorldDEM(zoom=args.zoom)
 
     # Auto-locate real map.txt: prefer --map-in, fall back to GAME_MODULE_DIR/map.txt
@@ -687,7 +888,7 @@ def main():
             print(f"WARNING: Could not find map.txt at {args.map_in} or {wb_map}! Falling back to preview-only.")
         else:
             print("Running in preview-only mode (real DEM across full 4x extent)...")
-        orig_verts, orig_faces = build_synthetic_authentic_quadrant(dem)
+        orig_verts, orig_faces = build_synthetic_authentic_quadrant(dem, settlements)
     else:
         print(f"Using real authentic map source: {resolved_map_in}")
         bak_path = resolved_map_in + ".orig_1866_bak"
@@ -698,10 +899,15 @@ def main():
         orig_verts, orig_faces = load_authentic_map(resolved_map_in)
 
     north_chain, west_chain = extract_seam_chains(orig_verts, orig_faces)
-    all_verts, all_faces = build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, step_target=args.step)
-    ok = validate_topology(all_verts, all_faces, orig_face_count=len(orig_faces))
-    if not ok:
+    all_verts, all_faces = build_real_dem_4x_map(
+        orig_verts, orig_faces, north_chain, west_chain, dem, settlements, step_target=args.step
+    )
+    ok_topo = validate_topology(all_verts, all_faces, orig_face_count=len(orig_faces))
+    if not ok_topo:
         raise RuntimeError("Topology validation failed!")
+    ok_settle = validate_settlements_walkable(all_verts, all_faces, settlements)
+    if not ok_settle:
+        raise RuntimeError("Settlement walkability validation failed!")
 
     if not args.preview_only and resolved_map_in is not None:
         if os.path.exists(REPO_DIR):
@@ -711,7 +917,10 @@ def main():
             write_map_txt(wb_map, all_verts, all_faces)
             update_module_ini(os.path.join(GAME_MODULE_DIR, "module.ini"))
 
-    render_clean_topography_png(all_verts, all_faces, args.out_png)
+    render_clean_topography_png(
+        all_verts, all_faces, args.out_png,
+        settlements=settlements, show_settlements=args.show_settlements
+    )
 
 
 if __name__ == "__main__":
