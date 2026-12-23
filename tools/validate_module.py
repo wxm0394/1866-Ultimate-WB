@@ -203,7 +203,7 @@ def check_layer3_economy_and_p0():
 
     # 1. Constants
     if 'frontier_towns_begin  = "p_town_placeholder_01"' in c_src and 'frontier_towns_end    = "p_castle_1"' in c_src:
-        ok("module_constants.py: frontier_towns spans all 14 towns [p_town_placeholder_01, p_castle_1)")
+        ok("module_constants.py: frontier_towns spans all 18 towns [p_town_placeholder_01, p_castle_1)")
     else:
         fail("module_constants.py: frontier_towns_begin/end does not cover all 10 frontier towns")
 
@@ -226,12 +226,12 @@ def check_layer3_economy_and_p0():
     t = {tid: i for i, tid in enumerate(tids)}
     p = {pid: i for i, pid in enumerate(pids)}
     expected = {"village_17b": 18}
-    for i in range(1, 15):
+    for i in range(1, 19):
         expected[f"town_placeholder_{i:02d}"] = 18 + i
     offset_errs = []
     for kind in MERCHANT_KINDS:
         base = t[f"town_1_{kind}"]
-        for n in range(1, 33):
+        for n in range(1, 37):
             if t.get(f"town_{n}_{kind}") != base + n - 1:
                 offset_errs.append(f"trp_town_{n}_{kind}")
         for pid, n in expected.items():
@@ -240,7 +240,7 @@ def check_layer3_economy_and_p0():
     if offset_errs:
         fail(f"Merchant offset misalignment: {offset_errs[:6]}")
     else:
-        ok("Merchant offset invariant 100% contiguous: 6 kinds x town_1..32 aligned with village_17b + 14 frontier towns")
+        ok("Merchant offset invariant 100% contiguous: 6 kinds x town_1..36 aligned with village_17b + 18 frontier towns")
 
     # 5. Frontier trade routes
     tr_routes = re.findall(r'\(call_script, "script_set_trade_route_between_centers", "p_town_placeholder_\d+",', s_src)
@@ -251,7 +251,7 @@ def check_layer3_economy_and_p0():
 
 
 def check_layer4_settlements_and_battles():
-    print("\n[Layer 4] 60 Frontier Settlements, Scenes & Field Battle Templates")
+    print("\n[Layer 4] 96 Frontier Settlements, Scenes & Field Battle Templates")
     p_src = read_ms("module_parties.py")
     s_src = read_ms("module_scripts.py")
     sc_src = read_ms("module_scenes.py")
@@ -263,8 +263,8 @@ def check_layer4_settlements_and_battles():
     castles = len(re.findall(r'^\s*\("castle_placeholder_\d+",', p_src, re.M))
     villages = len(re.findall(r'^\s*\("village_placeholder_\d+",', p_src, re.M))
     disabled = re.findall(r'^\s*\("((?:town|castle|village)_placeholder_\d+)",[^\n]*pf_disabled', p_src, re.M)
-    if towns == 14 and castles == 16 and villages == 30 and not disabled:
-        ok("All 60/60 frontier settlements enabled (14 towns + 16 forts + 30 villages, 0 pf_disabled)")
+    if towns == 18 and castles == 24 and villages == 54 and not disabled:
+        ok("All 96/96 frontier settlements enabled (18 towns + 24 forts + 54 villages, 0 pf_disabled)")
     else:
         fail(f"Settlement integrity failed: towns={towns}, castles={castles}, villages={villages}, disabled={disabled}")
 
@@ -274,18 +274,18 @@ def check_layer4_settlements_and_battles():
     valid_scenes = set(re.findall(r'^[ \t]*\("([^"]+)",', sc_src, re.M))
     used_scenes = set(re.findall(r'party_set_slot, "p_(?:town|village)_placeholder_\d+", \d+, "scn_([^"]+)"', s_src))
     missing_scn = sorted(used_scenes - valid_scenes)
-    if town_slots == 196 and village_slots == 60 and not missing_scn:
-        ok("All 196/196 town slots + 60/60 village slots intact; 100% of scenes exist in module_scenes.py")
+    if town_slots == 252 and village_slots == 108 and not missing_scn:
+        ok("All 252/252 town slots + 108/108 village slots intact; 100% of scenes exist in module_scenes.py")
     else:
-        fail(f"Scene/NPC slot issue: town_slots={town_slots}/196, village_slots={village_slots}/60, missing_scenes={missing_scn}")
+        fail(f"Scene/NPC slot issue: town_slots={town_slots}/252, village_slots={village_slots}/108, missing_scenes={missing_scn}")
 
     # 3. Ownership for all 10 towns + 10 forts
     owned_towns = set(re.findall(r'script_give_center_to_lord", "(p_town_placeholder_\d+)",', s_src))
     owned_castles = set(re.findall(r'script_give_center_to_faction_aux", "(p_castle_placeholder_\d+)",', s_src))
-    if len(owned_towns) == 14 and len(owned_castles) == 16:
-        ok("All 14 frontier towns & 16 frontier forts assigned to lords/factions")
+    if len(owned_towns) == 18 and len(owned_castles) == 24:
+        ok("All 18 frontier towns & 24 frontier forts assigned to lords/factions")
     else:
-        fail(f"Unassigned frontier centers: towns={len(owned_towns)}/14, castles={len(owned_castles)}/16")
+        fail(f"Unassigned frontier centers: towns={len(owned_towns)}/18, castles={len(owned_castles)}/24")
 
     # 4. Reinforcement templates kingdom_8..11 a/b/c
     valid_troops = set(re.findall(r'^[ \t]*\["([^"]+)",', t_src, re.M))
@@ -353,21 +353,21 @@ def check_layer6_cns_localization():
 
     par_csv, _ = load_csv("parties.csv")
     req_par = (
-        [f"p_town_placeholder_{i:02d}" for i in range(1, 15)]
-        + [f"p_castle_placeholder_{i:02d}" for i in range(1, 17)]
-        + [f"p_village_placeholder_{i:02d}" for i in range(1, 31)]
+        [f"p_town_placeholder_{i:02d}" for i in range(1, 19)]
+        + [f"p_castle_placeholder_{i:02d}" for i in range(1, 25)]
+        + [f"p_village_placeholder_{i:02d}" for i in range(1, 55)]
     )
     miss_par = [k for k in req_par if k not in par_csv]
     if miss_par:
         fail(f"languages/cns/parties.csv missing {len(miss_par)} settlements: {miss_par[:5]}")
     else:
-        ok("languages/cns/parties.csv covers all 60/60 frontier settlements")
+        ok("languages/cns/parties.csv covers all 96/96 frontier settlements")
 
     trp_csv, _ = load_csv("troops.csv")
     req_trp = []
     for k in NEW_KINGS + NEW_LORDS + NEW_TROOPS:
         req_trp.extend([f"trp_{k}", f"trp_{k}_pl"])
-    for n in range(18, 33):
+    for n in range(18, 37):
         for kind in MERCHANT_KINDS:
             req_trp.extend([f"trp_town_{n}_{kind}", f"trp_town_{n}_{kind}_pl"])
     miss_trp = [k for k in req_trp if k not in trp_csv]
