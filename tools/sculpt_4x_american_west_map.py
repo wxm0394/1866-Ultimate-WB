@@ -85,27 +85,40 @@ ORIG_X_MIN, ORIG_X_MAX = -234.074, 248.866
 ORIG_Y_MIN, ORIG_Y_MAX = -272.550, 269.281
 X_SEAM = -250.0
 Y_SEAM = 285.0
-SCALE_LINEAR = 2.0
-X_NEW_MIN = ORIG_X_MAX - SCALE_LINEAR * (ORIG_X_MAX - ORIG_X_MIN)  # -717.014
-Y_NEW_MAX = ORIG_Y_MIN + SCALE_LINEAR * (ORIG_Y_MAX - ORIG_Y_MIN)  #  811.112
+SCALE_LINEAR = 1.58  # ~2.5x area compact expansion (100% authentic SE quadrant untouched)
+X_NEW_MIN = ORIG_X_MAX - SCALE_LINEAR * (ORIG_X_MAX - ORIG_X_MIN)  # -514.1792
+Y_NEW_MAX = ORIG_Y_MIN + SCALE_LINEAR * (ORIG_Y_MAX - ORIG_Y_MIN)  #  583.5430
 
-# Georeferencing anchor: authentic 1866 quadrant = 112°W..100°W, 28°N..37°N
-# Expanded 4x map = 124°W..100°W, 28°N..46°N
-LON_MIN, LON_MAX = -124.0, -100.0
-LAT_MIN, LAT_MAX = 28.0, 46.0
+# Piecewise-seam georeferencing anchor:
+#   SE quadrant [X_SEAM..ORIG_X_MAX, ORIG_Y_MIN..Y_SEAM] <-> [112°W..100°W, 28°N..37°N]
+#   West/North compact expansion <-> [124°W..112°W, 37°N..46°N]
+LON_MIN, LON_SEAM, LON_MAX = -124.0, -112.0, -100.0
+LAT_MIN, LAT_SEAM, LAT_MAX = 28.0, 37.0, 46.0
 
 USER_AGENT = "Mozilla/5.0 (compatible; Google-Agent; +https://developers.google.com/crawling/docs/crawlers-fetchers/google-agent)"
 
 
 def xy_to_lonlat(x, y):
-    lon = LON_MIN + (x - X_NEW_MIN) / (ORIG_X_MAX - X_NEW_MIN) * (LON_MAX - LON_MIN)
-    lat = LAT_MIN + (y - ORIG_Y_MIN) / (Y_NEW_MAX - ORIG_Y_MIN) * (LAT_MAX - LAT_MIN)
+    if x <= X_SEAM:
+        lon = LON_MIN + (x - X_NEW_MIN) / (X_SEAM - X_NEW_MIN) * (LON_SEAM - LON_MIN)
+    else:
+        lon = LON_SEAM + (x - X_SEAM) / (ORIG_X_MAX - X_SEAM) * (LON_MAX - LON_SEAM)
+    if y <= Y_SEAM:
+        lat = LAT_MIN + (y - ORIG_Y_MIN) / (Y_SEAM - ORIG_Y_MIN) * (LAT_SEAM - LAT_MIN)
+    else:
+        lat = LAT_SEAM + (y - Y_SEAM) / (Y_NEW_MAX - Y_SEAM) * (LAT_MAX - LAT_SEAM)
     return lon, lat
 
 
 def lonlat_to_xy(lon, lat):
-    x = X_NEW_MIN + (lon - LON_MIN) / (LON_MAX - LON_MIN) * (ORIG_X_MAX - X_NEW_MIN)
-    y = ORIG_Y_MIN + (lat - LAT_MIN) / (LAT_MAX - LAT_MIN) * (Y_NEW_MAX - ORIG_Y_MIN)
+    if lon <= LON_SEAM:
+        x = X_NEW_MIN + (lon - LON_MIN) / (LON_SEAM - LON_MIN) * (X_SEAM - X_NEW_MIN)
+    else:
+        x = X_SEAM + (lon - LON_SEAM) / (LON_MAX - LON_SEAM) * (ORIG_X_MAX - X_SEAM)
+    if lat <= LAT_SEAM:
+        y = ORIG_Y_MIN + (lat - LAT_MIN) / (LAT_SEAM - LAT_MIN) * (Y_SEAM - ORIG_Y_MIN)
+    else:
+        y = Y_SEAM + (lat - LAT_SEAM) / (LAT_MAX - LAT_SEAM) * (Y_NEW_MAX - Y_SEAM)
     return x, y
 
 
@@ -302,9 +315,9 @@ MOUNTAIN_PASSES_LONLAT = [
     ([(-104.6, 38.1), (-104.5, 37.0)], 11.0),
 ]
 
-RIVERS_XY = [([lonlat_to_xy(lon, lat) for lon, lat in pts], w) for pts, w in RIVERS_LONLAT]
-FORDS_XY = [(*lonlat_to_xy(lon, lat), r) for lon, lat, r in FORDS_LONLAT]
-PASSES_XY = [([lonlat_to_xy(lon, lat) for lon, lat in pts], w) for pts, w in MOUNTAIN_PASSES_LONLAT]
+RIVERS_XY = [([lonlat_to_xy(lon, lat) for lon, lat in pts], w * 0.72) for pts, w in RIVERS_LONLAT]
+FORDS_XY = [(*lonlat_to_xy(lon, lat), r * 0.75) for lon, lat, r in FORDS_LONLAT]
+PASSES_XY = [([lonlat_to_xy(lon, lat) for lon, lat in pts], w * 0.72) for pts, w in MOUNTAIN_PASSES_LONLAT]
 
 
 def load_frontier_settlements():
@@ -354,7 +367,7 @@ def seam_blend_factor(x, y):
     dx = max(0.0, X_SEAM - x) if y <= Y_SEAM else 1e6
     dy = max(0.0, y - Y_SEAM) if x >= X_SEAM else 1e6
     d = math.hypot(X_SEAM - x, y - Y_SEAM) if (x < X_SEAM and y > Y_SEAM) else min(dx, dy)
-    return smoothstep(0.0, 46.0, d)
+    return smoothstep(0.0, 32.0, d)
 
 
 def in_mountain_pass(cx, cy):
@@ -387,7 +400,7 @@ def classify_real_biome(cx, cy, elev_m, slope_z, prominence_m, settlements):
     """Classifies real-world Western US/Mexico geography aligned with OpenTopoMap landforms."""
     lon, lat = xy_to_lonlat(cx, cy)
     d_settle = nearest_settlement_dist(cx, cy, settlements) if settlements else 1e9
-    on_settlement_pad = d_settle < 8.5
+    on_settlement_pad = d_settle < 6.5
 
     # 1. Pacific Ocean & Gulf of California (Sea of Cortez)
     if elev_m <= 1.0:
@@ -577,7 +590,7 @@ def extract_seam_chains(orig_verts, orig_faces):
     return north_chain, west_chain
 
 
-def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, settlements, step_target=4.0):
+def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, settlements, step_target=3.2):
     nx_west = max(48, int(round((X_SEAM - X_NEW_MIN) / step_target)) + 1)
     nx_east = max(48, int(round((ORIG_X_MAX - X_SEAM) / step_target)) + 1)
     xs_west = np.linspace(X_NEW_MIN, X_SEAM, nx_west)
@@ -627,7 +640,7 @@ def build_real_dem_4x_map(orig_verts, orig_faces, north_chain, west_chain, dem, 
             dem_z = meters_to_warband_z(elev_m, prom_m)
 
             # Ensure dry ground elevation on settlement pads
-            if settlements and nearest_settlement_dist(fx, fy, settlements) < 8.5:
+            if settlements and nearest_settlement_dist(fx, fy, settlements) < 6.5:
                 dem_z = max(1.5, dem_z)
 
             blend = seam_blend_factor(fx, fy)
@@ -864,7 +877,7 @@ def render_clean_topography_png(verts, faces, out_png, settlements=None, show_se
 def main():
     parser = argparse.ArgumentParser(description="HD Real-DEM 1866 American West 4x map sculptor (OpenTopoMap-refined).")
     parser.add_argument("--map-in", default=os.path.join(REPO_DIR, "map.txt"))
-    parser.add_argument("--step", type=float, default=4.0, help="Grid step in map units (default 4.0, ~55k verts)")
+    parser.add_argument("--step", type=float, default=3.2, help="Grid step in map units (default 3.2, ~54k verts on 2.5x map)")
     parser.add_argument("--zoom", type=int, default=6, help="Terrarium DEM tile zoom (default 6)")
     parser.add_argument("--preview-only", action="store_true", help="Render pure real-DEM preview without writing map.txt")
     parser.add_argument("--show-settlements", action="store_true", help="Overlay subtle 40-settlement markers on preview PNG")
