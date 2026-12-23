@@ -29,13 +29,13 @@ MARKER_END = "# === [1866-BATCH3-SETTLEMENTS-END] ==="
 NEW_TOWNS = [
     (
         "town_placeholder_15", "Austin", "奥斯汀银矿城",
-        "icon_usa_town|pf_town", -117.07, 39.49,
+        "icon_usa_town_a|pf_town", -117.07, 39.49,
         "town_1", 33, "trp_lord_k8_2", "pt_kingdom_11_reinforcements",
         "Austin Mayor", "奥斯汀银矿城市长"
     ),
     (
         "town_placeholder_16", "Prescott", "普雷斯科特",
-        "icon_usa_town|pf_town", -112.47, 34.54,
+        "icon_usa_town_a|pf_town", -112.47, 34.54,
         "town_5", 34, "trp_knight_1_6", None,
         "Prescott Mayor", "普雷斯科特市长"
     ),
@@ -47,7 +47,7 @@ NEW_TOWNS = [
     ),
     (
         "town_placeholder_18", "Fort Hays", "海斯堡",
-        "icon_usa_town|pf_town", -100.45, 39.65,
+        "icon_usa_town_a|pf_town", -100.45, 39.65,
         "acw_town_wichita", 36, "trp_knight_4_2", None,
         "Fort Hays Mayor", "海斯堡镇长"
     ),
@@ -55,14 +55,14 @@ NEW_TOWNS = [
 
 # 8 New Frontier Forts: (pid, en, cn, icon, lon, lat, castle_scene_base, faction_id)
 NEW_CASTLES = [
-    ("castle_placeholder_17", "Fort Ruby",         "鲁比堡",     "icon_usa_fort|pf_castle",    -115.53, 40.07, "acw_castle_caddo",          "fac_kingdom_8"),
-    ("castle_placeholder_18", "Camp Independence", "独立营地",   "icon_usa_fort|pf_castle",    -118.20, 36.80, "acw_castle_wood_lake",      "fac_kingdom_1"),
-    ("castle_placeholder_19", "Fort Harney",       "哈尼堡",     "icon_usa_fort|pf_castle",    -120.20, 44.10, "acw_castle_muskogee",       "fac_kingdom_5"),
-    ("castle_placeholder_20", "Fort Bidwell",      "比德韦尔堡", "icon_usa_fort|pf_castle",    -120.15, 41.86, "of1755_castle_natchez",     "fac_kingdom_5"),
+    ("castle_placeholder_17", "Fort Ruby",         "鲁比堡",     "icon_fort|pf_castle",    -115.53, 40.07, "acw_castle_caddo",          "fac_kingdom_8"),
+    ("castle_placeholder_18", "Camp Independence", "独立营地",   "icon_fort|pf_castle",    -118.20, 36.80, "acw_castle_wood_lake",      "fac_kingdom_1"),
+    ("castle_placeholder_19", "Fort Harney",       "哈尼堡",     "icon_fort|pf_castle",    -120.20, 44.10, "acw_castle_muskogee",       "fac_kingdom_5"),
+    ("castle_placeholder_20", "Fort Bidwell",      "比德韦尔堡", "icon_fort|pf_castle",    -120.15, 41.86, "of1755_castle_natchez",     "fac_kingdom_5"),
     ("castle_placeholder_21", "Fort Moab",         "摩押要塞",   "icon_castle_d|pf_castle",    -109.55, 38.57, "acw_castle_kiowa_red_hills","fac_kingdom_8"),
-    ("castle_placeholder_22", "Camp Verde",        "维德营地",   "icon_teepee_fort|pf_castle", -112.35, 33.40, "of1755_castle_keowee",      "fac_kingdom_3"),
-    ("castle_placeholder_23", "Fort Sedgwick",     "塞奇威克堡", "icon_usa_fort|pf_castle",    -103.30, 40.95, "acw_castle_sand_hills",     "fac_kingdom_1"),
-    ("castle_placeholder_24", "Fort Washakie",     "瓦沙基堡",   "icon_teepee_fort|pf_castle", -108.88, 43.00, "acw_castle_tulsa",          "fac_kingdom_7"),
+    ("castle_placeholder_22", "Camp Verde",        "维德营地",   "icon_teepee_town|pf_castle", -112.35, 33.40, "of1755_castle_keowee",      "fac_kingdom_3"),
+    ("castle_placeholder_23", "Fort Sedgwick",     "塞奇威克堡", "icon_fort|pf_castle",    -103.30, 40.95, "acw_castle_sand_hills",     "fac_kingdom_1"),
+    ("castle_placeholder_24", "Fort Washakie",     "瓦沙基堡",   "icon_teepee_town|pf_castle", -108.88, 43.00, "acw_castle_tulsa",          "fac_kingdom_7"),
 ]
 
 # 24 New Frontier Villages: (pid, en, cn, icon, lon, lat, vscn, velder)
@@ -90,7 +90,7 @@ NEW_VILLAGES = [
     ("village_placeholder_51", "Valentine",       "瓦伦丁",       "icon_usa_village|pf_village", -100.55, 42.87, 25, 25),
     ("village_placeholder_52", "Rapid Creek",     "拉皮德溪",     "icon_usa_village|pf_village", -102.30, 44.08, 26, 26),
     ("village_placeholder_53", "Barstow",         "巴斯托",       "icon_usa_village|pf_village", -117.02, 34.90,  1,  1),
-    ("village_placeholder_54", "San Quintin",     "圣金廷",       "icon_mex_village|pf_village", -115.85, 30.55,  2,  2),
+    ("village_placeholder_54", "San Quintin",     "圣金廷",       "icon_mexican_village|pf_village", -115.85, 30.55,  2,  2),
 ]
 
 NEW_TRADE_ROUTES = [
