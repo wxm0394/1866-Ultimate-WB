@@ -106,6 +106,12 @@ parties = [
   ("town_placeholder_08", "Denver", icon_usa_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (49.65, 434.84), [], 170),
   ("town_placeholder_09", "Fort Vancouver", icon_usa_town_a|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-663.09, 788.84), [], 170),
   ("town_placeholder_10", "Bozeman", icon_teepee_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-195.84, 790.04), [], 170),
+  # === [1866-BATCH2-SETTLEMENTS-START] ===
+  ("town_placeholder_11", "Fort Walla Walla", icon_usa_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-489.23, 803.89), [], 170),
+  ("town_placeholder_12", "Santa Barbara", icon_mex_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-543.96, 117.57), [], 170),
+  ("town_placeholder_13", "Virginia City", icon_usa_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-541.95, 408.35), [], 170),
+  ("town_placeholder_14", "Helena", icon_usa_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-235.28, 800.28), [], 170),
+  # === [1866-BATCH2-SETTLEMENTS-END] ===
 
  ("castle_1", "Camp Luther", icon_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (24.58, 4.66), [], 230),
  ("castle_2", "Fort Helena", icon_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-50.03, 42.55), [], 255),
@@ -131,6 +137,14 @@ parties = [
   ("castle_placeholder_08", "Fort Mojave", icon_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-338.71, 150.08), [], 170),
   ("castle_placeholder_09", "Fort Klamath", icon_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-634.51, 609.43), [], 170),
   ("castle_placeholder_10", "Presidio Loreto", icon_castle_d|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-296.45, -209.34), [], 170),
+  # === [1866-BATCH2-SETTLEMENTS-START] ===
+  ("castle_placeholder_11", "Fort Astoria", icon_usa_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-698.90, 803.89), [], 170),
+  ("castle_placeholder_12", "Fort San Luis", icon_castle_d|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-582.60, 166.94), [], 170),
+  ("castle_placeholder_13", "Fort Fillmore", icon_usa_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-247.35, 387.88), [], 170),
+  ("castle_placeholder_14", "Fort Phil Kearny", icon_teepee_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-26.41, 723.21), [], 170),
+  ("castle_placeholder_15", "Fort Garland", icon_usa_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (30.34, 300.59), [], 170),
+  ("castle_placeholder_16", "Fort Wallace", icon_teepee_fort|pf_castle, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (184.88, 384.27), [], 170),
+  # === [1866-BATCH2-SETTLEMENTS-END] ===
 
  ("village_1", "Desperation", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (29.4, -40.54), [], 280),
  ("village_2", "Nadahstan", icon_teepee|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-11.79, 51.37), [], 290),
@@ -182,6 +196,18 @@ parties = [
   ("village_placeholder_18", "Pueblo", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (63.34, 344.54), [], 100),
   ("village_placeholder_19", "Grand Junction", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-95.23, 393.30), [], 100),
   ("village_placeholder_20", "Caborca", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-250.17, -108.80), [], 100),
+  # === [1866-BATCH2-SETTLEMENTS-START] ===
+  ("village_placeholder_21", "The Dalles", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-603.52, 784.02), [], 100),
+  ("village_placeholder_22", "Pendleton", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-507.34, 778.00), [], 100),
+  ("village_placeholder_23", "Carson City", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-546.78, 386.68), [], 100),
+  ("village_placeholder_24", "Provo", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-220.39, 463.74), [], 100),
+  ("village_placeholder_25", "Bakersfield", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-516.59, 171.15), [], 100),
+  ("village_placeholder_26", "Ensenada", icon_mex_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-415.98, -40.16), [], 100),
+  ("village_placeholder_27", "Leadville", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-4.28, 404.74), [], 100),
+  ("village_placeholder_28", "Casper Crossing", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-5.08, 621.47), [], 100),
+  ("village_placeholder_29", "North Platte", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (144.23, 518.52), [], 100),
+  ("village_placeholder_30", "San Ignacio", icon_mex_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-316.58, -188.27), [], 100),
+  # === [1866-BATCH2-SETTLEMENTS-END] ===
 
  ("salt_mine", "Salt Mine", icon_village_a|pf_village|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-14.2, 31), []),
  ("four_ways_inn", "Four Ways Inn", icon_village_a|pf_village|pf_disabled, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-4.8, 39.6), []),
