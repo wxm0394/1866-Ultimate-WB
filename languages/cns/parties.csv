@@ -17,63 +17,63 @@ p_collective_ally|获 救 数
 p_collective_friends|获 救 数 
 p_main_party_separated|
 p_zendar|禅 达 
-p_town_1|帕 索 
-p_town_2|主 教 城 
-p_town_3|棉 白 杨 
-p_town_4|圣 卡 斯 特 布 罗 
-p_town_5|里 奥 
-p_town_6|布 娜 福 尔 图 纳 
-p_town_7|火 中 煤 
-p_town_8|谷 间 
-p_town_1b|帕 索 旅 馆 
-p_town_2b|主 教 旅 馆 
-p_town_3b|棉 白 杨 酒 吧 
-p_town_4b|圣 卡 斯 特 布 罗 旅 店 
-p_town_5b|溪 流 客 栈 
-p_town_6b|布 娜 福 尔 图 纳 酒 馆 
-p_village_7b|阴 影 谷 地 旅 馆 
-p_village_9b|溪 流 客 栈 
-p_village_17b|救 赎 酒 吧 
-p_castle_1|路 德 营 地 
-p_castle_2|赫 利 拿 堡 垒 
-p_castle_3|战 士 城 塞 
-p_castle_4|弗 雷 德 里 克 要 塞 
-p_castle_5|溪 流 城 堡 
-p_castle_6|山 岩 营 地 
-p_castle_7|洛 斯 里 奥 斯 堡 
-p_castle_8|罗 布 斯 塔 城 塞 
-p_castle_9|大 山 
-p_castle_10|大 谷 
-p_castle_11|岩 溪 营 地 
-p_castle_12|磐 石 堡 
-p_village_1|绝 望 谷 
-p_village_2|龙 舌 兰 聚 居 地 
-p_village_3|仙 人 掌 之 人 
-p_village_4|圣 波 科 
-p_village_5|罗 伯 斯 顿 
-p_village_6|巨 岩 山 脊 
-p_village_7|阴 影 谷 地 
-p_village_8|松 水 镇 
-p_village_9|日 景 镇 
-p_village_10|山 巅 镇 
-p_village_11|旱 地 
-p_village_12|孤 帐 
-p_village_13|风 滚 草 镇 
-p_village_14|高 沙 丘 
-p_village_15|红 原 
-p_village_16|三 石 
-p_village_17|救 赎 镇 
-p_village_18|里 弗 顿 
-p_village_19|班 顿 磨 坊 
-p_village_20|绝 命 之 门 
-p_village_21|坦 纳 斯 维 尔 
-p_village_22|尤 里 卡 
-p_village_23|圆 屋 顶 
-p_village_24|风 聚 
-p_village_25|赤 岩 
-p_village_26|简 森 · 威 廉 姆 森 牧 场 
-p_bank_1|帕 索 银 行 
-p_bank_2|里 奥 银 行 
+p_town_1|埃尔帕索
+p_town_2|圣菲
+p_town_3|图森
+p_town_4|埃莫西约
+p_town_5|奇瓦瓦
+p_town_6|彼德拉斯内格拉斯
+p_town_7|帕洛杜罗峡谷
+p_town_8|谢伊峡谷
+p_town_1b|埃尔帕索旅馆
+p_town_2b|圣菲旅馆
+p_town_3b|图森旅馆
+p_town_4b|埃莫西约旅馆
+p_town_5b|奇瓦瓦旅馆
+p_town_6b|彼德拉斯内格拉斯旅馆
+p_village_7b|梅西利亚旅馆
+p_village_9b|卡萨斯格兰德斯旅馆
+p_village_17b|银城旅馆
+p_castle_1|萨姆纳堡
+p_castle_2|温盖特堡
+p_castle_3|克雷格堡
+p_castle_4|戴维斯堡
+p_castle_5|卡里萨尔堡
+p_castle_6|双山营寨
+p_castle_7|哈诺斯堡
+p_castle_8|圣维森特堡
+p_castle_9|白山营寨
+p_castle_10|莫戈永要寨
+p_castle_11|图库姆卡里
+p_castle_12|弗龙特拉斯堡
+p_village_1|范霍恩井
+p_village_2|查科峡谷
+p_village_3|马格达莱纳
+p_village_4|科亚梅
+p_village_5|普雷西迪奥
+p_village_6|陶斯
+p_village_7|梅西利亚
+p_village_8|穆斯基斯
+p_village_9|卡萨斯格兰德斯
+p_village_10|奥坎波
+p_village_11|窗岩营地
+p_village_12|黄屋峡谷
+p_village_13|索科罗
+p_village_14|萨马拉尤卡
+p_village_15|萨拉戈萨
+p_village_16|乌雷斯
+p_village_17|银城
+p_village_18|科曼奇泉
+p_village_19|圣约翰斯
+p_village_20|阿尔塔尔
+p_village_21|阿尔伯克基
+p_village_22|图巴克
+p_village_23|土坯墙营地
+p_village_24|罗斯韦尔渡口
+p_village_25|圣卡洛斯营地
+p_village_26|佛罗伦萨
+p_bank_1|埃尔帕索银行
+p_bank_2|奇瓦瓦银行
 p_salt_mine|盐 矿 
 p_four_ways_inn|十 字 路 口 旅 店 
 p_test_scene|测 试 场 景 
