@@ -252,6 +252,11 @@ RIVERS_LONLAT = [
     # Rio Grande (Southern Rockies -> El Paso -> Big Bend -> Gulf)
     ([(-107.3, 37.8), (-106.0, 37.5), (-106.5, 35.1), (-106.9, 33.2), (-106.5, 31.8),
       (-104.4, 29.6), (-102.5, 29.8), (-100.5, 28.7)], 3.8),
+    # Pecos River (Sangre de Cristo -> Eastern NM -> West Texas -> Rio Grande confluence)
+    ([(-105.6, 35.6), (-104.7, 34.4), (-104.4, 33.3), (-104.2, 32.3),
+      (-103.5, 31.4), (-102.5, 30.6), (-101.6, 29.8)], 3.2),
+    # Upper Texas Colorado / Brazos headwaters valley (eastern edge)
+    ([(-102.2, 33.4), (-101.2, 32.6), (-100.2, 31.8), (-99.4, 31.2)], 3.0),
 ]
 
 FORDS_LONLAT = [
@@ -274,6 +279,9 @@ FORDS_LONLAT = [
     (-106.5, 35.10, 14.0),  # Albuquerque / Rio Grande Crossing
     (-106.5, 31.80, 14.0),  # El Paso / Rio Grande Crossing
     (-104.4, 29.60, 14.0),  # Presidio / Rio Grande Crossing
+    (-104.4, 33.30, 13.0),  # Pecos River Roswell Crossing
+    (-103.5, 31.40, 13.0),  # Pecos River Horsehead Crossing
+    (-101.2, 32.60, 12.0),  # Upper West Texas Crossing
 ]
 
 MOUNTAIN_PASSES_LONLAT = [
@@ -354,12 +362,42 @@ def nearest_settlement_dist(cx, cy, settlements):
     return best
 
 
-def meters_to_warband_z(elev_m, prominence_m=0.0):
+def meters_to_warband_z(elev_m, prominence_m=0.0, lon=-112.0, lat=37.0):
     if elev_m <= 0.0:
-        return max(-4.5, -0.9 + elev_m * 0.0012)
-    base_z = 1.2 + (elev_m / 110.0) + 0.0000013 * (elev_m ** 2)
-    ridge_boost = max(-0.8, min(3.2, prominence_m * 0.0032))
-    return max(1.1, base_z + ridge_boost)
+        return max(-4.5, -0.45 + elev_m * 0.0011)
+    # Smooth coastal transition (0..120m) to eliminate vertical "water wall" cliffs
+    if elev_m < 120.0:
+        t = elev_m / 120.0
+        smooth_t = t * t * (3.0 - 2.0 * t)
+        base_z = 0.25 + smooth_t * 2.05
+    else:
+        base_z = 1.2 + (elev_m / 110.0) + 0.0000013 * (elev_m ** 2)
+
+    ridge_scale = 0.0032
+    # Accentuate Eastern Rockies Front Range & Sierra Madre Occidental/Oriental spines
+    if (-107.0 <= lon <= -104.5 and 35.5 <= lat <= 45.5 and elev_m > 1800.0):
+        ridge_scale = 0.0044
+    elif ((-109.6 <= lon <= -107.0 and 28.0 <= lat <= 32.6) or (-103.6 <= lon <= -100.4 and 28.0 <= lat <= 32.0)) and elev_m > 1450.0:
+        ridge_scale = 0.0042
+
+    ridge_boost = max(-0.8, min(4.2, prominence_m * ridge_scale))
+    z = base_z + ridge_boost
+
+    # Great Plains smooth low-relief blend east of the Rockies Front Range (no vertical crease)
+    plains_west = -104.8 - 0.14 * max(0.0, lat - 37.0)
+    if lon > plains_west - 1.2 and elev_m < 1650.0 and prominence_m < 120.0:
+        t_lon = max(0.0, min(1.0, (lon - (plains_west - 1.2)) / 2.4))
+        w_lon = t_lon * t_lon * (3.0 - 2.0 * t_lon)
+        t_el = max(0.0, min(1.0, (1650.0 - elev_m) / 350.0))
+        w_blend = w_lon * t_el
+        target_z = min(z, 4.2 + (elev_m / 1650.0) * 3.3)
+        z = z * (1.0 - w_blend) + target_z * w_blend
+
+    # Bonneville Salt Flats / Great Salt Lake basin subtle inward depression
+    if -114.1 <= lon <= -112.0 and 40.1 <= lat <= 41.6 and elev_m < 1380.0 and prominence_m < 90.0:
+        z = max(2.2, z - 1.35)
+
+    return max(0.25, z)
 
 
 def classify_real_biome(cx, cy, elev_m, slope_z, prominence_m, settlements):
@@ -431,9 +469,32 @@ def classify_real_biome(cx, cy, elev_m, slope_z, prominence_m, settlements):
     if lon < -111.5 and lat > 43.2 and elev_m > 1400.0:
         return RT_MTN_FOREST
 
-    # 11. Southwest Deserts (Sonoran, Mojave, Chihuahuan, Baja)
-    aridity_lat = 35.8 + 0.35 * max(0.0, -114.0 - lon)
-    if lat < aridity_lat and lon < -104.5 and elev_m < 1380.0:
+    # Organic geographic perturbation to avoid artificial straight-line biome edges
+    wiggle = 0.45 * math.sin(lon * 1.9 + lat * 1.3) + 0.28 * math.cos(lon * 3.1 - lat * 2.4)
+
+    # 10b. Sierra Madre Occidental & Oriental Northern Spines (organic ridge bands)
+    sm_occ_dist = abs((lon + 108.3) + 0.18 * (lat - 29.0))
+    sm_ori_dist = abs((lon + 101.4) - 0.22 * (lat - 29.0))
+    if ((sm_occ_dist < 1.5 and lat < 32.8) or (sm_ori_dist < 1.6 and lat < 31.8)) and (
+        elev_m > 1850.0 or (elev_m > 1520.0 and prominence_m > 210.0)
+    ):
+        if on_settlement_pad or on_pass:
+            return RT_STEPPE
+        return RT_MOUNTAIN if (elev_m > 2150.0 or slope_z < 0.78) else RT_MTN_FOREST
+
+    # 10c. Eastern Rockies Front Range Conifer & Foothill Transition
+    front_lon = -105.2 - 0.12 * max(0.0, lat - 38.0) + 0.25 * wiggle
+    if abs(lon - front_lon) < 1.25 and 35.2 <= lat <= 45.8:
+        if elev_m > 1950.0:
+            return RT_STEPPE_FOREST if on_settlement_pad else RT_MTN_FOREST
+        if elev_m > 1620.0:
+            return RT_STEPPE_FOREST if prominence_m > 95.0 else RT_STEPPE
+
+    # 11. Southwest & Chihuahuan Deserts (Sonoran, Mojave, Chihuahuan Plateau, Baja)
+    # Organic curved eastern edge following Pecos / Edwards Plateau dryline
+    chihuahua_east = -103.6 + 0.28 * max(0.0, 34.0 - lat) + 0.45 * wiggle
+    aridity_lat = 35.8 + 0.35 * max(0.0, -114.0 - lon) + 0.35 * wiggle
+    if lat < aridity_lat and lon < chihuahua_east and elev_m < 1480.0 and prominence_m < 145.0:
         return RT_DESERT
 
     # 12. Colorado Plateau
@@ -445,15 +506,20 @@ def classify_real_biome(cx, cy, elev_m, slope_z, prominence_m, settlements):
             return RT_MOUNTAIN
         return RT_STEPPE
 
-    # 13. Great Plains & Texas Plains
-    plains_west = -105.0 - 0.16 * max(0.0, lat - 37.0)
+    # 13. Great Plains & West Texas Scrub/Plains (organic dryline transition, no boxy edges)
+    plains_west = -104.8 - 0.16 * max(0.0, lat - 37.0) + 0.30 * wiggle
     if lon > plains_west and elev_m < 1780.0:
-        return RT_PLAINS if elev_m < 1450.0 else RT_STEPPE
+        # West Texas arid scrub transitions smoothly into lush plains eastward
+        tx_dryline = -101.6 - 0.22 * max(0.0, 33.5 - lat) + 0.40 * wiggle
+        if lat < 33.8 + 0.3 * wiggle and lon < tx_dryline and elev_m > 680.0:
+            return RT_STEPPE
+        return RT_PLAINS if elev_m < 1480.0 else RT_STEPPE
 
-    # 14. Great Basin Corrugated Ridges vs Arid Basins
+    # 14. Great Basin Desert (Nevada / Western Utah Rain-Shadow & Bonneville Salt Flats)
     if prominence_m > 165.0 or elev_m > 1920.0:
         return RT_STEPPE_FOREST
-    if elev_m < 1260.0 and lat < 40.5 and lon < -112.0:
+    gb_dist = math.hypot((lon + 115.6) / 3.9, (lat - 39.2) / 2.8)
+    if gb_dist < 1.05 + 0.08 * wiggle and elev_m < 1560.0 and prominence_m < 115.0:
         return RT_DESERT
     return RT_STEPPE
 
@@ -475,7 +541,7 @@ def build_unified_hd_map(dem, settlements, step_target=4.5):
             lon, lat = xy_to_lonlat(fx, fy)
             em = dem.sample_meters(lon, lat)
             pm = dem.sample_prominence(lon, lat)
-            z = meters_to_warband_z(em, pm)
+            z = meters_to_warband_z(em, pm, lon, lat)
             if settlements and nearest_settlement_dist(fx, fy, settlements) < 7.0:
                 z = max(1.5, z)
             verts.append([fx, fy, float(z)])
@@ -641,10 +707,11 @@ def main():
     parser.add_argument("--zoom", type=int, default=6, help="Terrarium DEM tile zoom (default 6)")
     parser.add_argument("--preview-only", action="store_true", help="Render preview PNG without writing map.txt")
     parser.add_argument("--out-png", default="american_west_hd_opentopomap_topography.png")
+    parser.add_argument("--cache-dir", default=None, help="Optional DEM tile cache directory")
     args = parser.parse_args()
 
     settlements = load_all_active_settlements()
-    dem = RealWorldDEM(zoom=args.zoom)
+    dem = RealWorldDEM(zoom=args.zoom, cache_dir=args.cache_dir)
     all_verts, all_faces = build_unified_hd_map(dem, settlements, step_target=args.step)
 
     if not validate_topology(all_verts, all_faces):
