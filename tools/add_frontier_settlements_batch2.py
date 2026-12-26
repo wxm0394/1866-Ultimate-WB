@@ -25,25 +25,25 @@ MARKER_END = "# === [1866-BATCH2-SETTLEMENTS-END] ==="
 NEW_TOWNS = [
     (
         "town_placeholder_11", "Fort Walla Walla", "瓦拉瓦拉堡",
-        "icon_usa_town|pf_town", -489.23, 803.89,
+        "icon_usa_town_a|pf_town", -489.23, 803.89,
         "of1755_town_pickawillany", 29, "trp_lord_k5_1", "pt_kingdom_8_reinforcements",
         "Fort Walla Walla Factor", "瓦拉瓦拉堡商站长"
     ),
     (
         "town_placeholder_12", "Santa Barbara", "圣巴巴拉",
-        "icon_mex_town|pf_town", -543.96, 117.57,
+        "icon_mexican_town_a|pf_town", -543.96, 117.57,
         "town_4", 30, "trp_lord_k6_1", "pt_kingdom_9_reinforcements",
         "Santa Barbara Alcalde", "圣巴巴拉市长"
     ),
     (
         "town_placeholder_13", "Virginia City", "弗吉尼亚城",
-        "icon_usa_town|pf_town", -541.95, 408.35,
+        "icon_usa_town_a|pf_town", -541.95, 408.35,
         "town_2", 31, "trp_lord_k8_1", "pt_kingdom_11_reinforcements",
         "Virginia City Mayor", "弗吉尼亚城市长"
     ),
     (
         "town_placeholder_14", "Helena", "海伦娜",
-        "icon_usa_town|pf_town", -235.28, 800.28,
+        "icon_usa_town_a|pf_town", -235.28, 800.28,
         "town_3", 32, "trp_knight_1_8", None,
         "Helena Mayor", "海伦娜市长"
     ),
@@ -51,12 +51,12 @@ NEW_TOWNS = [
 
 # 6 New Frontier Forts: (pid, en_name, cn_name, icon, x, y, castle_scene_base, faction_id)
 NEW_CASTLES = [
-    ("castle_placeholder_11", "Fort Astoria",     "阿斯托里亚堡", "icon_usa_fort|pf_castle", -698.90, 803.89, "of1755_castle_chicafaw",     "fac_kingdom_5"),
+    ("castle_placeholder_11", "Fort Astoria",     "阿斯托里亚堡", "icon_fort|pf_castle", -698.90, 803.89, "of1755_castle_chicafaw",     "fac_kingdom_5"),
     ("castle_placeholder_12", "Fort San Luis",    "圣路易斯要塞", "icon_castle_d|pf_castle", -582.60, 166.94, "of1755_castle_cowachitow",   "fac_kingdom_6"),
-    ("castle_placeholder_13", "Fort Fillmore",    "菲尔莫尔堡",   "icon_usa_fort|pf_castle", -247.35, 387.88, "of1755_castle_etowah",       "fac_kingdom_8"),
-    ("castle_placeholder_14", "Fort Phil Kearny", "菲尔·卡尼堡",  "icon_teepee_fort|pf_castle", -26.41, 723.21, "of1755_castle_shawnoah",  "fac_kingdom_7"),
-    ("castle_placeholder_15", "Fort Garland",     "加兰堡",       "icon_usa_fort|pf_castle",   30.34, 300.59, "of1755_castle_thronateeska", "fac_kingdom_1"),
-    ("castle_placeholder_16", "Fort Wallace",     "华莱士堡",     "icon_teepee_fort|pf_castle", 184.88, 384.27, "of1755_castle_tourima",   "fac_kingdom_4"),
+    ("castle_placeholder_13", "Fort Fillmore",    "菲尔莫尔堡",   "icon_fort|pf_castle", -247.35, 387.88, "of1755_castle_etowah",       "fac_kingdom_8"),
+    ("castle_placeholder_14", "Fort Phil Kearny", "菲尔·卡尼堡",  "icon_fort|pf_castle", -26.41, 723.21, "of1755_castle_shawnoah",  "fac_kingdom_7"),
+    ("castle_placeholder_15", "Fort Garland",     "加兰堡",       "icon_fort|pf_castle",   30.34, 300.59, "of1755_castle_thronateeska", "fac_kingdom_1"),
+    ("castle_placeholder_16", "Fort Wallace",     "华莱士堡",     "icon_fort|pf_castle", 184.88, 384.27, "of1755_castle_tourima",   "fac_kingdom_4"),
 ]
 
 # 10 New Frontier Villages: (pid, en_name, cn_name, icon, x, y, village_scene_num, elder_num)
@@ -66,11 +66,11 @@ NEW_VILLAGES = [
     ("village_placeholder_23", "Carson City",     "卡森城",         "icon_usa_village|pf_village", -546.78,  386.68, 23, 23),
     ("village_placeholder_24", "Provo",           "普罗沃",         "icon_usa_village|pf_village", -220.39,  463.74, 24, 24),
     ("village_placeholder_25", "Bakersfield",     "贝克斯菲尔德",   "icon_usa_village|pf_village", -516.59,  171.15, 25, 25),
-    ("village_placeholder_26", "Ensenada",        "恩塞纳达",       "icon_mex_village|pf_village", -415.98,  -40.16, 26, 26),
+    ("village_placeholder_26", "Ensenada",        "恩塞纳达",       "icon_mexican_village|pf_village", -415.98,  -40.16, 26, 26),
     ("village_placeholder_27", "Leadville",       "莱德维尔",       "icon_usa_village|pf_village",   -4.28,  404.74,  1,  1),
     ("village_placeholder_28", "Casper Crossing", "卡斯珀渡口",     "icon_usa_village|pf_village",   -5.08,  621.47,  2,  2),
     ("village_placeholder_29", "North Platte",    "北普拉特",       "icon_usa_village|pf_village",  144.23,  518.52,  3,  3),
-    ("village_placeholder_30", "San Ignacio",     "圣伊格纳西奥",   "icon_mex_village|pf_village", -316.58, -188.27,  4,  4),
+    ("village_placeholder_30", "San Ignacio",     "圣伊格纳西奥",   "icon_mexican_village|pf_village", -316.58, -188.27,  4,  4),
 ]
 
 NEW_TRADE_ROUTES = [
