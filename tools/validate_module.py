@@ -202,7 +202,7 @@ def check_layer3_economy_and_p0():
     s_src = read_ms("module_scripts.py")
 
     # 1. Constants
-    if 'frontier_towns_begin  = "p_town_placeholder_01"' in c_src and 'frontier_towns_end    = "p_castle_1"' in c_src:
+    if 'frontier_towns_begin  = "p_town_placeholder_01"' in c_src and 'frontier_towns_end    = "p_gang_hq_01"' in c_src:
         ok("module_constants.py: frontier_towns spans all 18 towns [p_town_placeholder_01, p_castle_1)")
     else:
         fail("module_constants.py: frontier_towns_begin/end does not cover all 10 frontier towns")

@@ -116,6 +116,27 @@ parties = [
   ("town_placeholder_16", "Prescott", icon_usa_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-260.35, 132.60), [], 170),
   ("town_placeholder_17", "Fort Union", icon_teepee_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (80.91, 575.25), [], 170),
   ("town_placeholder_18", "Fort Hays", icon_usa_town|pf_town, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (230.16, 372.90), [], 170),
+  # === [1866-FRONTIER-GANG-HQS-START] ===
+  ("gang_hq_01", "Barbary Coast Saloon", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-471.25, 316.51), [], 170),
+  ("gang_hq_02", "SF Smuggler Wharf", icon_cabin|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-476.31, 300.92), [], 170),
+  ("gang_hq_03", "Denver Faro House", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (50.15, 379.54), [], 170),
+  ("gang_hq_04", "Robbers Roost Canyon", icon_camp|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (18.14, 365.27), [], 170),
+  ("gang_hq_05", "Salt Lake Stagehouse", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-238.36, 403.75), [], 170),
+  ("gang_hq_06", "Bonneville Salt Camp", icon_mine_large|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-277.52, 409.72), [], 170),
+  ("gang_hq_07", "Comstock Silver Camp", icon_mine_large|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-413.35, 357.98), [], 170),
+  ("gang_hq_08", "Great Basin Outlaw Lair", icon_camp|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-392.00, 340.73), [], 170),
+  ("gang_hq_09", "Hell on Wheels Camp", icon_camp|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (179.02, 428.30), [], 170),
+  ("gang_hq_10", "Platte Four-Ways Inn", icon_cabin|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (205.22, 408.40), [], 170),
+  ("gang_hq_11", "Columbia River Tavern", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-480.06, 565.30), [], 170),
+  ("gang_hq_12", "Abandoned River Post", icon_cabin|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-466.85, 568.62), [], 170),
+  ("gang_hq_13", "Sacramento River Saloon", icon_usa_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-461.78, 329.45), [], 170),
+  ("gang_hq_14", "Monterey Smuggler Cove", icon_cabin|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-462.44, 246.59), [], 170),
+  ("gang_hq_15", "Cantina Santa Barbara", icon_mexican_town_hotel|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-415.11, 128.89), [], 170),
+  ("gang_hq_16", "Reese River Silver Camp", icon_mine_small|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-363.38, 375.23), [], 170),
+  ("gang_hq_17", "Bradshaw Hidden Lair", icon_cabin|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-257.71, 110.30), [], 170),
+  ("gang_hq_18", "Last Chance Gulch Camp", icon_mine_large|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-253.30, 564.30), [], 170),
+  ("gang_hq_19", "Blue Mountains Hideout", icon_camp|pf_is_static|pf_always_visible|pf_show_faction, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-383.85, 569.61), [], 170),
+  # === [1866-FRONTIER-GANG-HQS-END] ===
   # === [1866-BATCH3-SETTLEMENTS-END] ===
   # === [1866-BATCH2-SETTLEMENTS-END] ===
 
@@ -190,6 +211,12 @@ parties = [
  ("village_26", "Florence", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-224.64, 39.06), [], 350),
  ("bank_1", "El Paso Bank", icon_usa_town_bank|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-16.44, -42.82), [], 220),
  ("bank_2", "Chihuahua Bank", icon_mexican_town_bank|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-7.98, -219.20), []),
+  # === [1866-FRONTIER-BANKS-START] ===
+  ("bank_3", "San Francisco Bank", icon_usa_town_bank|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-471.06, 308.14), [], 220),
+  ("bank_4", "Denver Bank", icon_usa_town_bank|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (47.68, 372.82), [], 220),
+  ("bank_5", "Salt Lake City Bank", icon_usa_town_bank|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-240.41, 405.99), [], 220),
+  ("bank_6", "Omaha Bank", icon_usa_town_bank|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (203.58, 422.58), [], 220),
+  # === [1866-FRONTIER-BANKS-END] ===
 
   # Phase 2: Village Placeholders (Buffer Slots for Future Expansion)
   ("village_placeholder_01", "Los Angeles", icon_usa_village|pf_village, no_menu, pt_none, fac_neutral, 0, ai_bhvr_hold, 0, (-387.60, 102.25), [], 100),

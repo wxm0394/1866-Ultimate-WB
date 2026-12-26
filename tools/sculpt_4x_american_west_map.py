@@ -320,7 +320,7 @@ def load_all_active_settlements():
                     continue
                 if re.match(r'^town_\d+b$', pid) or re.match(r'^village_\d+b$', pid) or pid == "town_9":
                     continue
-                if pid.startswith(("town_", "castle_", "village_")):
+                if pid.startswith(("town_", "castle_", "village_", "gang_hq_", "bank_")):
                     found.append((pid, name, float(xs), float(ys)))
             if found:
                 print(f"Loaded {len(found)} active settlements from {path}")
